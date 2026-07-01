@@ -1,0 +1,1 @@
+(e=>{"function"==typeof define&&define.amd?define(e):e()})(function(){document.querySelector(".italian-kitchen__dropdown").addEventListener("click",function(){this.classList.toggle("italian-kitchen__dropdown--active")})});

@@ -1,0 +1,2461 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://pastaevangelists.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://pastaevangelists.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://pastaevangelists.com/collections/2025-12-29.atom"/>
+  <title>Pasta Evangelists</title>
+  <updated>2026-04-07T15:15:19+01:00</updated>
+  <author>
+    <name>Pasta Evangelists</name>
+  </author>
+  <entry>
+    <id>https://pastaevangelists.com/products/6579151896685</id>
+    <published>2026-04-07T15:15:19+01:00</published>
+    <updated>2026-04-07T15:15:19+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/italian-profiterole-cup-with-cioccolato-cream"/>
+    <title>Profiteroles</title>
+    <s:type>Sub - Dessert</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-profiteroles-31394568044653.jpg?v=1710254942"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Dessert<br>
+        <strong>Price: </strong>
+            5.50 - 10.45
+            <a href="https://pastaevangelists.com/products/italian-profiterole-cup-with-cioccolato-cream">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div id="recipeCard">
+<div class="recipeCard__description">
+<p>Whilst often claimed by the French, profiteroles actually originate from Italy and only arrived in France in the sixteenth century. These chocolate-topped, cream-filled, choux delights were transported across the Alpine border in 1533, when Catherine de’ Medici, an Italian noblewoman of the notorious banking dynasty of Tuscany, married Henry II of France in a lavish ceremony. In fact, many historians believe that profiteroles may even have had a place on the banqueting table at this royal celebration, introducing the French court to new levels of culinary pleasure.</p>
+<p>This indulgent dolce is, in our opinion, the perfect way to round off your meal. The soft choux bun encases a smooth, velvety cream and a generous smattering of rich cioccolato (chocolate) adorns the top. Each mouthful will transport you to the glittering court of Catherine de Medici, known, above all, for her penchant for delicious indulgence... long may her memory live on, say we.</p>
+<p>Note: Please consume our profiteroles within 2 days of delivery.</p>
+</div>
+<div class="recipeCard__ingredients">
+<h3>INGREDIENTS</h3>
+<p>Allergens in <strong>BOLD &amp; CAPITALISED:</strong></p>
+<div>Profiteroles (100g):</div>
+<p>Water, Glucose-fructose Syrup, Rehydrated Skimmed <strong>MILK</strong>, Sugar, Vegetable Oils (Sunflower, Coconut), <strong>EGGS</strong>, Vegetable Fats (Palm, Coconut), Glucose Syrup, Rehydrated <strong>EGG</strong> White, Low Fat Cocoa Powder, <strong>WHEAT</strong> Flour, Stabiliser Sorbitols, Chocolate (1%) (Cocoa Mass, Sugar), Starch (contains <strong>WHEAT</strong>), <strong>EGG</strong> Yolk, Modified Starch, Lactose (<strong>MILK</strong>), Emulsifiers, Mono and Diglycerides of Fatty Acids, Mono and Diacetyl Tartaric Acid, Esters of Mono and Diglycerides of Fatty Acids and Lecithins (contains <strong>SOYA</strong>), <strong>MILK</strong> Proteins, Salt, Raising Agents (Diphosphates, Sodium Carbonates and Ammonium Hydrogen Carbonate), Artificial Flavors (contains <strong>MILK</strong>), Thickener (Xanthan Gum)</p>
+</div>
+<div class="recipeCard__footer">
+<h3>RECIPE CARD</h3>
+<p>Find this week's recipe cards, complete with cooking methods, in our handy <a href="https://pastaevangelists.com/menus" target="_blank"> <strong>Recipes Archive</strong> </a>.</p>
+</div>
+<div class="recipeCards__allergens">
+<h3>ALLERGENS</h3>
+<p>In addition to the recipe-specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintain safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</p>
+</div>
+<div class="recipeCard__nutrition">
+<h3>NUTRITION</h3>
+<p>Calories per serving: 268kcal</p>
+<p>Following nutritional information is per 100g:</p>
+<ul>
+<li>Energy 1121kJ</li>
+<li>Calories 264kcal</li>
+<li>Fat 14.7g</li>
+<li>Of which saturates 11.5</li>
+<li>Carbohydrates 29.5g</li>
+<li>Of which sugars 22.1g</li>
+<li>Protein 3.1g</li>
+<li>Salt 0.1g</li>
+</ul>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>eggs</s:tag>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>gluten</s:tag>
+    <s:tag>instant</s:tag>
+    <s:tag>milk</s:tag>
+    <s:tag>no-freeze</s:tag>
+    <s:tag>non-London-box</s:tag>
+    <s:tag>section-desserts</s:tag>
+    <s:tag>soya</s:tag>
+    <s:tag>vegetarian</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/6579151896685</id>
+      <title>Regular</title>
+      <s:price currency="GBP">5.50</s:price>
+      <s:sku>FG-00089-SNG-PROFITEROLE</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/6579151896685</id>
+      <title>Double Portion (Serves 2)</title>
+      <s:price currency="GBP">10.45</s:price>
+      <s:sku>FG-00090-DBL-PROFITEROLE</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/6788361781357</id>
+    <published>2026-02-25T11:46:28+00:00</published>
+    <updated>2026-02-25T11:46:28+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/reginette-with-beef-ragu-kids-menu"/>
+    <title>Kids beef &amp; Chianti ragù with canestri (double portion)</title>
+    <s:type>Sub - Kids Meal</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-kids-beef-chianti-ragu-with-rigatoni-double-portion-1223795583.png?v=1772029150"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Kids Meal<br>
+        <strong>Price: </strong>
+            8.50
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div id="recipeCard">
+<div class="recipeCard__description">
+<p>Traditionally, the beef was cooked very slowly in a large pot over an open fire with a range of foraged herbs available in peasant gardens, like rosemary. The inclusion of these aromatics will, we imagine, have filled simple homes with a wonderful aroma, heralding a hearty dinner after a long day in the fields. Paired with rigatoni, our ragù is the pezzo forte (the pièce de résistance) of this special dish.</p>
+<p><span>Portion guidance: suitable for 5-10 year olds as part of a balanced diet.</span></p>
+<p>Note: Please consume or freeze our pasta and sauces within 2 days of delivery.</p>
+</div>
+<div class="recipeCard__method">
+<h3>METHOD</h3>
+<ol type="1">
+<li>Bring a large saucepan of water to the boil. Salt the water (around ½tbsp per litre).</li>
+<li>Cook the pasta in the boiling water for 3 minutes. Stir regularly to prevent sticking.</li>
+<li>Whilst the pasta cooks, put the sauce in a pan and add 2tbsp (30ml) of the boiling pasta cooking water. Take care to ensure you squeeze all the sauce from the pouch. Gently heat until steaming and then turn off the heat.</li>
+<li>Lift the pasta out of the water and transfer to the sauce. Toss gently to coat.</li>
+<li>Sprinkle over the Italian cheese. Serve immediately. Buon appetito!</li>
+</ol>
+</div>
+<div class="recipeCard__ingredients">
+<h3>INGREDIENTS</h3>
+<p>Allergens in <strong>BOLD &amp; CAPITALISED:</strong></p>
+<p><meta charset="utf-8">Beef &amp; Chianti Ragu (49.3%) (Beef (13.4%), Crushed Tomatoes (Tomatoes, Acidity Regulator: Citric Acid), Tomato Paste, Onion, Carrot, <strong>CELERY</strong>, Chianti Red Wine (<strong>SULPHITES</strong>) (2%), Cherry Tomato, Vegetable Oil (Sunflower Oil, Extra Virgin Olive Oil), Beef Stock Paste (Yeast Extract, Beef Stock, Water, Caramel Sugar Syrup, Salt, Onion Powder, Beef Fat, Potato Maltodextrin, Tomato Paste, Dehydrated Potato, Lemon Juice Concentrate, Dried Beef Extract), Water, Garlic Purée, Salt, Corn Starch, Sugar, Rosemary, Sage, Black Pepper, Ground Bay Leaf), Canestri Pasta (45.2%) (Durum <strong>WHEAT </strong>Semolina, Water), Parmigiano Reggiano PDO Cheese (<strong>MILK</strong>)<br></p>
+<p>Net weight: 365g</p>
+</div>
+<div class="recipeCards__allergens">
+<h3>ALLERGENS</h3>
+<p><span>For allergens, including cereals containing gluten, see ingredients in </span><strong>bold</strong><span>.</span></p>
+<p><span>In addition to the recipe- specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintained safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</span></p>
+<p><span>Whilst we make every effort to remove them during preparation, please be aware that your food may contain parts of bone, shell or pips</span></p>
+</div>
+<div class="recipeCard__nutrition">
+<h3>NUTRITION</h3>
+<p>Calories per serving: 375kcal</p>
+<p><em>An adult needs around 2000kcal per day</em></p>
+<p>Following nutritional information is per 100g:</p>
+<ul>
+<li>Energy<span> 866</span>kJ</li>
+<li>Calories 205kcal</li>
+<li>Fat<span> </span>4.7g</li>
+<li>Of which saturates 2.0g</li>
+<li>Carbohydrates 28.0g</li>
+<li>Of which sugars 2.6g</li>
+<li>Protein 13.3g</li>
+<li>Salt 0.56g</li>
+</ul>
+<ul></ul>
+<ul></ul>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>2023-07-03</s:tag>
+    <s:tag>2023-07-10</s:tag>
+    <s:tag>2023-07-24</s:tag>
+    <s:tag>2023-07-31</s:tag>
+    <s:tag>2023-08-07</s:tag>
+    <s:tag>2023-08-14</s:tag>
+    <s:tag>beef</s:tag>
+    <s:tag>celery</s:tag>
+    <s:tag>eggs</s:tag>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>gluten</s:tag>
+    <s:tag>high-protein</s:tag>
+    <s:tag>milk</s:tag>
+    <s:tag>section-kids</s:tag>
+    <s:tag>sulphites</s:tag>
+    <s:tag>test</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/6788361781357</id>
+      <title>Double Portion (Serves 2)</title>
+      <s:price currency="GBP">8.50</s:price>
+      <s:sku>RK-00220-SNG-BEEFRAGU</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/6579135578221</id>
+    <published>2026-02-10T11:05:30+00:00</published>
+    <updated>2026-02-10T11:05:30+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/nonna-carmela-s-tiramisu-3"/>
+    <title>Tiramisù</title>
+    <s:type>Sub - Dessert</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-tiramisu-31394562539629.jpg?v=1710254945"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Dessert<br>
+        <strong>Price: </strong>
+            5.50 - 10.45
+            <a href="https://pastaevangelists.com/products/nonna-carmela-s-tiramisu-3">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div id="recipeCard">
+<div class="recipeCard__description">
+<p>We love to take inspiration for our dishes from authentic Italian sources, and this delicious tiramisù recipe is a treasured family secret of our head chef Roberta. Passed down the paternal line, by her nonna Carmela, this decadent dessert transports Roberta right back to her childhood. Squabbling around the table with her numerous siblings, the D’Elia clan would fall silent when Nonna Carmela’s tiramisù was brought out. The children knew that if they played their cards right they may even get a second piece of the pudding!</p>
+<p>Though now enjoyed throughout Italy, as evidenced by its prominence in Roberta’s youth, tiramisù was first a leitmotif of Northern Italian gastronomy. Originating from Veneto, the name is derived from the traditional dialect of Treviso where ‘tireme su’ means ‘pick me up’, and we can’t help but agree that this tasty treat does exactly what it promises. Created as a nineteenth century aphrodisiac by the maîtresse of a pleasure house, tiramisù quickly became a popular dessert enjoyed by all, despite its somewhat risqué origin story.</p>
+<p>Combining creamy mascarpone cheese, rich coffee and deliciously smooth dark chocolate, this decadent dolce is sure to make you feel merry on a cold winter evening.. Be whisked away to nonna Carmela’s cosy kitchen with our indulgent tiramisù.</p>
+<p>Note: Please consume our tiramisù within 2 days of delivery.</p>
+</div>
+<div class="recipeCard__ingredients">
+<h3>INGREDIENTS</h3>
+<p>Allergens in <strong>BOLD &amp; CAPITALISED:</strong></p>
+<div>Tiramisù (100g):</div>
+<p>Water, Skimmed <strong>MILK</strong>, Vegetable Fat (Coconut, Palm, Cocoa Butter), Coffee (10.6%), Sugar, Glucose-Fructose Syrup, Mascarpone Cheese (Cream (<strong>MILK</strong>), <strong>MILK</strong>, Lactic Acid), <strong>WHEAT</strong> Flour, <strong>EGG</strong>, <strong>EGG</strong> Yolk, Butter (<strong>MILK</strong>), Stabiliser Sorbitols, Glucose Syrup, Pasteurised <strong>MILK</strong>, Alcohol, Dextrose, Modified Starch, Cocoa, Lactose, Sodium Alginate, Pectins, Xanthan Gum, Locust Bean Gum, Emulsifiers (Mono- and Diglycerides of Fatty Acids, Mono- and Diacetyl Tartaric Acid Esters of Fatty Acids), Lecithins (of Sunflower) and Polyglycerol Esters of Fatty Acids, Starch, <strong>MILK</strong> Proteins, Natural Flavourings, Raising Agents (Diphosphates and Sodium Carbonates), Salt, Maltodextrins</p>
+</div>
+<div class="recipeCard__footer">
+<h3>RECIPE CARD</h3>
+<p>Find this week's recipe cards, complete with cooking methods, in our handy <a href="https://pastaevangelists.com/menus" target="_blank"> <strong>Recipes Archive</strong> </a>.</p>
+</div>
+<div class="recipeCards__allergens">
+<h3>ALLERGENS</h3>
+<p>In addition to the recipe-specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintain safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</p>
+</div>
+<div class="recipeCard__nutrition">
+<h3>NUTRITION</h3>
+<p>Calories per serving: 264kcal</p>
+<p>Following nutritional information is per 100g:</p>
+<ul>
+<li>Energy 1098kJ</li>
+<li>Calories 264kcal</li>
+<li>Fat 17.5g</li>
+<li>Of which saturates 14.6</li>
+<li>Carbohydrates 21.4g</li>
+<li>Of which sugars 16.0g</li>
+<li>Protein 2.5g</li>
+<li>Salt 0.07g</li>
+</ul>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>bundle-testing</s:tag>
+    <s:tag>eggs</s:tag>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>gluten</s:tag>
+    <s:tag>instant</s:tag>
+    <s:tag>milk</s:tag>
+    <s:tag>no-freeze</s:tag>
+    <s:tag>non-chef</s:tag>
+    <s:tag>non-London-box</s:tag>
+    <s:tag>section-desserts</s:tag>
+    <s:tag>section-vegetarian</s:tag>
+    <s:tag>upsell</s:tag>
+    <s:tag>vegetarian</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/6579135578221</id>
+      <title>Regular</title>
+      <s:price currency="GBP">5.50</s:price>
+      <s:sku>FG-00091-SNG-TIRAMISU</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/6579135578221</id>
+      <title>Double Portion (Serves 2)</title>
+      <s:price currency="GBP">10.45</s:price>
+      <s:sku>FG-00092-DBL-TIRAMISU</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/7474735546477</id>
+    <published>2026-02-09T12:36:00+00:00</published>
+    <updated>2026-02-09T12:36:00+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/aubergine-parmigiana-new-recipe"/>
+    <title>Aubergine parmigiana</title>
+    <s:type>Sub - Meal</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-aubergine-parmigiana-31404483313773.jpg?v=1710349088"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Meal<br>
+        <strong>Price: </strong>
+            6.50 - 11.00
+            <a href="https://pastaevangelists.com/products/aubergine-parmigiana-new-recipe">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div id="recipeCard">
+<div class="recipeCard__description">
+<p><span>Melanzane alla parmigiana, or aubergine parmigiana, is a dish emblematic of the Italian south. In the sunny climes of regions like Apulia, Campania and Sicily, aubergines are widely cultivated and enjoyed as a nutritious and filling crop. Aubergines were first introduced by the Arabs, who, for a time, held sway in this part of the world, but most notably in Sicily, where arabesque architecture can still be found to this day, as well as other influences from its exotic and chequered history. </span></p>
+<div>The parmigiana, perhaps the most documented aubergine dish, sees slices of aubergine layered alongside plenty of cheese - traditionally mozzarella and Parmesan, though other local cheeses, such as Grana Padano can also be found. Our version comprises both mozzarella and Grana Padano, alongside tomato sauce and seasoning. This rustic dish is primarily to be enjoyed as a contorno, or side dish, but, for those with more modest appetites, can also make for an amply sized main. </div>
+<div><br></div>
+</div>
+<div class="recipeCard__method">
+<h3>METHOD</h3>
+<ol type="1">
+<li>Preheat your oven to 185°C (175°C fan) and place a baking tray in the middle of the oven.</li>
+<li>Remove the card sleeve and the film from the pasta but leave it in its card box.</li>
+<li>Place the pasta in its box directly onto the hot baking tray and cook for 20 minutes, until piping hot.</li>
+<li>Remove your pasta from the oven and allow it to rest for 5 minutes before serving. Buon appetito!</li>
+</ol>
+</div>
+<div class="recipeCard__ingredients">
+<h3>INGREDIENTS</h3>
+<p>Allergens in <strong>BOLD &amp; CAPITALISED:</strong></p>
+<div>
+<p><meta charset="utf-8">Cherry Tomato Sauce (45.1%) (Chopped Tomatoes (Tomato, Antioxidant: Citric Acid), Cherry Tomato, Tomato Paste, Onion, Vegetable Oil (Sunflower Oil, Extra Virgin Olive Oil), Garlic, Salt, Basil, Black Pepper, Sugar), Breaded Aubergine Slices (29.6%) (Aubergines (14.8%), <strong>WHEAT </strong>Flour, Sunflower Oil, <strong>WHEAT </strong>Starch, Water, Salt, Brewer's Yeast, Paprika, Turmeric), Mozzarella Cheese (<strong>MILK</strong>) (14.4%), Hard Cheese (<strong>MILK</strong>) (11%)<br></p>
+</div>
+<p>Net weight: 350g</p>
+</div>
+<div class="recipeCards__allergens">
+<h3>ALLERGENS</h3>
+<p>In addition to the recipe-specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintain safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</p>
+</div>
+<div class="recipeCard__nutrition">
+<h3>NUTRITION</h3>
+<p>Calories per serving: 616 kcal</p>
+<p><em>An adult needs around 2000kcal per day</em></p>
+<p>Following nutritional information is per 100g:</p>
+<p>Energy 735 KJ<br>Energy 176 Kcal<br>Fat 11.5g<br>Of which saturates 4.2g<br>Carbohydrate 9.6g<br>Of which sugars 4.5g<br>Protein 8.0g<br>Salt 1.05g</p>
+<div id="docs-texteventtargetbrailleoffsetcalculator"></div>
+</div>
+<div class="recipeCard__footer">
+<h3>RECIPE CARD</h3>
+<p>Find this week's recipe cards, complete with cooking methods, in our handy <a href="https://pastaevangelists.com/menus" target="_blank"> <strong>Recipes Archive</strong> </a>.</p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>addon</s:tag>
+    <s:tag>cooking-time:20</s:tag>
+    <s:tag>egg</s:tag>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>gluten</s:tag>
+    <s:tag>high-protein</s:tag>
+    <s:tag>milk</s:tag>
+    <s:tag>rennet</s:tag>
+    <s:tag>section-favourites</s:tag>
+    <s:tag>upsell</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/7474735546477</id>
+      <title>Regular</title>
+      <s:price currency="GBP">6.50</s:price>
+      <s:sku>RK-00314-SNG-AUBERGINEPARMNEW</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/7474735546477</id>
+      <title>Double Portion (Serves 2)</title>
+      <s:price currency="GBP">11.00</s:price>
+      <s:sku>RK-00315-DBL-AUBERGINEPARMNEW</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/7160179884141</id>
+    <published>2025-12-22T09:48:31+00:00</published>
+    <updated>2025-12-22T09:48:31+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/lobster-crab-prawn-ravioli-with-tomato-and-basil-sauce"/>
+    <title>Prawn, lobster and crab ravioli with tomato &amp; basil sauce</title>
+    <s:type>Sub - Meal</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-lobster-crab-prawn-ravioli-with-tomato-sauce-samphire-32708157079661.jpg?v=1726237504"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Meal<br>
+        <strong>Price: </strong>
+            9.75 - 18.50
+            <a href="https://pastaevangelists.com/products/lobster-crab-prawn-ravioli-with-tomato-and-basil-sauce">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div id="recipeCard">
+<div class="recipeCard__description">
+<p><span style="font-weight: 400;">Those lucky enough to have driven along the Italian coastline will be familiar with the small, family-run restaurants that appear on the horizon. As one draws closer, one cannot help but marvel at how beautiful their pale blue facades look against the sun: a sort of seaside fairy tale. But it’s the waft of fresh seafood cooking in the kitchens of these little, family-run establishments that is most captivating. From aragosta - lobster in Italian - to the most beautiful crab &amp; prawn, these little coastline eating spots typically source freshly-caught seafood directly from nearby fishermen in the morning, giving them time to prepare the catch and create simple but sublime dishes in time for hungry drivers to feast upon as lunchtime arrives.</span></p>
+<p><span style="font-weight: 400;">In this dish, we’ve looked to this wonderfully idyllic scene for inspiration, filling our ravioli with lobster, crab and prawn. We serve with a tomato &amp; fresh basil sauce and samphire, known poetically in Italian as ‘asparagus of the sea’. </span></p>
+<p>Note: Please consume or freeze our pasta and sauces within 2 days of delivery.</p>
+</div>
+<div class="recipeCard__method">
+<h3>METHOD</h3>
+<ol type="1">
+<li>Bring a large saucepan of water up to the boil. Salt the water (around ½tbsp per litre).</li>
+<li>Cook the pasta in the gently boiling water for 2-2½ minutes (our fresh pasta is delicate so please make sure the water is only gently simmering!). Stir gently to prevent sticking.</li>
+<li>Whilst the pasta cooks, put the sauce and samphire in a pan and add 2 tbsp (30ml) of the boiling pasta cooking water. Take care to ensure you squeeze all the sauce from the pouch. Gently heat until steaming and then turn off the heat.</li>
+<li>Lift the pasta out of the water and transfer to the sauce. Toss gently to coat.<br>Serve immediately. Buon appetito!</li>
+</ol>
+</div>
+<div class="recipeCard__ingredients">
+<h3>INGREDIENTS</h3>
+<p>Allergens in <strong>BOLD &amp; CAPITALISED:</strong></p>
+<div>
+<meta charset="utf-8">Prawn, Lobster &amp; Crab Ravioli Pasta (65.7%) (Pasta Sheet (Durum <strong>WHEAT </strong>Semolina, Water), Filling (Prawn (<strong>CRUSTACEANS</strong>)  (8.2%), Carrots, Onion,  Mature Cheddar Cheese (<strong>MILK</strong>), Lobster Meat (<strong>CRUSTACEANS</strong>) (2.7%), Mascarpone Cheese (MILK), Crab Meat (<strong>CRUSTACEANS</strong>) (2%), Potato Flakes (Potatoes, Emulsifier: Mono- and Diglycerides of Fatty Acids), Tomato Paste, Garlic, Vegetable Oil (Sunflower Oil, Extra Virgin Olive Oil), Lemon Zest, Tarragon, Salt, Black Pepper), Cherry Tomato Sauce (31.1%) (Chopped Tomatoes (Tomatoes, Acidity Regulator: Citric Acid), Cherry Tomato (5%), Tomato Paste, Onion, Vegetable Oil (Sunflower Oil, Extra Virgin Olive Oil), Garlic, Salt, Basil (0.2%), Black Pepper, Sugar), Samphire.<br>
+</div>
+<div><br></div>
+<div>
+<span style="font-size: 0.875rem;">Net weight: 289g</span><br>
+</div>
+<div><br></div>
+<div><br></div>
+</div>
+<div class="recipeCards__allergens">
+<h3>ALLERGENS</h3>
+<p>In addition to the recipe-specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintain safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</p>
+</div>
+<div class="recipeCard__nutrition">
+<h3>NUTRITION</h3>
+<p>Calories per serving: 451kcal</p>
+<p>Following nutritional information is per 100g:</p>
+<ul>
+<li>Energy 653kJ</li>
+<li>Calories 156kcal</li>
+<li>Fat 3.5g</li>
+<li>Of which saturates 1.5g</li>
+<li>Carbohydrates 24.2g</li>
+<li>Of which sugars 3.0g</li>
+<li>Protein 6.1g</li>
+<li>Salt 1.07g</li>
+</ul>
+</div>
+<div class="recipeCard__footer">
+<h3>RECIPE CARD</h3>
+<p>Find this week's recipe cards, complete with cooking methods, in our handy <a href="https://pastaevangelists.com/menus" target="_blank"> <strong>Recipes Archive</strong> </a>.</p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>crustaceans</s:tag>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>gluten</s:tag>
+    <s:tag>milk</s:tag>
+    <s:tag>section-favourites</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/7160179884141</id>
+      <title>Regular</title>
+      <s:price currency="GBP">9.75</s:price>
+      <s:sku>RK-00240-SNG-LOBSTFILLED</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/7160179884141</id>
+      <title>Double Portion (Serves 2)</title>
+      <s:price currency="GBP">18.50</s:price>
+      <s:sku>RK-00241-DBL-LOBSTFILLED</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/6704379986029</id>
+    <published>2025-10-08T11:51:44+01:00</published>
+    <updated>2025-10-08T11:51:44+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/mac-and-cheese-with-black-truffle-fresh-marjoram-1"/>
+    <title>Truffle mac &amp; cheese</title>
+    <s:type>Sub - Meal</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-truffle-mac-cheese-31394606284909.jpg?v=1710255306"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Meal<br>
+        <strong>Price: </strong>
+            8.00 - 15.20
+            <a href="https://pastaevangelists.com/products/mac-and-cheese-with-black-truffle-fresh-marjoram-1">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div id="recipeCard">
+<div class="recipeCard__description">
+<p><span>In our extravagant truffle mac'n'cheese, our chefs look to the Central Italian region of Umbria for inspiration. The Urbani family, from the regional capital of Perugia, has been dedicated to exceptional truffles (which are munificent in Umbria) with love &amp; passion for six generations.</span></p>
+<p><span>Whilst it's fair to assume that Constantine Urbani (who founded Urbani Truffles all the way back in 1852) likely wouldn't have recognised mac'n'cheese (this Italo-American staple came later), we believe he would've heartily approved of our chefs' recipe, which combines several varieties of Italian cheese with his descendants' sumptuous summer truffle. </span></p>
+<p><span>This rich and truffle-laden mac'n'cheese has become a cult favourite for Pasta Evangelists customers, and comes with the recommendation of our 3 Michelin-starred chef Giancarlo Perbellini. Follow the instructions we include with your kit and enjoy a 5* pasta dish in 5 minutes.</span></p>
+<p>Note: Please consume or freeze our pasta and sauces within 2 days of delivery</p>
+</div>
+<div class="recipeCard__method">
+<h3>METHOD</h3>
+<ol type="1">
+<li>Preheat your oven to 200°C (180°C fan) and place a baking tray in the middle of the oven.</li>
+<li>Remove the card sleeve and the film from the pasta but leave it in its card box.</li>
+<li>Place the pasta in its box directly onto the hot baking tray and cook for 25 minutes, until piping hot.</li>
+<li>Remove your pasta from the oven and allow it to rest for 5 minutes before serving. Buon appetito!</li>
+</ol>
+</div>
+<div class="recipeCard__ingredients">
+<h3>INGREDIENTS</h3>
+<p>Allergens in <strong>BOLD &amp; CAPITALISED:</strong></p>
+<div>Truffle Velouté Sauce (64.9%) (Water, <strong>MILK</strong>, Cream (<strong>MILK</strong>), Unsalted Butter (<strong>MILK</strong>), <strong>WHEAT </strong>Flour (<strong>WHEAT </strong>Flour, Calcium Carbonate, Niacin, Iron, Thiamin), Onion, Truffle Sauce (1.2%) (Mushrooms, Extra Virgin Olive Oil, Sunflower Oil, Black Olives, Summer Truffle Breakings (0.06%) (Tuber aestivum Vitt.), Water, Flavouring, Salt, Lemon Juice), Vegetable Boullion (Salt, Yeast Extract, Maltodextrin, Onion Powder, Leek Powder, Sugar, Brown Sugar, Dehydrated Potato, Carrot Powder, Sunflower Oil, Lovage Root Powder, Curcuma, Flavouring, Parsley Extract), Salt, Sage, Thyme, Garlic, Nutmeg, Black Pepper), Mezze Maniche Pasta (Durum <strong>WHEAT</strong>, Semolina, Water), Mature Cheddar Cheese (<strong>MILK</strong>) (4.7%), Emmental Cheese (<strong>MILK</strong>), Hard Cheese (<strong>MILK</strong>).</div>
+<div><strong> </strong></div>
+<p>Net weight: 385g</p>
+</div>
+<div class="recipeCards__allergens">
+<h3>ALLERGENS</h3>
+<p>In addition to the recipe-specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintain safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</p>
+</div>
+<div class="recipeCard__nutrition">
+<h3>NUTRITION</h3>
+<p>Calories per serving: 778kcal</p>
+<p><em>An adult needs around 2000kcal per day</em></p>
+<p>Following nutritional information is per 100g:</p>
+<ul>
+<li>Energy 846kJ</li>
+<li>Calories 202kcal</li>
+<li>Fat 9.3g</li>
+<li>Of which saturates 5.5g</li>
+<li>Carbohydrates 22.1g</li>
+<li>Of which sugars 2.0g</li>
+<li>Protein 7.2g</li>
+<li>Salt 0.69g</li>
+</ul>
+</div>
+<div class="recipeCard__footer">
+<h3>RECIPE CARD</h3>
+<p>Find this week's recipe cards, complete with cooking methods, in our handy <a href="https://pastaevangelists.com/menus" target="_blank"> <strong>Recipes Archive</strong> </a>.</p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>celery</s:tag>
+    <s:tag>cooking-time:20</s:tag>
+    <s:tag>eggs</s:tag>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>gluten</s:tag>
+    <s:tag>high-protein</s:tag>
+    <s:tag>milk</s:tag>
+    <s:tag>section-favourites</s:tag>
+    <s:tag>section-vegetarian</s:tag>
+    <s:tag>vegetarian</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/6704379986029</id>
+      <title>Regular</title>
+      <s:price currency="GBP">8.00</s:price>
+      <s:sku>RK-00024-SNG-MACCHEESE</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/6704379986029</id>
+      <title>Double Portion (Serves 2)</title>
+      <s:price currency="GBP">15.20</s:price>
+      <s:sku>RK-00025-DBL-MACCHEESE</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/6728889761901</id>
+    <published>2025-10-08T11:51:16+01:00</published>
+    <updated>2025-10-08T11:51:16+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/robertas-lasagna-rustica-with-slow-cooked-beef-shin-ragu-6"/>
+    <title>Beef &amp; Chianti lasagne</title>
+    <s:type>Sub - Meal</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-beef-shin-ragu-lasagne-31394602352749.jpg?v=1710255121"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Meal<br>
+        <strong>Price: </strong>
+            8.00 - 15.20
+            <a href="https://pastaevangelists.com/products/robertas-lasagna-rustica-with-slow-cooked-beef-shin-ragu-6">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div>
+<div class="recipeCard__description">
+<p>Our slow-cooked beef lasagne is gloriously meaty. Whilst inspired by the Italian region of Emilia-Romagna, the home of the traditional beef bolognese, Roberta prefers beef stracotto here, where larger chunks of meat that are cooked until sumptuously tender - rather than the traditional mince of a bolognese sauce. We’ve simmered our beef with a carefully selected blend of aromatics to create a rich ragù which is then layered between soft sheets of lasagne and our velvety, nutmeg-infused béchamel. This northern masterpiece is one of Roberta’s favourites to make as it reminds her of childhood holidays spent in the beautiful, ancient city of Ravenna. The dish is best enjoyed <em>alla rustica</em> - in other words, we like it a little sloppy! The layers should blend together to create a wonderful medley of flavours so that with each mouthful you’re transported to the medieval streets and enchanting <em>piazze</em> of Emilia-Romagna.</p>
+<p>Note: Please consume or freeze our pasta and sauces within 2 days of delivery.</p>
+</div>
+<div class="recipeCard__method">
+<h3>METHOD</h3>
+<ol type="1">
+<li>Preheat your oven to 185°C (175°C fan)  and place a baking tray in the middle of the oven.</li>
+<li>Remove the card sleeve and film from the pasta but leave it in the tray.</li>
+<li>Place the pasta in the tray directly on the baking sheet and cook for 20 minutes, until piping hot.</li>
+<li>Remove your pasta from the oven and allow it to rest for 5 minutes before serving. Buon appetito!</li>
+</ol>
+</div>
+<div class="recipeCard__ingredients">
+<h3>INGREDIENTS</h3>
+<p>Allergens in <strong>BOLD &amp; CAPITALISED:</strong></p>
+<div>Beef &amp; Chianti Sauce (Beef (12.6%), Crushed Tomatoes (Tomatoes, Acidity Regulator: Citric Acid), Tomato Paste, Onion, Carrot, <strong>CELERY</strong>, Chianti Red Wine (<strong>SULPHITES</strong>) (1.9%), Cherry Tomato, Vegetable Oil (Sunflower Oil, Extra Virgin Olive Oil), Beef Stock Paste (Yeast Extract, Beef Stock, Water, Caramel Sugar Syrup, Salt, Onion Powder, Beef Fat, Potato Maltodextrin, Tomato Paste, Dehydrated Potato, Lemon Juice Concentrate, Dried Beef Extract), Water, Garlic Purée, Salt, Corn Starch, Sugar, Rosemary, Sage, Black Pepper, Ground Bay Leaf), Bechamel Sauce (<strong>MILK</strong>, Unsalted Butter (<strong>MILK</strong>), <strong>WHEAT </strong>Flour (with Calcium Carbonate, Niacin, Iron, Thiamin), Salt, Nutmeg Powder, White Pepper Powder), Lasagne Sheet (10.9%) (Durum <strong>WHEAT </strong>Semolina, Water), Hard Cheese (<strong>MILK</strong>).</div>
+<div><br></div>
+<p>Net weight single: 385g</p>
+</div>
+<div class="recipeCards__allergens">
+<h3>ALLERGENS</h3>
+<p>In addition to the recipe-specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintain safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</p>
+<p><span>Whilst we make every effort to remove them during preparation, please be aware that your food may contain parts of bone, shell or pips.</span><span></span></p>
+</div>
+</div>
+<div id="recipeCard">
+<div class="recipeCards__allergens">
+<p><span><span data-sheets-root="1">Packaged in a protective atmosphere.</span></span></p>
+</div>
+<div class="recipeCard__nutrition">
+<h3>NUTRITION</h3>
+<p>Calories per serving: 585kcal</p>
+<p><em>An adult needs around 2000kcal per day</em></p>
+<p>Following nutritional information is per 100g:</p>
+<ul>
+<li>Energy 636kJ</li>
+<li>Calories 152kcal</li>
+<li>Fat 6.7g</li>
+<li>Of which saturates 3.3g</li>
+<li>Carbohydrates 13.4g</li>
+<li>Of which sugars 3.8g</li>
+<li>Protein 10.3g</li>
+<li>Salt 0.80g</li>
+</ul>
+</div>
+<div class="recipeCard__footer">
+<h3>RECIPE CARD</h3>
+<p>Find this week's recipe cards, complete with cooking methods, in our handy <a href="https://pastaevangelists.com/menus" target="_blank"> <strong>Recipes Archive</strong> </a>.</p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>beef</s:tag>
+    <s:tag>celery</s:tag>
+    <s:tag>cooking-time:20</s:tag>
+    <s:tag>eggs</s:tag>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>gluten</s:tag>
+    <s:tag>milk</s:tag>
+    <s:tag>rennet</s:tag>
+    <s:tag>section-favourites</s:tag>
+    <s:tag>sulphites</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/6728889761901</id>
+      <title>Regular</title>
+      <s:price currency="GBP">8.00</s:price>
+      <s:sku>RK-00040-SNG-BEEFLASAGNE</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/6728889761901</id>
+      <title>Double Portion (Serves 2)</title>
+      <s:price currency="GBP">15.20</s:price>
+      <s:sku>RK-00041-DBL-BEEFLASAGNE</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/15227312341375</id>
+    <published>2025-08-26T10:21:16+01:00</published>
+    <updated>2025-08-26T10:21:16+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/5-x-beef-chianti-ragu-5-x-275g-packs"/>
+    <title>5 x Beef &amp; Chianti ragù, 5 x 275g portions</title>
+    <s:type>Sub - Bundle</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-beef-chianti-ragu-275g-33053344432237.jpg?v=1726782542"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Bundle<br>
+        <strong>Price: </strong>
+            20.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="recipeCard__description">
+<p><span>Our signature beef ragù, simmered for hours with Chianti wine until deliciously tender. We recommend pairing beautiful strands of reginette, with this ragù is the pezzo forte (the pièce de résistance) of this special dish.</span></p>
+<p><span>Includes 5 portions, which each serve 1-2</span><span></span></p>
+</div>
+<div class="recipeCard__method">
+<h3>METHOD</h3>
+<p><span>Add 2 tbsp of water used for cooking your pasta and heat sauce through until steaming.</span> Stir through with fresh pasta, we recommend our reginette.</p>
+</div>
+<div class="recipeCard__ingredients">
+<h3>INGREDIENTS</h3>
+<p>Allergens in <strong>BOLD &amp; CAPITALISED:</strong></p>
+<div>
+<meta charset="utf-8">Beef (27.1%), Crushed Tomatoes (Tomatoes, Acidity Regulator: Citric Acid), Tomato Paste, Onion, Carrot, <strong>CELERY</strong>, Chianti Red Wine (<strong>SULPHITES</strong>) (4.1%), Cherry Tomato, Vegetable Oil (Sunflower Oil, Extra Virgin Olive Oil), Beef Stock Paste (Yeast Extract, Beef Stock, Water, Caramel Sugar Syrup, Salt, Onion Powder, Beef Fat, Potato Maltodextrin, Tomato Paste, Dehydrated Potato, Lemon Juice Concentrate, Dried Beef Extract), Water, Garlic Purée, Salt, Corn Starch, Sugar, Rosemary, Sage, Black Pepper, Ground Bay Leaf<br>
+</div>
+<div><br></div>
+<p>Net weight: 1,275g</p>
+</div>
+<div class="recipeCards__allergens">
+<h3>ALLERGENS</h3>
+<p>For allergens, including cereals containing gluten, see ingredients in bold and capital.<br>In addition to the recipe- specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintained safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</p>
+<p>Whilst we make every effort to remove them during preparation, please be aware that your food may contain parts of bone, shell or pips.<br></p>
+</div>
+<div class="recipeCard__nutrition">
+<h3>NUTRITION</h3>
+<p><em>An adult needs around 2000kcal per day</em></p>
+<p>Following nutritional information is per 100g:</p>
+<div class="docs-material companion-enabled" aria-label="Menu bar" role="banner" id="docs-chrome" tabindex="0">
+<div id="docs-additional-bars">
+<div class="name-box-enabled formula-bar-with-name-box-wrapper" id="formula-bar-name-box-wrapper">
+<div class="formula-bar formulabar-disabled" id="formula-bar">
+<div id="t-formula-bar-input-container">
+<div dir="ltr">
+<div id="t-formula-bar-input" spellcheck="false">
+<div aria-autocomplete="list" dir="ltr" role="combobox" class="cell-input disabled-input" tabindex="0">
+<p>Energy 493KJ<br>Energy 118Kcal<br>Fat 5.5g<br>Of which saturates 1.6g<br>Carbohydrate 5.0g<br>Of which sugars 3.9g<br>Protein 10.5g<br>Salt 0.97g</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>2024-09-02</s:tag>
+    <s:tag>2024-09-09</s:tag>
+    <s:tag>2024-09-16</s:tag>
+    <s:tag>2024-09-23</s:tag>
+    <s:tag>beef</s:tag>
+    <s:tag>celery</s:tag>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>section-mix-and-match</s:tag>
+    <s:tag>sulphites</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/15227312341375</id>
+      <title>Default Title</title>
+      <s:price currency="GBP">20.00</s:price>
+      <s:sku>BN-00354-BUN-BEEFRAGUSAUCEBUNDLE</s:sku>
+      <s:grams>1375</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/7146264559725</id>
+    <published>2025-08-25T08:55:44+01:00</published>
+    <updated>2025-08-25T08:55:44+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/olive-focaccia"/>
+    <title>Olive focaccia</title>
+    <s:type>Sub - Side</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-olive-focaccia-new-31404483969133.jpg?v=1710349266"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Side<br>
+        <strong>Price: </strong>
+            4.50 - 8.50
+            <a href="https://pastaevangelists.com/products/olive-focaccia">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div id="recipeCard">
+<div class="recipeCard__description">
+<p>Imagine yourself lounging in the long, luxurious shadows of the Italian afternoon sun, enveloped on all sides by the deep azure of the Ligurian sea. You’re on the Italian Riviera, in the town of Recco, to be precise. While many famous culinary staples can be traced back to this region, perhaps there is none more firmly established in the pantheon of Italian gastronomy than the humble focaccia bread. Italian food traditions dictate that this bread is made with water, flour, and oil but many now also scatter its surface with fresh herbs, garlic, or even onion.</p>
+<p>We maintain that the best accompaniment to almost any meal is a warm focaccia alla genovese, or Genoese focaccia, which is sometimes topped, as here, with a generous handful of olives. Our friends at Tossini, who bake this special focaccia, bring us everything that should be celebrated about this Ligurian delicacy: a traditionally thin crust, soft dough to soak up every drop of pure, Italian olive oil and a crisp bite to finish. A truly miraculous concoction that we can’t wait for you to enjoy.</p>
+</div>
+<div class="recipeCard__ingredients">
+<h3>INGREDIENTS</h3>
+<p>Allergens in <strong>BOLD &amp; CAPITALISED:</strong></p>
+<div>
+<span>Ingredient List:</span><br><span><strong>WHEAT</strong> Flour, Olives (31.5%), Water, Vegetable Sunflower Oil, Extra Virgin Olive Oil, Yeast, Salt, Malt Extract (<strong>BARLEY</strong>, Corn), Flavours.</span>
+</div>
+<div><span></span></div>
+</div>
+<div class="recipeCards__allergens">
+<h3>ALLERGENS</h3>
+<p>In addition to the recipe-specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintain safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</p>
+</div>
+<div class="recipeCard__nutrition">
+<h3>NUTRITION</h3>
+<p><span>Following nutritional information as per 100g:</span><br><span>Energy 1333 KJ</span><br><span>Energy 318 Kcal</span><br><span>Fat 15.7g</span><br><span>Of which saturates 2.2g</span><br><span>Carbohydrate 37.8g</span><br><span>Of which sugars 0.9g</span><br><span>Protein 5.2g</span><br><span>Salt 1.0g</span></p>
+<ul></ul>
+</div>
+<div class="recipeCard__footer">
+<h3>RECIPE CARD</h3>
+<p>Find this week's recipe cards, complete with cooking methods, in our handy <a href="https://pastaevangelists.com/menus" target="_blank"> <strong>Recipes Archive</strong> </a>.</p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>addon</s:tag>
+    <s:tag>bundle-testing</s:tag>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>gluten</s:tag>
+    <s:tag>instant</s:tag>
+    <s:tag>no-freeze</s:tag>
+    <s:tag>section-accompaniments</s:tag>
+    <s:tag>upsell</s:tag>
+    <s:tag>vegetarian</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/7146264559725</id>
+      <title>Regular</title>
+      <s:price currency="GBP">4.50</s:price>
+      <s:sku>FG-00230-SNG-FOCACCIAOLIVE</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/7146264559725</id>
+      <title>Double Portion (Serves 2)</title>
+      <s:price currency="GBP">8.50</s:price>
+      <s:sku>FG-00231-DBL-FOCACCIAOLIVE</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/15227352449407</id>
+    <published>2025-08-07T11:54:49+01:00</published>
+    <updated>2025-08-07T11:54:49+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/5-x-mushroom-sauce-5-x-275g-portions"/>
+    <title>5 x Mushroom sauce, 5 x 275g portions</title>
+    <s:type>Sub - Bundle</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-wild-mushroom-sauce-275g-33053326803053.jpg?v=1726783445"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Bundle<br>
+        <strong>Price: </strong>
+            20.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="recipeCard__description">
+<p>Italy’s Alps and Apennine mountains are flourishing grounds for its citizens’ favourite mushrooms. It’s these wonderful mushrooms which are the inspiration for our mushroom sauce. Pair with our fresh rigatoni pasta for a deliciously authentic dish.</p>
+<p><span>Includes 5 portions, which each serve 1-2</span></p>
+</div>
+<div class="recipeCard__method">
+<h3>METHOD</h3>
+<p>Add 2 tbsp of water used for cooking your pasta and heat sauce through until steaming. Stir through with fresh pasta, we recommend our rigatoni.</p>
+</div>
+<div class="recipeCard__ingredients">
+<h3>INGREDIENTS</h3>
+<p>Allergens in <strong>BOLD &amp; CAPITALISED:</strong></p>
+<div>Mushroom (33.8%), Water, Single Cream (<strong>MILK</strong>), Onion, Vegetable Oil (Sunflower Oil, Extra Virgin Olive Oil), Garlic, Tamari <strong>SOYA </strong>Sauce (Water, <strong>SOYBEANS</strong>, Salt, Spirit vinegar), Mushroom Stock (Mushroom Juice Concentrate, Yeast Extract, Water, Salt, Sugar, Porcini Powder, Maize Starch), Corn Starch, Dried Mushroom, Salt, Cider Vinegar, Sugar, Tarragon, Vegetable Stock (Salt, Yeast Extract, Maltodextrin (Potato, Maize), Onion Powder, Leek Powder, Sugar, Brown Sugar, Dehydrated Potato, Carrot Powder, Sunflower Oil, Lovage Root Powder, Turmeric, Flavouring, Parsley Extract), Black Pepper</div>
+<div><br></div>
+<p>Net weight: 1,275g</p>
+</div>
+<div class="recipeCards__allergens">
+<h3>ALLERGENS</h3>
+<p>For allergens, including cereals containing gluten, see ingredients in bold and capital.<br>In addition to the recipe- specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintained safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</p>
+<p>Whilst we make every effort to remove them during preparation, please be aware that your food may contain parts of bone, shell or pips.<br></p>
+</div>
+<div class="recipeCard__nutrition">
+<h3>NUTRITION</h3>
+<p>Calories per serving: 248kcal</p>
+<p><em>An adult needs around 2000kcal per day</em></p>
+<p>Following nutritional information is per 100g:</p>
+<div id="docs-chrome" role="banner" aria-label="Menu bar" class="docs-material companion-enabled" tabindex="0">
+<div id="docs-additional-bars">
+<div id="formula-bar-name-box-wrapper" class="name-box-enabled formula-bar-with-name-box-wrapper">
+<div id="formula-bar" class="formula-bar formulabar-disabled">
+<div id="t-formula-bar-input-container">
+<div dir="ltr">
+<div spellcheck="false" id="t-formula-bar-input">
+<div class="cell-input disabled-input" role="combobox" dir="ltr" aria-autocomplete="list" tabindex="0">Energy 373KJ<br>Energy 90Kcal<br>Fat 6.9g<br>Of which saturates 3.0g<br>Carbohydrate 4.6g<br>Of which sugars 2.4g<br>Protein 1.9g<br>Salt 1.28g<br>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="formula-bar-dragger" class="formula-bar-hoverable"></div>
+<div id="waffle-editorsized-bar">
+<div id="waffle-db-delegation-banner-id"></div>
+<div id="waffle-dbsource-configbar-id"></div>
+<div id="waffle-filterbar-id"></div>
+</div>
+</div>
+<div id="docs-transient-bar-container"></div>
+<div id="docs-palettes"></div>
+</div>
+<div id="docs-texteventtargetbrailleoffsetcalculator"></div>
+</div>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>2024-09-02</s:tag>
+    <s:tag>2024-09-09</s:tag>
+    <s:tag>2024-09-16</s:tag>
+    <s:tag>2024-09-23</s:tag>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>milk</s:tag>
+    <s:tag>section-mix-and-match</s:tag>
+    <s:tag>soya</s:tag>
+    <s:tag>vegetarian</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/15227352449407</id>
+      <title>Default Title</title>
+      <s:price currency="GBP">20.00</s:price>
+      <s:sku>BN-00355-BUN-MUSHROOMSAUCEBUNDLE</s:sku>
+      <s:grams>1375</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/6579135774829</id>
+    <published>2025-06-16T13:18:15+01:00</published>
+    <updated>2025-06-16T13:18:15+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/tempus-charcuterie-platter-for-2-3-award-winning-6"/>
+    <title>Charcuterie platter for 2-3</title>
+    <s:type>Sub - Side</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-charcuterie-platter-for-2-3-31404482035821.jpg?v=1710348903"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Side<br>
+        <strong>Price: </strong>
+            8.50
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div id="recipeCard">
+<div class="recipeCard__description">
+<p>In Italy, it's typical to enjoy a selection of cooked and cured meats - known as charcuterie - as part of the antipasti shared before a meal, often over an aperitivo (pre-dinner drink).</p>
+<p>Records of charcuterie date back to the Roman period when laws were written to regulate the process of producing meat for consumption. In the 15th century, there were merchants' guilds specifically for charcutiers, demonstrating the rich history of this craft.</p>
+<p>In our charcuterie platter, which serves 2-3 as an antipasti selection, we bring you:</p>
+<p><strong>Salami Milano,</strong> a timeless Italian delicacy crafted from premium cuts of pork with seasoning.</p>
+<p><strong>Coppa,</strong> one of the most popular cuts in the world of salume, this coppa is aromatic, spiced and delicate.</p>
+<p><strong>Prosciutto,</strong> This trademark ham epitomises Italy's approach to making excellent salume. This is an air-dried ham lightly smoked and seasoned.</p>
+<p>Note: Please consume or freeze our pasta and sauces within 2 days of delivery.</p>
+</div>
+<div class="recipeCard__ingredients">
+<h3>INGREDIENTS</h3>
+<p>Allergens in <strong>BOLD &amp; CAPITALISED:</strong></p>
+<div>
+<p>Prosciutto - Pork Leg, Salt; Preservative: Potassium Nitrate (E 252).</p>
+<p>Salame Milano - Pork Meat, Salt, Dextrose, Spices, Favourings; Antioxidant: Sodium Ascorbate (E301), Preservatives: Sodium Nitrite (E250), Potassium Nitrate (E252).</p>
+<p>Coppa - Pork Neck, Salt, Dextrose, Sugar, Spices, Natural Flavourings; Antioxidant: Sodium Ascorbate (E301), Preservatives: Sodium Nitrite (E250),<br>Potassium Nitrate (E252).</p>
+</div>
+<div><br></div>
+<div><br></div>
+</div>
+<div class="recipeCard__footer">
+<h3>RECIPE CARD</h3>
+<p>Find this week's recipe cards, complete with cooking methods, in our handy <a href="https://pastaevangelists.com/menus" target="_blank" data-mce-href="https://pastaevangelists.com/menus"> <strong>Recipes Archive</strong> </a>.</p>
+</div>
+<div class="recipeCard__nutrition">
+<h3>NUTRITION</h3>
+<p>Following nutritional information is per 100g:</p>
+<p><strong>Prosciutto</strong><br>Energy 940 KJ<br>Energy 225Kcal<br>Fat 13.0g<br>Of which saturates 4.5g<br>Carbohydrate 0g<br>Of which sugars 0g<br>Protein 27.0g<br>Salt  5.50g</p>
+<p><strong>Salami Milano</strong><br>Energy 1470 KJ<br>Energy 354 Kcal<br>Fat 28.0g<br>Of which saturates 10.2g<br>Carbohydrate 0.5g<br>Of which sugars 0.5g<br>Protein 25.0g<br>Salt 4.00g</p>
+<p><strong>Coppa</strong><br>Energy 1379 KJ<br>Energy 332 Kcal<br>Fat 26.0g<br>Of which saturates 12g<br>Carbohydrate 0.5g<br>Of which sugars 0.5g<br>Protein 24.0g<br>Salt 4.00g<br> <br></p>
+</div>
+<div class="recipeCards__allergens">
+<h3>ALLERGENS</h3>
+<p>In addition to the recipe-specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintain safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>2023-02-27</s:tag>
+    <s:tag>2023-03-06</s:tag>
+    <s:tag>2023-03-13</s:tag>
+    <s:tag>2023-03-20</s:tag>
+    <s:tag>2023-03-27</s:tag>
+    <s:tag>2023-04-03</s:tag>
+    <s:tag>2023-04-10</s:tag>
+    <s:tag>2023-04-17</s:tag>
+    <s:tag>2023-04-24</s:tag>
+    <s:tag>2023-05-01</s:tag>
+    <s:tag>2023-05-08</s:tag>
+    <s:tag>2023-05-15</s:tag>
+    <s:tag>2023-05-22</s:tag>
+    <s:tag>2023-05-29</s:tag>
+    <s:tag>2023-06-05</s:tag>
+    <s:tag>2023-06-12</s:tag>
+    <s:tag>2023-06-19</s:tag>
+    <s:tag>2023-06-26</s:tag>
+    <s:tag>2023-07-03</s:tag>
+    <s:tag>2023-07-10</s:tag>
+    <s:tag>2023-07-17</s:tag>
+    <s:tag>2023-07-24</s:tag>
+    <s:tag>2023-07-31</s:tag>
+    <s:tag>2023-08-07</s:tag>
+    <s:tag>2023-08-14</s:tag>
+    <s:tag>2023-08-21</s:tag>
+    <s:tag>2023-08-28</s:tag>
+    <s:tag>2023-09-04</s:tag>
+    <s:tag>2023-09-11</s:tag>
+    <s:tag>2023-09-18</s:tag>
+    <s:tag>2023-09-25</s:tag>
+    <s:tag>2023-10-02</s:tag>
+    <s:tag>2023-10-09</s:tag>
+    <s:tag>2023-10-16</s:tag>
+    <s:tag>2023-10-23</s:tag>
+    <s:tag>bundle-testing</s:tag>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>instant</s:tag>
+    <s:tag>pork</s:tag>
+    <s:tag>section-accompaniments</s:tag>
+    <s:tag>seepack</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/6579135774829</id>
+      <title>Default Title</title>
+      <s:price currency="GBP">8.50</s:price>
+      <s:sku>FG-00078-SNG-MEATANTIPASTI</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/6985102065773</id>
+    <published>2025-06-16T13:16:37+01:00</published>
+    <updated>2025-06-16T13:16:37+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/antipasti-meal-deal-1"/>
+    <title>Antipasti meal deal</title>
+    <s:type>Sub - Bundle</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-antipasti-meal-deal-32107148640365.jpg?v=1717405808"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Bundle<br>
+        <strong>Price: </strong>
+            16.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div>
+<b>Each Meal Deal contains:</b><br>
+</div>
+<div id="recipeCard">
+<div class="recipeCard__description">
+<ul>
+<li>
+<span>1 </span><span>x Tomato focaccia</span><span> (single portion) </span>
+</li>
+<li><span>1 x Creamy burrata cheese</span></li>
+<li>1 x Charcuterie Platter for 2-3</li>
+</ul>
+<br>
+<p><span style="font-weight: 400;">Get your restaurant-at-home experience off to an authentically Italian start with our Antipasti Meal Deal. </span>Featuring our award-winning charcuterie platter of salami Milano, coppa and prosciutto, alongside our customer favourite tomato focaccia and deliciously creamy burrata cheese. Just make sure to leave space for <em>secondi</em>! </p>
+<div class="recipeCard__description">
+<i data-stringify-type="italic"></i><br>
+</div>
+<div class="recipeCard__description"><i data-stringify-type="italic">Note: Please consume or freeze our pasta and sauces on the day of delivery. From time to time we may substitute some items in the Meal Deal in order to ensure you receive the freshest produce.</i></div>
+<div class="recipeCard__description">
+<i data-stringify-type="italic"></i><br>
+</div>
+<div class="recipeCard__description">
+<i data-stringify-type="italic"></i><br>
+</div>
+</div>
+<div class="recipeCard__method">
+<h3>METHOD</h3>
+Tomato focaccia<br><a href="https://pastaevangelists.com/products/creamy-burrata-cheese">Creamy burrata cheese</a><br><a href="https://pastaevangelists.com/products/tempus-charcuterie-platter-for-2-3-award-winning-6" target="_blank"><span>Charcuterie Platter</span></a><br>
+</div>
+<div>
+<span></span><br>
+</div>
+<p> <br></p>
+<div class="recipeCard__ingredients">
+<h3>INGREDIENTS</h3>
+<p>Allergens in <strong>BOLD &amp; CAPITALISED:</strong></p>
+<p><span style="text-decoration: underline;">Tomato focaccia</span></p>
+<p><strong data-mce-fragment="1">WHEAT</strong><span data-mce-fragment="1"> Flour, Cherry Tomatoes 31.5%, Water, Vegetable Oils (Refined High Oleic Sunflower Oil, Refined High Oleic Safflower Oil), Extra Virgin Olive Oil, Yeast, Salt, Malt Extract (</span><strong data-mce-fragment="1">BARLEY</strong><span data-mce-fragment="1">, Corn), Rosemary, Sage, Laurel, Fennel Seeds, Coriander Seeds, Oregano, Parsley, Garlic, Marjoram, Flavours.</span></p>
+<p><span style="text-decoration: underline;">Creamy burrata cheese</span></p>
+<p><meta charset="utf-8"><strong>MILK,</strong> UHT CREAM, Salt, Lactic Ferments, Microbical Rennet.<br></p>
+<p><span style="text-decoration: underline;">Charcuterie Platter</span></p>
+<p><span>Salami Milano: (Pork Meat (Origin: EU) (95%), Salt, Fennel Seeds (0,6%), Dextrose, Spices,<br>Flavourings, Antioxidant: E301; Preservative: E250, E252)<br>Coppa: (Pork Neck (Origin: EU) (97%), Salt, Natural Flavourings, Dextrose, Wine,<br>Antioxidant: E301 Preservatives: E250, E252)<br>Prosciutto: (Pork Leg (Origin: EU) (96%), Salt, Preservatives: E252)</span></p>
+<p> <br></p>
+</div>
+<div class="recipeCards__allergens">
+<h3>ALLERGENS</h3>
+<p>In addition to the recipe-specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintain safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</p>
+</div>
+<div class="recipeCard__nutrition">
+<h3>NUTRITION</h3>
+<p>Check individual items for calorie information.<br></p>
+<ul></ul>
+</div>
+<div class="recipeCard__footer"><br></div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>gluten</s:tag>
+    <s:tag>milk</s:tag>
+    <s:tag>non-chef</s:tag>
+    <s:tag>non-London-box</s:tag>
+    <s:tag>pork</s:tag>
+    <s:tag>section-bundles</s:tag>
+    <s:tag>section-bundles-for-2</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/6985102065773</id>
+      <title>Default Title</title>
+      <s:price currency="GBP">16.00</s:price>
+      <s:sku>BN-00114-BUN-ANTIPASTIBUNDLE</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/15100198814079</id>
+    <published>2025-05-28T12:52:11+01:00</published>
+    <updated>2025-05-28T12:52:11+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/chicken-cacciatora-with-egg-fusilli"/>
+    <title>Chicken Cacciatora with Egg Fusilli</title>
+    <s:type>Sub - Meal</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-chicken-cacciatora-with-egg-fusilli-new-1169596520.jpg?v=1748017480"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Meal<br>
+        <strong>Price: </strong>
+            8.00 - 15.20
+            <a href="https://pastaevangelists.com/products/chicken-cacciatora-with-egg-fusilli">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div id="recipeCard">
+<div class="recipeCard__description">
+<p>Chicken Cacciatora, or "Pollo alla Cacciatora," is a classic Italian dish that translates to "hunter’s chicken," with its origins rooted in rustic, country-style cooking. </p>
+<p>The sauce is typically made by simmering tender chicken pieces in a rich mixture of tomatoes, onions, garlic, and bell peppers, often enhanced with olives, capers, and a splash of red wine or vinegar. The dish was traditionally prepared by hunters using simple, readily available ingredients, making it a hearty, flavorful meal that reflects the Italian countryside. Chicken Cacciatora remains a beloved Italian comfort food, appreciated for its depth of flavor and rustic charm.<br></p>
+<p>Note: Please consume or freeze our pasta and sauces within 2 days of delivery.</p>
+</div>
+<div class="recipeCard__method">
+<h3>METHOD</h3>
+<ol type="1">
+<li>Bring a large saucepan of water to the boil. Salt the water (around ½tbsp per litre). The pasta won't absorb it all, but it's important the water is “as salty as the Mediterranean” for maximum flavour.</li>
+<li>Cook the pasta in the boiling water for 3-4 minutes. Stir regularly to prevent sticking.</li>
+<li>Whilst the pasta cooks, put the sauce in a pan and add 2tbsp (30ml) of the boiling pasta cooking water. Take care to ensure you squeeze all the sauce from the pouch. Gently heat until steaming and then turn off the heat.</li>
+<li>Lift the pasta out of the water and transfer to the sauce. Toss gently to coat.</li>
+<li>Sprinkle over the cheese. Serve immediately. Buon appetito!</li>
+</ol>
+</div>
+<div class="recipeCard__ingredients">
+<h3>INGREDIENTS</h3>
+<p>Allergens in <strong>BOLD &amp; CAPITALISED:</strong></p>
+<p>Chicken Cacciatora Sauce (51%) (Chicken (29%), Crushed Tomato (Tomatoes, Acidity Regulator: Citric Acid), Tomato Paste, Kalamata Olives Pitted (Water, Red Wine Vinegar, Sea Salt, Grape Must), Red Pepper, Red Onion, White Wine (<strong>SULPHITES</strong>), Oils (Sunflower, Extra Virgin Olive Oil), Garlic Puree, Chicken Bouillon (Chicken, Maltodextrin, Chicken Stock, Yeast Extract, Salt, Chicken Fat, Sugar, Lemon Juice Concentrate, Dried Onion, Concentrated Chicken Extract), Salt, Water, Corn Starch, Sugar, Chilli Flakes, Oregano, Smoked Paprika Powder, Bay Leaf), Egg Pasta (46.7%) (Durum <strong>WHEAT </strong>Semolina, Pasteurised Whole Liquid <strong>EGG </strong>(9.5%)), Parmigiano Reggiano Cheese (<strong>MILK</strong>)</p>
+<p>Net weight: 365g</p>
+</div>
+<div class="recipeCards__allergens">
+<h3>ALLERGENS</h3>
+<p>In addition to the recipe-specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintain safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</p>
+</div>
+<div class="recipeCard__nutrition">
+<h3>NUTRITION</h3>
+<p>Calories per serving: 854kcal</p>
+<p><em>An adult needs around 2000kcal per day</em></p>
+<div class="docs-material companion-enabled" aria-label="Menu bar" role="banner" id="docs-chrome" tabindex="0">
+<div id="docs-additional-bars">
+<div class="name-box-enabled formula-bar-with-name-box-wrapper" id="formula-bar-name-box-wrapper">
+<div class="formula-bar formulabar-disabled" id="formula-bar">
+<div id="t-formula-bar-input-container">
+<div dir="ltr">
+<div id="t-formula-bar-input" spellcheck="false">
+<div aria-autocomplete="list" dir="ltr" role="combobox" class="cell-input disabled-input" tabindex="0">Following nutritional information as per 100g:<br>Energy 903 KJ<br>Energy 234 Kcal<br>Fat 7.9g<br>Of which saturates 2.1g<br>Carbohydrate 25.5g<br>Of which sugars 2.5g<br>Protein 10.3g<br>Salt 0.88g<br><br>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="formula-bar-hoverable" id="formula-bar-dragger"><br></div>
+<div id="waffle-editorsized-bar">
+<div id="waffle-db-delegation-banner-id"><br></div>
+</div>
+</div>
+</div>
+</div>
+<div class="recipeCard__footer">
+<h3>RECIPE CARD</h3>
+<p>Find this week's recipe cards, complete with cooking methods, in our handy <a href="https://pastaevangelists.com/menus" target="_blank"> <strong>Recipes Archive</strong> </a>.</p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>5-a-day:1</s:tag>
+    <s:tag>egg</s:tag>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>gluten</s:tag>
+    <s:tag>milk</s:tag>
+    <s:tag>poultry</s:tag>
+    <s:tag>rennet</s:tag>
+    <s:tag>section-favourites</s:tag>
+    <s:tag>sulphites</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/15100198814079</id>
+      <title>Regular</title>
+      <s:price currency="GBP">8.00</s:price>
+      <s:sku>RK-00350-SNG-CHICKCACCIATORA</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/15100198814079</id>
+      <title>Double Portion (Serves 2)</title>
+      <s:price currency="GBP">15.20</s:price>
+      <s:sku>RK-00351-DBL-CHICKCACCIATORA</s:sku>
+      <s:grams>850</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/15100164407679</id>
+    <published>2025-05-27T10:54:59+01:00</published>
+    <updated>2025-05-27T10:54:59+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/bolognese-with-tagliatelle"/>
+    <title>Bolognese Ragù with Egg Tagliatelle</title>
+    <s:type>Sub - Meal</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-bolognese-ragu-with-egg-tagliatelle-new-1169596521.jpg?v=1748017484"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Meal<br>
+        <strong>Price: </strong>
+            8.00 - 15.20
+            <a href="https://pastaevangelists.com/products/bolognese-with-tagliatelle">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div id="recipeCard">
+<div class="recipeCard__description">
+<p>Our sauce combines tender meat, vegetables and a blend of  aromatic herbs. All simmered with tomato paste, white wine, and spices for a rich, savory flavor.</p>
+<p>Bolognese, or "Ragù alla Bolognese," originates from Bologna, Italy, where it has been a staple of local cuisine for centuries, back to the 18th century.</p>
+<p>The modern version we recognise today evolved in the late 19th century, with the addition of tomatoes, which became more widely available. Traditionally served with tagliatelle in Bologna, Bolognese sauce was initially a rich, meaty dish, simmered slowly to develop deep flavors. The dish spread internationally, gaining popularity in many countries, particularly after World War II, and is now enjoyed in various forms across the globe, often paired with different pasta shapes.<br></p>
+<p>Note: Please consume or freeze our pasta and sauces within 2 days of delivery.</p>
+</div>
+<div class="recipeCard__method">
+<h3>METHOD</h3>
+<ol type="1">
+<li>Bring a large saucepan of water to the boil. Salt the water (around ½tbsp per litre). The pasta won't absorb it all, but it's important the water is “as salty as the Mediterranean” for maximum flavour.</li>
+<li>Cook the pasta in the boiling water for 3-4 minutes. Stir regularly to prevent sticking.</li>
+<li>Whilst the pasta cooks, put the sauce in a pan and add 2tbsp (30ml) of the boiling pasta cooking water. Take care to ensure you squeeze all the sauce from the pouch. Gently heat until steaming and then turn off the heat.</li>
+<li>Lift the pasta out of the water and transfer to the sauce. Toss gently to coat.</li>
+<li>Sprinkle over the cheese. Serve immediately. Buon appetito!</li>
+</ol>
+</div>
+<div class="recipeCard__ingredients">
+<h3>INGREDIENTS</h3>
+<p>Allergens in <strong>BOLD &amp; CAPITALISED:</strong></p>
+<p>Bolognese Ragu Sauce (49.3%) (Minced Pork (8.6%), Tomatoes, Minced Beef (6.6%), Tomato Paste, Onion, Carrot, <strong>CELERY</strong>, White Wine (<strong>SULPHITES</strong>), Cherry Tomato, Vegetable Oil (Sunflower Oil, Extra Virgin Olive Oil), Pancetta (Pork Meat, Salt, Dextrose, Glucose Syrup, Preservatives: Potassium Nitrate, Sodium Nitrite, Antioxidant: Sodium Ascorbate, Natural Flavouring, Spices), Water, Salt, Garlic, Chicken Bouillon (Water, Chicken, Yeast Extract, Salt, Dehydrated Potato, Chicken Fat, Sunflower Oil), Corn Starch, Rosemary, Sage, Sugar, Black Pepper, Ground Bay Leaf), Egg Durum WHEAT Pasta (45.2%) (Durum <strong>WHEAT </strong>Semolina, Pasteurised Whole Liquid EGG (9.2%), Water), Parmigiano Reggiano PDO Cheese (<strong>MILK</strong>)</p>
+<p>Net weight: 365g</p>
+</div>
+<div class="recipeCards__allergens">
+<h3>ALLERGENS</h3>
+<p>In addition to the recipe-specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintain safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</p>
+</div>
+<div class="recipeCard__nutrition">
+<h3>NUTRITION</h3>
+<p>Calories per serving: 761kcal</p>
+<p><em>An adult needs around 2000kcal per day</em></p>
+<div id="docs-chrome" role="banner" aria-label="Menu bar" class="docs-material companion-enabled" tabindex="0">
+<div id="docs-additional-bars">
+<div id="formula-bar-name-box-wrapper" class="name-box-enabled formula-bar-with-name-box-wrapper">
+<div id="formula-bar" class="formula-bar formulabar-disabled">
+<div id="t-formula-bar-input-container">
+<div dir="ltr">
+<div spellcheck="false" id="t-formula-bar-input">
+<div class="cell-input disabled-input" role="combobox" dir="ltr" aria-autocomplete="list" tabindex="0">Following nutritional information as per 100g:<br>Energy 878KJ<br>Energy 209Kcal<br>Fat 6.1g<br>Of which saturates 2.4g<br>Carbohydrate 26.5g<br>Of which sugars 2.6g<br>Protein 10.6g<br>Salt 0.66g<br>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="waffle-editorsized-bar">
+<div id="waffle-db-delegation-banner-id"><br></div>
+</div>
+</div>
+</div>
+</div>
+<div class="recipeCard__footer">
+<h3>RECIPE CARD</h3>
+<p>Find this week's recipe cards, complete with cooking methods, in our handy <a href="https://pastaevangelists.com/menus" target="_blank"> <strong>Recipes Archive</strong> </a>.</p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>5-a-day:1</s:tag>
+    <s:tag>beef</s:tag>
+    <s:tag>celery</s:tag>
+    <s:tag>egg</s:tag>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>gluten</s:tag>
+    <s:tag>milk</s:tag>
+    <s:tag>pork</s:tag>
+    <s:tag>rennet</s:tag>
+    <s:tag>section-favourites</s:tag>
+    <s:tag>sulphites</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/15100164407679</id>
+      <title>Regular</title>
+      <s:price currency="GBP">8.00</s:price>
+      <s:sku>RK-00352-SNG-BOLOGNESE</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/15100164407679</id>
+      <title>Double Portion (Serves 2)</title>
+      <s:price currency="GBP">15.20</s:price>
+      <s:sku>RK-00353-DBL-BOLOGNESE</s:sku>
+      <s:grams>850</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/6795358470253</id>
+    <published>2025-04-17T12:43:42+01:00</published>
+    <updated>2025-04-17T12:43:42+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/kids-double-portion-rigatoni-with-a-datterini-tomato-mascarpone-sauce"/>
+    <title>Kids cherry tomato &amp; fresh basil sauce with canestri (double portion)</title>
+    <s:type>Sub - Kids Meal</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-kids-pomodoro-sauce-with-rigatoni-double-portion-31404483248237.jpg?v=1710349086"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Kids Meal<br>
+        <strong>Price: </strong>
+            6.50
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div id="recipeCard">
+<div class="recipeCard__description">
+<p><span style="font-size: 0.875rem;"><span>Pomodoro e basilico – two of Italy's finest ingredients – come together to create something sublime. Our tomato and fresh basil sauce is just that: exceptionally fresh and made with the best pomodori. Exquisitely fragrant, basilico is chopped and added to the sauce whilst cooking, teasing out the taste of the tomatoes and giving the sauce a beautiful orange hue. Serve with a scattering of formaggio and delight in this classic dish.</span></span></p>
+<p>Portion guidance: suitable for 5-10 year olds as part of a balanced diet.</p>
+<p>Note: Please consume or freeze our pasta and sauces within 2 days of delivery.</p>
+</div>
+<div class="recipeCard__method">
+<h3>METHOD</h3>
+<ol type="1">
+<li>Bring a large saucepan of water to the boil. Salt the water (around ½tbsp per litre). The pasta won't absorb it all, but it's important the water is “as salty as the Mediterranean” for maximum flavour.</li>
+<li>Cook the pasta in the boiling water for 3-4 minutes. Stir regularly to prevent sticking.</li>
+<li>Whilst the pasta cooks, put the sauce in a pan and add 2tbsp (30ml) of the boiling pasta cooking water. Take care to ensure you squeeze all the sauce from the pouch. Gently heat until steaming and then turn off the heat.</li>
+<li>Lift the pasta out of the water and transfer to the sauce. Toss gently to coat.</li>
+<li>Sprinkle over the Italian cheese. Serve immediately. Buon appetito!</li>
+</ol>
+</div>
+<div class="recipeCard__ingredients">
+<h3>INGREDIENTS</h3>
+<p>Allergens in<span> </span><strong>BOLD &amp; CAPITALISED:</strong></p>
+<p>Cherry Tomato Sauce (49.3%) (Chopped Tomatoes (Tomato, Antioxidant: Citric Acid), Cherry Tomato (8.1%), Tomato Paste, Onion, Vegetable Oil (Sunflower Oil, Extra Virgin Olive Oil), Garlic, Salt, Basil (0.4%), Black Pepper, Sugar), Canestri Pasta (45.2%) (Durum <strong>WHEAT </strong>Semolina, Water), Vegetarian Grated Hard Cheese (<strong>MILK</strong>)</p>
+<p>Net weight: 365g</p>
+</div>
+<div class="recipeCards__allergens">
+<h3>ALLERGENS</h3>
+<p>In addition to the recipe-specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintain safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</p>
+</div>
+<div class="recipeCard__nutrition">
+<h3>NUTRITION</h3>
+<p>Calories per serving: 246kcal</p>
+<p><span>Following nutritional information as per 100g:</span><br></p>
+<ul>
+<li>Energy<span> 866</span>kJ</li>
+<li>Calories 205kcal</li>
+<li>Fat<span> </span>4.7g</li>
+<li>Of which saturates 2.0g</li>
+<li>Carbohydrates 28.0g</li>
+<li>Of which sugars 2.6g</li>
+<li>Protein 13.3g</li>
+<li>Salt 0.56g</li>
+</ul>
+<ul></ul>
+</div>
+<div class="recipeCard__footer">
+<h3>RECIPE CARD</h3>
+<p>Find this week's recipe cards, complete with cooking methods, in our handy <a href="https://pastaevangelists.com/menus" target="_blank"> <strong>Recipes Archive</strong> </a>.</p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>2023-10-09</s:tag>
+    <s:tag>2023-10-16</s:tag>
+    <s:tag>5-a-day:1</s:tag>
+    <s:tag>eggs</s:tag>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>gluten</s:tag>
+    <s:tag>milk</s:tag>
+    <s:tag>section-kids</s:tag>
+    <s:tag>vegetarian</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/6795358470253</id>
+      <title>Double Portion (Serves 2)</title>
+      <s:price currency="GBP">6.50</s:price>
+      <s:sku>RK-00172-SNG-TOMATORIGATONI</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/7451787886701</id>
+    <published>2025-03-05T13:18:22+00:00</published>
+    <updated>2025-03-05T13:18:22+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/pistachio-cashew-chilli-pesto-150g"/>
+    <title>Cashew, pistachio &amp; chilli pesto, 150g</title>
+    <s:type>Sub - Sauce</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-pistachio-cashew-chilli-pesto-150g-33053339320429.jpg?v=1726783440"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Sauce<br>
+        <strong>Price: </strong>
+            5.50
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="recipeCard__description">
+<p>Pistachios are also known as ‘green gold’ in their native Sicily, from where this sauce get's it's inspiration from. The delicate nut renowned in the gastronomic world for its rich, nutty flavour and green hue. We hope you’ll agree - this innovative pesto, inspired by Sicily, but given a modern plant-based twist with chilli's and lemon - has the most beautiful colour. Pair with our fresh rigatoni pasta for a deliciously authentic dish.</p>
+<p>Serves 1-2</p>
+</div>
+<div class="recipeCard__method">
+<h3>METHOD</h3>
+<p>Put the pesto in a heat proof bowl, add 2 tbsp of water used for cooking your pasta and stir to combine. Stir through with fresh pasta, we recommend our rigatoni.</p>
+</div>
+<div class="recipeCard__ingredients">
+<h3>INGREDIENTS</h3>
+<p>Allergens in <strong>BOLD &amp; CAPITALISED:</strong></p>
+<div>Vegetable Oil (Sunflower Oil, Extra Virgin Olive Oil), <strong>CASHEW NUT</strong> (19.3%), Basil In Oil (Basil (8.9%), Sunflower Oil, Salt, Acidity Regulator: Ascorbic Acid), Vegan Grated Cheese (Water, Coconut Oil, Starch, Modified Starch, Sea Salt, Rice Protein, Olive Leaf Extract, Colour: Beta Carotene, Flavouring, Vitamin B12), <strong>PISTACHIO NUT </strong>(9.6%), Lemon Juice Concentrate, Red Chilli (4.8%), Garlic, Salt.</div>
+<div><br></div>
+<p>Net weight: 150g</p>
+</div>
+<div class="recipeCards__allergens">
+<h3>ALLERGENS</h3>
+<p>For allergens, including cereals containing gluten, see ingredients in bold and capital.<br>In addition to the recipe- specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintained safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</p>
+<p>Whilst we make every effort to remove them during preparation, please be aware that your food may contain parts of bone, shell or pips.<br></p>
+</div>
+<div class="recipeCard__nutrition">
+<h3>NUTRITION</h3>
+<p>Calories per serving: 390 kcal</p>
+<p><em>An adult needs around 2000kcal per day</em></p>
+<p>Following nutritional information is per 100g:</p>
+<div id="docs-chrome" role="banner" aria-label="Menu bar" class="docs-material companion-enabled" tabindex="0">
+<div id="docs-additional-bars">
+<div id="formula-bar-name-box-wrapper" class="name-box-enabled formula-bar-with-name-box-wrapper">
+<div id="formula-bar" class="formula-bar formulabar-disabled">
+<div id="t-formula-bar-input-container">
+<div dir="ltr">
+<div spellcheck="false" id="t-formula-bar-input">
+<div class="cell-input disabled-input" role="combobox" dir="ltr" aria-autocomplete="list" tabindex="0">Energy 2148 KJ<br>Energy 520 Kcal<br>Fat 49.7g<br>Of which saturates 10.2g<br>Carbohydrate 9.8g<br>Of which sugars 1.2g<br>Protein  7.4g<br>Salt 2.02g</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>2024-09-02</s:tag>
+    <s:tag>2024-09-09</s:tag>
+    <s:tag>2024-09-16</s:tag>
+    <s:tag>2024-09-23</s:tag>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>nuts</s:tag>
+    <s:tag>recommended</s:tag>
+    <s:tag>section-mix-and-match</s:tag>
+    <s:tag>vegan</s:tag>
+    <s:tag>vegetarian</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/7451787886701</id>
+      <title>Default Title</title>
+      <s:price currency="GBP">5.50</s:price>
+      <s:sku>FG-00306-DBL-PISTACHIOPESTO150G</s:sku>
+      <s:grams>150</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/6985106784365</id>
+    <published>2025-02-24T15:27:46+00:00</published>
+    <updated>2025-02-24T15:27:46+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/starters-desserts-meal-deal-1"/>
+    <title>Starters &amp; desserts meal deal</title>
+    <s:type>Sub - Bundle</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-starters-desserts-meal-deal-32107099488365.jpg?v=1717405270"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Bundle<br>
+        <strong>Price: </strong>
+            15.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div>
+<b>Each Meal Deal contains:</b><br>
+</div>
+<div id="recipeCard">
+<div class="recipeCard__description">
+<ul>
+<li>
+<span>1 </span><span>x Tomato &amp; rosemary focaccia</span><span> (single portion)</span>
+</li>
+<li>
+<span>1 x Creamy burrata cheese</span><br>
+</li>
+<li>
+<span>2 x </span><span>Tiramisù</span>
+</li>
+</ul>
+<p><span style="font-weight: 400;">Complete your restaurant-at-home experience and save with our Starters &amp; Desserts Meal Deal. Combing our customer favourites, this bundle features our <span data-mce-fragment="1">famous tomato &amp; rosemary focaccia, perfect for pairing with a hearty portion of burrata cheese. </span></span>No true Italian feast is complete without some decadent<i><span> </span>dolci</i>, so you’ll also receive two pots of our indulgent tiramisù. Simply pair with your favourite pasta dishes for a complete Italian dining experience.<i data-stringify-type="italic"></i></p>
+<div class="recipeCard__description"><i data-stringify-type="italic">Note: Please consume or freeze our pasta and sauces on the day of delivery. From time to time we may substitute some items in the Meal Deal in order to ensure you receive the freshest produce.</i></div>
+<div class="recipeCard__description">
+<i data-stringify-type="italic"></i><br>
+</div>
+<div class="recipeCard__description">
+<i data-stringify-type="italic"></i><br>
+</div>
+</div>
+<div class="recipeCard__method">
+<h3>METHOD</h3>
+Tomato &amp; rosemary focaccia</div>
+<div class="recipeCard__method">
+<br>
+<p><a href="https://pastaevangelists.com/products/creamy-burrata-cheese">Creamy burrata cheese</a></p>
+<div class="recipeCard__method">
+<p><a href="https://pastaevangelists.com/products/nonna-carmela-s-tiramisu-3" target="_blank" data-mce-href="https://pastaevangelists.com/products/nonna-carmela-s-tiramisu-3"><span>Tiramisù</span></a></p>
+</div>
+<div class="recipeCard__ingredients"><br></div>
+</div>
+<div class="recipeCard__ingredients">
+<h3>INGREDIENTS</h3>
+<p>Allergens in <strong>BOLD &amp; CAPITALISED:</strong></p>
+<p><span style="text-decoration: underline;">Tomato &amp; rosemary focaccia</span></p>
+<p><strong data-mce-fragment="1">WHEAT</strong><span data-mce-fragment="1"> Flour, Cherry Tomatoes 31.5%, Water, Vegetable Oils (Refined High Oleic Sunflower Oil, Refined High Oleic Safflower Oil), Extra Virgin Olive Oil, Yeast, Salt, Malt Extract (</span><strong data-mce-fragment="1">BARLEY</strong><span data-mce-fragment="1">, Corn), Rosemary, Sage, Laurel, Fennel Seeds, Coriander Seeds, Oregano, Parsley, Garlic, Marjoram, Flavours. </span></p>
+<p><span style="text-decoration: underline;">Creamy burrata cheese</span></p>
+<p><meta charset="utf-8">MILK, UHT CREAM, Salt, Lactic Ferments, Microbical Rennet.</p>
+<p><span style="text-decoration: underline;"><span style="font-weight: 400;">Tiramisù</span></span></p>
+<p><span style="font-weight: 400;">Water, Skimmed</span><span style="font-weight: 400;"> <strong>MILK</strong>, Vegetable Fat (Coconut, Palm, Cocoa Butter), Coffee (10.6%), Sugar, Glucose-Fructose Syrup, Mascarpone Cheese (Cream (<strong>MILK</strong>), <strong>MILK</strong>, Lactic Acid), <strong>WHEAT</strong> Flour, <strong>EGG</strong>, <strong>EGG</strong> Yolk, Butter (<strong>MILK</strong>), Stabiliser Sorbitols, Glucose Syrup, Pasteurised <strong>MILK</strong>, Alcohol, Dextrose, Modified Starch, Cocoa, Lactose, Sodium Alginate, Pectins, Xanthan Gum, Locust Bean Gum, Emulsifiers (Mono- and Diglycerides of Fatty Acids, Mono- and Diacetyl Tartaric Acid Esters of Fatty Acids), Lecithins (of Sunflower) and Polyglycerol Esters of Fatty Acids, Starch, <strong>MILK</strong> Proteins, Natural Flavourings, Raising Agents (Diphosphates and Sodium Carbonates), Salt, Maltodextrins</span></p>
+</div>
+<div class="recipeCard__ingredients"></div>
+<div class="recipeCards__allergens">
+<h3>ALLERGENS</h3>
+<p>In addition to the recipe-specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintain safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</p>
+</div>
+<div class="recipeCard__nutrition">
+<h3>NUTRITION</h3>
+<p>Check individual items for calorie information.<br></p>
+<ul></ul>
+</div>
+<div class="recipeCard__footer"><br></div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>eggs</s:tag>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>gluten</s:tag>
+    <s:tag>milk</s:tag>
+    <s:tag>non-London-box</s:tag>
+    <s:tag>section-bundles</s:tag>
+    <s:tag>section-bundles-for-2</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/6985106784365</id>
+      <title>Default Title</title>
+      <s:price currency="GBP">15.00</s:price>
+      <s:sku>BN-00117-BUN-STARTERSDESSERTSBUNDLE</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/7316387692653</id>
+    <published>2025-02-24T10:56:34+00:00</published>
+    <updated>2025-02-24T10:56:34+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/creamy-burrata-cheese"/>
+    <title>Creamy burrata cheese</title>
+    <s:type>Sub - Side</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-creamy-burrata-cheese-new-32618177757293.jpg?v=1726227257"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Side<br>
+        <strong>Price: </strong>
+            4.50
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="recipeCard__description" data-mce-fragment="1">
+<p dir="ltr"><span>Our creamy burrata cheese, a staple of the region of Puglia, makes for a perfect starter. Imagine a sun-dappled table, adorned with our fresh focaccia, tomatoes glistening with the promise of summer, and a bottle of Primitivo DOP. As you cut into the burrata, its creamy centre oozes invitingly. </span><b></b></p>
+<p dir="ltr"><span>One can't help but admire the craftsmanship of burrata, a testament to the artistry of Italian cheesemakers. Each bite is a symphony of flavuors, the delicate dance of rich, milky cream ensconced within a tender pouch of mozzarella. The velvety texture and nuanced taste transport you to the rolling hills of Puglia, where burrata reigns supreme.</span><b></b></p>
+<p dir="ltr"><span>So whether you're indulging in a romantic evening for two or hosting an intimate gathering of friends, our creamy Italian burrata cheese promises to elevate every moment with its irresistible allure. Buon appetito!</span></p>
+</div>
+<div class="recipeCard__ingredients" data-mce-fragment="1">
+<h3 data-mce-fragment="1">INGREDIENTS</h3>
+<p data-mce-fragment="1">Allergens in<span data-mce-fragment="1"> </span><strong data-mce-fragment="1">BOLD &amp; CAPITALISED:</strong></p>
+<strong>MILK</strong>, UHT <strong>CREAM</strong>, Salt, Lactic Ferments, Microbical Rennet.<br>
+<p> </p>
+<div><br></div>
+<div>
+<span style="color: #000000;" color="#000000"><span></span></span><br>
+</div>
+</div>
+<div class="recipeCards__allergens" data-mce-fragment="1">
+<h3 data-mce-fragment="1">ALLERGENS</h3>
+<p data-mce-fragment="1">For allergens, see ingredients in bold.<br>In addition to the recipe- specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintained safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</p>
+</div>
+<div class="recipeCard__nutrition" data-mce-fragment="1">
+<h3 data-mce-fragment="1">NUTRITION</h3>
+<p data-mce-fragment="1">The following nutritional information is per 100g:</p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">Energy 1054kJ</li>
+<li data-mce-fragment="1">Calories 255kcal</li>
+<li data-mce-fragment="1">Carbohydrates 2.0g</li>
+<li data-mce-fragment="1">Of which sugars 2.0g</li>
+<li data-mce-fragment="1">
+<span style="font-size: 0.875rem;">Protein 8.0g</span><br>
+</li>
+<li data-mce-fragment="1">Fibre 0.8g</li>
+</ul>
+</div>
+<div class="recipeCard__footer" data-mce-fragment="1">
+<h3 data-mce-fragment="1">RECIPE CARD</h3>
+<p data-mce-fragment="1">Find this week's recipe cards, complete with cooking methods, in our handy<span data-mce-fragment="1"> </span><a href="https://pastaevangelists.com/menus" title="pasta evangelists recipe archive" data-mce-fragment="1" target="_blank" data-mce-href="https://pastaevangelists.com/menus"><strong data-mce-fragment="1">Recipes Archive</strong><span data-mce-fragment="1"> </span></a>.</p>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>2024-05-20</s:tag>
+    <s:tag>2024-05-27</s:tag>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>instant</s:tag>
+    <s:tag>milk</s:tag>
+    <s:tag>rennet</s:tag>
+    <s:tag>section-accompaniments</s:tag>
+    <s:tag>seepack</s:tag>
+    <s:tag>vegetarian</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/7316387692653</id>
+      <title>Default Title</title>
+      <s:price currency="GBP">4.50</s:price>
+      <s:sku>FG-00270-SNG-BURRATA</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/7461465948269</id>
+    <published>2025-01-22T12:34:58+00:00</published>
+    <updated>2025-01-22T12:34:58+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/mediterranean-pesto-gift-box-new-1"/>
+    <title>Mediterranean pesto gift box</title>
+    <s:type>Sub - Gift Box</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-mediterranean-pesto-bundle-new-71885039534463.jpg?v=1730757480"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Gift Box<br>
+        <strong>Price: </strong>
+            28.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div id="recipeCard"></div>
+<div class="recipeCard__nutrition">
+<div class="recipeCard__method">
+<div class="recipeCard__method">
+<div id="recipeCard">
+<div class="recipeCard__description">
+<div id="recipeCard">
+<div class="recipeCard__description">
+<div id="recipeCard">
+<div class="recipeCard__description">
+<p><b>Each Meal Deal contains, </b><strong>individual sauces serve 1-2</strong><b>:</b></p>
+<ul>
+<li>3x basil pesto 150g</li>
+<li>3x pistachio, cashew &amp; chilli pesto 150g<br>
+</li>
+</ul>
+<span>Delight in the flavours of Italy with our Mediterranean pesto bundle. Featuring our two favourite pesto variations: classic basil pesto for a traditional taste, and pistachio, cashew &amp; chilli pesto for a vibrant and zesty kick. Each pesto is carefully crafted to bring you the authentic taste of Italy. Perfect with our fresh pastas, dipped into focaccia, or a bruschetta topping. Enjoy the Mediterranean essence with every spoonful of our flavourful pestos. </span>
+</div>
+<div class="recipeCard__description">
+<span></span><br>
+</div>
+<div class="recipeCard__description">
+<span>Why settle for one when you can enjoy them all? Perfect to keep in the freezer for the nights when you need; culinary escape to Italy, without the fuss. Buon appetito!</span><br>
+</div>
+<br>
+<div class="recipeCard__description">
+<i data-stringify-type="italic">Note: Please consume or freeze our pasta and sauces on the day of delivery. </i><i data-stringify-type="italic"></i>
+</div>
+</div>
+<div class="recipeCard__method">
+<p> </p>
+</div>
+<div class="recipeCard__ingredients">
+<h3>INGREDIENTS</h3>
+<p>Allergens in <strong>BOLD &amp; CAPITALISED:</strong></p>
+<div><span style="text-decoration: underline;" data-mce-style="text-decoration: underline;"><span style="font-size: 0.875rem;" data-mce-style="font-size: 0.875rem;">Basil pesto</span></span></div>
+<div><span data-mce-style="text-decoration: underline;"><span style="font-size: 0.875rem;" data-mce-style="font-size: 0.875rem;">Sunflower Oil, Extra Virgin Olive Oil, Basil In Oil (22.5%) (Basil (68%), Sunflower Oil, Salt, Antioxidant: Ascorbic Acid), Grana Padano PDO Cheese (<strong>MILK</strong>, Salt, Rennet, Preservative: Lysozyme <strong>EGG’s </strong>Protein), Pecorino Romano Cheese (Whole Sheep’s <strong>MILK</strong>, Salt, Rennet), Pine Nuts, <strong>CASHEW NUTS</strong>, Garlic, Black Pepper Powder.</span></span></div>
+<div>
+<span style="text-decoration: underline;" data-mce-style="text-decoration: underline;"><span style="font-size: 0.875rem;" data-mce-style="font-size: 0.875rem;"></span></span><br>
+</div>
+<div><span style="text-decoration: underline;" data-mce-style="text-decoration: underline;"><span style="font-size: 0.875rem;" data-mce-style="font-size: 0.875rem;">Pistachio, cashew &amp; chilli pesto</span></span></div>
+<div>
+<span data-mce-style="text-decoration: underline;"><span style="font-size: 0.875rem;" data-mce-style="font-size: 0.875rem;">Sunflower Oil, Extra Virgin Olive Oil, <strong>CASHEW</strong>, <strong>PISTACHIO </strong>(15.1%), Vegan Grated Cheese (Water, Starch, Modified Starch, Coconut Oil (17%), Sea Salt, Rice Protein, Flavourings, Olive Extract, Colour: B- Carotene, Vitamin B12), Lemon Juice Concentrate, Basil In Oil (Basil, Sunflower Oil, Salt, Antioxidant: Ascorbic Acid), Red Chilli, Garlic, Salt, Red Chilli Flakes.</span></span><span style="text-decoration: underline;" data-mce-style="text-decoration: underline;"><span style="font-size: 0.875rem;" data-mce-style="font-size: 0.875rem;"></span></span>
+</div>
+<div>
+<span style="text-decoration: underline;" data-mce-style="text-decoration: underline;"><span style="font-size: 0.875rem;" data-mce-style="font-size: 0.875rem;"></span></span><br>
+</div>
+</div>
+<div class="recipeCards__allergens">
+<h3>ALLERGENS</h3>
+<p>In addition to the recipe-specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintain safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</p>
+</div>
+<div class="recipeCard__nutrition">
+<h3>NUTRITION</h3>
+<p>Check individual<span data-mce-style="text-decoration: underline;"><span style="font-size: 0.875rem;" data-mce-style="font-size: 0.875rem;"> nutritional information per 100g below:</span></span><span style="text-decoration: underline;" data-mce-style="text-decoration: underline;"><span style="font-size: 0.875rem;" data-mce-style="font-size: 0.875rem;"></span></span></p>
+<div class="recipeCard__method"><span style="text-decoration: underline;" data-mce-style="text-decoration: underline;"><span style="font-size: 0.875rem;" data-mce-style="font-size: 0.875rem;">Basil pesto</span></span></div>
+<div class="recipeCard__method">
+<span data-mce-style="text-decoration: underline;"><span style="font-size: 0.875rem;" data-mce-style="font-size: 0.875rem;">Energy 2189KJ<br>Energy 531 Kcal<br>Fat 53.3g<br>Of which saturates 12.8g<br>Carbohydrate 1.0g<br>Of which sugars 0.6g<br>Protein 12.2g<br></span></span><span data-mce-style="text-decoration: underline;"><span style="font-size: 0.875rem;" data-mce-style="font-size: 0.875rem;">Salt 1.94g</span></span><span style="text-decoration: underline;" data-mce-style="text-decoration: underline;"><span style="font-size: 0.875rem;" data-mce-style="font-size: 0.875rem;"><br></span></span>
+</div>
+<div class="recipeCard__method">
+<span style="text-decoration: underline;" data-mce-style="text-decoration: underline;"><span style="font-size: 0.875rem;" data-mce-style="font-size: 0.875rem;"></span></span><br>
+</div>
+<div class="recipeCard__method"><span style="text-decoration: underline;" data-mce-style="text-decoration: underline;"><span style="font-size: 0.875rem;" data-mce-style="font-size: 0.875rem;">Pistachio, cashew &amp; chilli pesto</span></span></div>
+<div class="recipeCard__method"><span data-mce-style="text-decoration: underline;"><span style="font-size: 0.875rem;" data-mce-style="font-size: 0.875rem;">Energy 2418 KJ<br>Energy 587 Kcal<br>Fat 59.7g<br>Of which saturates 9.5g<br>Carbohydrate 2.5g<br>Of which sugars 1.6g<br>Protein 8.2g<br>Salt 1.89g</span></span></div>
+</div>
+<div class="recipeCard__footer">
+<p> </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>2025-04-28</s:tag>
+    <s:tag>celery</s:tag>
+    <s:tag>eggs</s:tag>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>hide-from-menu</s:tag>
+    <s:tag>milk</s:tag>
+    <s:tag>non-London-box</s:tag>
+    <s:tag>sulphites</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/7461465948269</id>
+      <title>Default Title</title>
+      <s:price currency="GBP">28.00</s:price>
+      <s:sku>BN-00287-BUN-PESTOSAUCEGIFTBOX</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/7038680563821</id>
+    <published>2024-11-11T11:16:51+00:00</published>
+    <updated>2024-11-11T11:16:51+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/copy-of-carbonara-of-dreams-with-fresh-bucatini-crispy-pancetta-2"/>
+    <title>Carbonara of dreams with spaghetti</title>
+    <s:type>Sub - Meal</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-the-classic-carbonara-31385989218413.jpg?v=1710174302"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Meal<br>
+        <strong>Price: </strong>
+            8.00 - 15.20
+            <a href="https://pastaevangelists.com/products/copy-of-carbonara-of-dreams-with-fresh-bucatini-crispy-pancetta-2">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div>
+<div class="recipeCard__description">
+<p>Now very much a favourite amongst the Pasta Evangelists community – and something of a signature dish – this hedonistic Roman classic is thought to have its name derived from when charcoal burners were used to cook the dish over campfires. In true Pasta Evangelists style, we’ve added our own twist to this classic, comforting dish, presenting a gloriously creamy carbonara with tangles of fresh spaghetti which sop up this luxuriant sauce.</p>
+<p>Although not entirely traditional, we use pancetta in our carbonara sauce because it imparts a deep, salty intensity that pairs with the richness of the egg yolk and cream. We finish our carbonara with freshly ground black pepper and generous shavings of Italian cheese. The wonderfully golden hue of our sauce is the product of the quality egg yolks we source for our Carbonara. Be transported to the ‘Eternal City’ by this classic dish with a distinctively premium twist.</p>
+<p>Note: Please consume or freeze our pasta and sauces within 2 days of delivery.</p>
+</div>
+<div class="recipeCard__method">
+<h3>METHOD</h3>
+<p>1. Bring a large saucepan of water to the boil. Salt the water (around ½tbsp per litre).<br>2. Cook the pasta in the boiling water for 2 minutes. Stir regularly to prevent sticking.<br>3. Whilst the pasta cooks, pan-fry the pancetta in a frying pan on a medium-high heat until crispy.<br>4. Lower the heat on the pancetta pan and add the carbonara sauce. Take care to ensure that all of the sauce is squeezed from the pouch.<br>5. Add 30 ml (2tbsp) of the pasta cooking water, stir well to combine with the sauce and heat until steaming, then turn off the heat.<br>6. Lift the pasta out of the water and add to the sauce. Toss together so that the sauce coats the pasta.<br>7. Serve topped with the grated cheese. Buon appetito!<br></p>
+<ol type="1"></ol>
+</div>
+<div class="recipeCard__ingredients">
+<h3>INGREDIENTS</h3>
+<p>Allergens in <strong>BOLD &amp; CAPITALISED:</strong><span data-sheets-root="1"><span> </span></span></p>
+<p>Egg Pasta (44.6%) (Durum <strong>WHEAT </strong>Semolina, Whole Liquid <strong>EGG </strong>(20.3%), Water), Carbonara Sauce (37.8%) Water, Grana Padano PDO Cheese (13.4%) (<strong>MILK</strong>, Preservative: <strong>EGG </strong>Lysozyme), Liquid <strong>EGG </strong>Yolk, Pecorino Romano PDO Cheese (4.5%) (Sheep's <strong>MILK</strong>), Corn Starch, Pancetta Fat (2.7%), Vegetable Oil (Sunflower Oil, Extra Virgin Olive Oil), Salt, Black Pepper, Cooked Pancetta (12.2%) (Pork, Salt, Smoke Flavour, Antioxidant: Sodium Ascorbate, Natural Aromas, Preservatives: Potassium Nitrate), Parmigiano Reggiano PDO Cheese (<strong>MILK</strong>) (5.4%)</p>
+</div>
+</div>
+<div>
+<div class="recipeCard__ingredients">
+<p>Net weight: 373g</p>
+</div>
+<div class="recipeCards__allergens">
+<h3>ALLERGENS</h3>
+<p><span>For allergens, including cereals containing gluten, see ingredients in bold.</span><br><span>In addition to the recipe- specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintained safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</span></p>
+<p><span>Whilst we make every effort to remove them during preparation, please be aware that your food may contain parts of bone, shell or pips</span><span></span></p>
+</div>
+</div>
+<div>
+<div class="recipeCards__allergens">
+<p><span><span data-sheets-root="1">Pasta pack: Packaged in a protective atmosphere.</span></span></p>
+</div>
+<div class="recipeCard__nutrition">
+<h3>NUTRITION</h3>
+<p>Calories per serving: 958kcal</p>
+<p><em>An adult needs around 2000kcal per day</em></p>
+<p>Following nutritional information is per 100g:<span data-sheets-root="1"><br>Energy 1089 KJ<br>Energy 259 Kcal<br>Fat 11.7g<br>Of which saturates 5.0g<br>Carbohydrate 24.0g<br>Of which sugars 0.7g<br>Protein 14.1g<br>Salt 1.01g<br></span><br></p>
+</div>
+</div>
+<div id="recipeCard">
+<div class="recipeCard__footer">
+<h3>RECIPE CARD</h3>
+<p>Find this week's recipe cards, complete with cooking methods, in our handy <a href="https://pastaevangelists.com/menus" target="_blank"> <strong>Recipes Archive</strong> </a>.</p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>eggs</s:tag>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>gluten</s:tag>
+    <s:tag>high-protein</s:tag>
+    <s:tag>milk</s:tag>
+    <s:tag>pork</s:tag>
+    <s:tag>rennet</s:tag>
+    <s:tag>section-favourites</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/7038680563821</id>
+      <title>Regular</title>
+      <s:price currency="GBP">8.00</s:price>
+      <s:sku>RK-00176-SNG-CARBONARA</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/7038680563821</id>
+      <title>Double Portion (Serves 2)</title>
+      <s:price currency="GBP">15.20</s:price>
+      <s:sku>RK-00177-DBL-CARBONARA</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/6648848187501</id>
+    <published>2024-08-07T15:09:11+01:00</published>
+    <updated>2024-08-07T15:09:11+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/focaccia-tomato"/>
+    <title>Tomato focaccia</title>
+    <s:type>Sub - Side</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-tomato-and-rosemary-focaccia-31404478988397.jpg?v=1710348726"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Side<br>
+        <strong>Price: </strong>
+            4.50 - 8.50
+            <a href="https://pastaevangelists.com/products/focaccia-tomato">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div id="recipeCard">
+<div class="recipeCard__description">
+<p>Imagine yourself lounging in the long, luxurious shadows of the Italian afternoon sun, enveloped on all sides by the deep azure of the Ligurian sea. You’re on the Italian Riviera, in the town of Recco, to be precise. While many famous culinary staples can be traced back to this region, perhaps there is none more firmly established in the pantheon of Italian gastronomy than the humble focaccia bread. Italian food traditions dictate that this bread is made with water, flour, and oil but many now also scatter its surface with fresh herbs, garlic, or even onion.</p>
+<p>We maintain that the best accompaniment to almost any meal is a warm focaccia alla genovese, or Genoese focaccia, which is sometimes topped, as here, with a generous handful of sun-drenched tomatoes. Our friends at Tossini, who bake this special focaccia, bring us everything that should be celebrated about this Ligurian delicacy: a traditionally thin crust, soft dough to soak up every drop of pure, Italian olive oil and a crisp bite to finish. A truly miraculous concoction that we can’t wait for you to enjoy.</p>
+</div>
+<div class="recipeCard__ingredients">
+<h3>INGREDIENTS</h3>
+<p>Allergens in <strong>BOLD &amp; CAPITALISED:</strong></p>
+<div>Focaccia (180g):</div>
+<p><strong>WHEAT</strong> Flour, Cherry Tomatoes 31.5%, Water, Vegetable Oils (Refined High Oleic Sunflower Oil, Refined High Oleic Safflower Oil), Extra Virgin Olive Oil, Yeast, Salt, Malt Extract (<strong>BARLEY</strong>, Corn), Rosemary, Sage, Laurel, Fennel Seeds, Coriander Seeds, Oregano, Parsley, Garlic, Marjoram, Flavours.</p>
+</div>
+<div class="recipeCards__allergens">
+<h3>ALLERGENS</h3>
+<p>In addition to the recipe-specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintain safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</p>
+</div>
+<div class="recipeCard__nutrition">
+<h3>NUTRITION</h3>
+<p>Calories per serving: 496kcal</p>
+<p>Following nutritional information is per 100g:</p>
+<ul>
+<li>Energy 1161kJ</li>
+<li>Calories 276kcal</li>
+<li>Fat 9.6g</li>
+<li>Of which saturates 1.2g</li>
+<li>Carbohydrates 40.5g</li>
+<li>Of which sugars 5g</li>
+<li>Protein 6.3g</li>
+<li>Salt 1.3g</li>
+</ul>
+</div>
+<div class="recipeCard__footer">
+<h3>RECIPE CARD</h3>
+<p>Find this week's recipe cards, complete with cooking methods, in our handy <a href="https://pastaevangelists.com/menus" target="_blank"> <strong>Recipes Archive</strong> </a>.</p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>addon</s:tag>
+    <s:tag>bundle-testing</s:tag>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>gluten</s:tag>
+    <s:tag>instant</s:tag>
+    <s:tag>no-freeze</s:tag>
+    <s:tag>recommended</s:tag>
+    <s:tag>section-accompaniments</s:tag>
+    <s:tag>upsell</s:tag>
+    <s:tag>vegetarian</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/6648848187501</id>
+      <title>Regular</title>
+      <s:price currency="GBP">4.50</s:price>
+      <s:sku>FG-00084-SNG-FOCACCIATOMATO</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/6648848187501</id>
+      <title>Double Portion (Serves 2)</title>
+      <s:price currency="GBP">8.50</s:price>
+      <s:sku>FG-00085-DBL-FOCACCIATOMATO</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/7462626066541</id>
+    <published>2024-07-25T10:28:44+01:00</published>
+    <updated>2024-07-25T10:28:44+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/spinach-ricotta-agnolotti-with-pomodoro-sauce-new"/>
+    <title>Spinach &amp; ricotta agnolotti with tomato &amp; basil sauce</title>
+    <s:type>Sub - Meal</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-spinach-ricotta-agnolotti-with-tomato-basil-sauce-new-32523159142509.jpg?v=1726525682"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Meal<br>
+        <strong>Price: </strong>
+            8.00 - 15.20
+            <a href="https://pastaevangelists.com/products/spinach-ricotta-agnolotti-with-pomodoro-sauce-new">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div>
+<div class="recipeCard__description">
+<p><span data-sheets-formula-bar-text-style="font-size:13px;color:#000000;font-weight:normal;text-decoration:none;font-family:'Arial';font-style:normal;text-decoration-skip-ink:none;">Pomodoro e basilico – two of Italy's finest ingredients – come together to create something sublime. Our tomato and basil sauce is just that: chopped</span><span data-sheets-formula-bar-text-style="font-size:13px;color:#000000;font-weight:normal;text-decoration:none;font-family:''Arial'';font-style:normal;text-decoration-skip-ink:none;"> basil is </span><span data-sheets-formula-bar-text-style="font-size:13px;color:#000000;font-weight:normal;text-decoration:none;font-family:'Arial';font-style:normal;text-decoration-skip-ink:none;">added to the sauce whilst cooking, teasing out the taste of the tomatoes and giving the sauce a beautiful orange hue. </span></p>
+<p><span data-sheets-formula-bar-text-style="font-size:13px;color:#000000;font-weight:normal;text-decoration:none;font-family:'Arial';font-style:normal;text-decoration-skip-ink:none;">Our agnolotti </span><span data-sheets-formula-bar-text-style="font-size:13px;color:#000000;font-weight:normal;text-decoration:none;font-family:''Arial'';font-style:normal;text-decoration-skip-ink:none;">are </span><span data-sheets-formula-bar-text-style="font-size:13px;color:#000000;font-weight:normal;text-decoration:none;font-family:'Arial';font-style:normal;text-decoration-skip-ink:none;">crafted from the finest ingredients, with each piece carefully filled with creamy ricotta cheese and nutrient-rich spinach, to create a filling that melts in your mouth. These delicate agnolotti pasta parcels are perfectly paired with a rich, tangy pomodoro sauce. Buon appetito!</span></p>
+<p><em>Note: Please consume or freeze our pasta and sauces within 2 days of delivery.</em></p>
+</div>
+<div class="recipeCard__method">
+<h3>METHOD</h3>
+<ol>
+<li>Bring a large saucepan of water to the boil. Salt the water (around ½tbsp per litre).</li>
+<li>Cook the pasta in the boiling water around 2 minutes. Stir regularly to prevent sticking.</li>
+<li>Whilst the pasta cooks, put the sauce in a pan and add 3 tbsp (45ml) of the boiling pasta cooking water. Take care to ensure you squeeze all the sauce from the pouch. Gently heat until steaming and then turn off the heat.</li>
+<li>Lift the pasta out of the water and transfer to the sauce. Toss gently to coat.<br>Serve immediately. Buon appetito!</li>
+</ol>
+</div>
+<div class="recipeCard__method"><br></div>
+<div class="recipeCard__ingredients">
+<h3>INGREDIENTS</h3>
+<p>Allergens in <strong>BOLD &amp; CAPITALISED:</strong></p>
+<div>Spinach &amp; Ricotta Agnolotti (50%) (Filling (Spinach (10.4%), Ricotta (5.2%) (Whey (<strong>MILK</strong>), <strong>MILK</strong>), Grana Padano PDO Cheese (<strong>MILK</strong>, Preservative: <strong>EGG </strong>Lysozyme), Breadcrumbs (<strong>WHEAT </strong>Flour (with Calcium, Iron, Niacin, Thiamin), Yeast, Salt), Salt, Black Pepper, Nutmeg), Spinach Pasta Sheet (Durum <strong>WHEAT </strong>Semolina, Water, Spinach (4.3%)), Cherry Tomato Sauce (45%) (Chopped Tomatoes (Tomato, Antioxidant: Citric Acid), Cherry Tomato (7.3%), Tomato Paste, Onion, Vegetable Oil (Sunflower Oil, Extra Virgin Olive Oil), Garlic, Salt, Basil (0.4%), Black Pepper, Sugar), Parmigiano Reggiano PDO Cheese (<strong>MILK</strong>)</div>
+<div><br></div>
+<div>NET WEIGHT: 400g</div>
+<div><br></div>
+</div>
+<div class="recipeCards__allergens">
+<h3>ALLERGENS</h3>
+<p>In addition to the recipe-specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintain safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</p>
+</div>
+</div>
+<div>
+<div class="recipeCards__allergens">
+<p><span data-sheets-root="1">Whilst we make every effort to remove them during preparation, please be aware that your food may contain parts of stalks.</span></p>
+</div>
+<div class="recipeCard__nutrition">
+<h3>NUTRITION</h3>
+<p>Calories per serving: 624kcal</p>
+<p>Following nutritional information is per 100g:</p>
+<div class="name-box-enabled formula-bar-with-name-box-wrapper">
+<div class="formula-bar formulabar-disabled">
+<div>
+<div dir="ltr">
+<div spellcheck="false">
+<div class="cell-input disabled-input" role="combobox" dir="ltr" aria-autocomplete="list" tabindex="0">
+<p>Energy 656KJ<br>Energy 156Kcal<br>Fat 5.6g<br>Of which saturates 2.7g<br>Carbohydrate 18.8g<br>Of which sugars 3.0g<br>Protein 6.9g<br>Salt 0.83g</p>
+<p><span data-sheets-root="1">Pasta pack: Packaged in a protective atmosphere.</span></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="recipeCard">
+<div class="recipeCard__footer">
+<h3>RECIPE CARD</h3>
+<p>Find this week's recipe cards, complete with cooking methods, in our handy <a href="https://pastaevangelists.com/menus" target="_blank"> <strong>Recipes Archive</strong></a>.</p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>2024-07-29</s:tag>
+    <s:tag>2024-08-26</s:tag>
+    <s:tag>2024-09-02</s:tag>
+    <s:tag>2024-09-09</s:tag>
+    <s:tag>2024-10-07</s:tag>
+    <s:tag>2024-10-14</s:tag>
+    <s:tag>2024-11-04</s:tag>
+    <s:tag>2024-11-11</s:tag>
+    <s:tag>2024-12-02</s:tag>
+    <s:tag>2024-12-09</s:tag>
+    <s:tag>2025-01-13</s:tag>
+    <s:tag>2025-01-20</s:tag>
+    <s:tag>2025-03-17</s:tag>
+    <s:tag>2025-03-24</s:tag>
+    <s:tag>eggs</s:tag>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>gluten</s:tag>
+    <s:tag>milk</s:tag>
+    <s:tag>rennet</s:tag>
+    <s:tag>section-favourites</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/7462626066541</id>
+      <title>Regular</title>
+      <s:price currency="GBP">8.00</s:price>
+      <s:sku>RK-00300-SNG-SPINAGNOLOTTOMATO</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/7462626066541</id>
+      <title>Double Portion (Serves 2)</title>
+      <s:price currency="GBP">15.20</s:price>
+      <s:sku>RK-00301-DBL-SPINAGNOLOTTOMATO</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/7451790147693</id>
+    <published>2024-07-10T14:28:16+01:00</published>
+    <updated>2024-07-10T14:28:16+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/carbonara-sauce-with-pancetta-240g"/>
+    <title>Carbonara of dreams, 240g</title>
+    <s:type>Sub - Sauce</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-carbonara-of-dreams-240g-33053357342829.jpg?v=1726782546"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Sauce<br>
+        <strong>Price: </strong>
+            5.50
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="recipeCard__description">
+<div class="name-box-enabled formula-bar-with-name-box-wrapper" id="formula-bar-name-box-wrapper">
+<div class="formula-bar formulabar-disabled" id="formula-bar">
+<div id="t-formula-bar-input-container">
+<div dir="ltr">
+<div id="t-formula-bar-input" spellcheck="false">
+<div aria-autocomplete="list" dir="ltr" role="combobox" class="cell-input disabled-input" tabindex="0">Our decadent take on the classic carbonara includes salty pancetta, eggs and delicious Italian cheeses. Carbonara is a dish of great significance in the history of modern Italy, first appearing in the 1950s when it was served to American GI's following the Allied liberation of Rome. Serve it with your favourite pasta shape for a delicious taste of Italian history.<br>
+</div>
+<div aria-autocomplete="list" dir="ltr" role="combobox" class="cell-input disabled-input" tabindex="0"><br></div>
+<div aria-autocomplete="list" dir="ltr" role="combobox" class="cell-input disabled-input" tabindex="0">Serves 1-2</div>
+<div aria-autocomplete="list" dir="ltr" role="combobox" class="cell-input disabled-input" tabindex="0"><br></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="recipeCard__method">
+<h3>METHOD</h3>
+<p><span>Heat the pancetta in a frying pan on a medium heat until sizzling. Add 4 tbsp of water used for cooking your pasta to the pan, and the sauce and heat sauce through until steaming.</span> Stir through with fresh pasta, we recommend our rigatoni.</p>
+</div>
+<div class="recipeCard__ingredients">
+<h3>INGREDIENTS</h3>
+<p>Allergens in <strong>BOLD &amp; CAPITALISED:</strong></p>
+<div>
+<div class="name-box-enabled formula-bar-with-name-box-wrapper" id="formula-bar-name-box-wrapper">
+<div class="formula-bar formulabar-disabled" id="formula-bar">
+<div id="t-formula-bar-input-container">
+<div dir="ltr">
+<div id="t-formula-bar-input" spellcheck="false">
+<div aria-autocomplete="list" dir="ltr" role="combobox" class="cell-input disabled-input" tabindex="0">Water, Grana Padano PDO Cheese (13.4%) (<strong>MILK</strong>, Preservative: <strong>EGG </strong>Lysozyme), Liquid <strong>EGG </strong>Yolk, Pecorino Romano PDO Cheese (4.5%) (Sheep's <strong>MILK</strong>), Corn Starch, Pancetta Fat (2.7%), Vegetable Oil (Sunflower Oil, Extra Virgin Olive Oil), Salt, Black Pepper, Pancetta (8.3%) (Pork Meat (97%), Salt (3%), Dextrose, Glucose Syrup, Preservatives: Potassium Nitrate, Sodium Nitrite, Antioxidant: Sodium Ascorbate, Natural Flavouring, Spice (Garlic)).</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><br></div>
+<p>Net weight: 240g</p>
+</div>
+<div class="recipeCards__allergens">
+<h3>ALLERGENS</h3>
+<p>For allergens, including cereals containing gluten, see ingredients in bold and capital.<br>In addition to the recipe- specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintained safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</p>
+<p>Whilst we make every effort to remove them during preparation, please be aware that your food may contain parts of bone, shell or pips.<br></p>
+</div>
+<div class="recipeCard__nutrition">
+<h3>NUTRITION</h3>
+<p><em>An adult needs around 2000kcal per day</em></p>
+<p>Following nutritional information is per 100g:</p>
+<div class="docs-material companion-enabled" aria-label="Menu bar" role="banner" id="docs-chrome" tabindex="0">
+<div id="docs-additional-bars">
+<div class="name-box-enabled formula-bar-with-name-box-wrapper" id="formula-bar-name-box-wrapper">
+<div class="formula-bar formulabar-disabled" id="formula-bar">
+<div id="t-formula-bar-input-container">
+<div dir="ltr">
+<div id="t-formula-bar-input" spellcheck="false">
+<div aria-autocomplete="list" dir="ltr" role="combobox" class="cell-input disabled-input" tabindex="0">
+<p><span>Energy 721KJ</span><br><span>Energy 173Kcal</span><br><span>Fat 13.6g</span><br><span>Of which saturates 5.8g</span><br><span>Carbohydrate 2.7g</span><br><span>Of which sugars 0.1g</span><br><span>Protein 9.7g</span><br><span>Salt 1.08g</span></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>2024-09-02</s:tag>
+    <s:tag>2024-09-09</s:tag>
+    <s:tag>2024-09-16</s:tag>
+    <s:tag>2024-09-23</s:tag>
+    <s:tag>egg</s:tag>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>milk</s:tag>
+    <s:tag>pork</s:tag>
+    <s:tag>recommended</s:tag>
+    <s:tag>section-mix-and-match</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/7451790147693</id>
+      <title>Default Title</title>
+      <s:price currency="GBP">5.50</s:price>
+      <s:sku>FG-00312-DBL-CARBONARASAUCE240G</s:sku>
+      <s:grams>240</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/7451789394029</id>
+    <published>2024-07-10T14:26:40+01:00</published>
+    <updated>2024-07-10T14:26:40+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/beef-ragu-250g-1"/>
+    <title>Beef &amp; Chianti ragù, 275g</title>
+    <s:type>Sub - Sauce</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-beef-chianti-ragu-275g-33053344432237.jpg?v=1726782542"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Sauce<br>
+        <strong>Price: </strong>
+            5.50
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="recipeCard__description">
+<p><span>Our signature beef ragù, simmered for hours with Chianti wine until deliciously tender. We recommend pairing beautiful strands of reginette, with this ragù is the pezzo forte (the pièce de résistance) of this special dish.</span></p>
+<p><span>Serves 1-2</span><span></span></p>
+</div>
+<div class="recipeCard__method">
+<h3>METHOD</h3>
+<p><span>Add 2 tbsp of water used for cooking your pasta and heat sauce through until steaming.</span> Stir through with fresh pasta, we recommend our reginette.</p>
+</div>
+<div class="recipeCard__ingredients">
+<h3>INGREDIENTS</h3>
+<p>Allergens in <strong>BOLD &amp; CAPITALISED:</strong></p>
+<div>Beef (27.1%), Crushed Tomatoes (Tomatoes, Acidity Regulator: Citric Acid), Tomato Paste, Onion, Carrot, <strong>CELERY</strong>, Chianti Red Wine (<strong>SULPHITES</strong>) (4.1%), Cherry Tomato, Vegetable Oil (Sunflower Oil, Extra Virgin Olive Oil), Beef Stock Paste (Yeast Extract, Beef Stock, Water, Caramel Sugar Syrup, Salt, Onion Powder, Beef Fat, Potato Maltodextrin, Tomato Paste, Dehydrated Potato, Lemon Juice Concentrate, Dried Beef Extract), Water, Garlic Purée, Salt, Corn Starch, Sugar, Rosemary, Sage, Black Pepper, Ground Bay Leaf</div>
+<div><br></div>
+<p>Net weight: 275g</p>
+</div>
+<div class="recipeCards__allergens">
+<h3>ALLERGENS</h3>
+<p>For allergens, including cereals containing gluten, see ingredients in bold and capital.<br>In addition to the recipe- specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintained safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</p>
+<p>Whilst we make every effort to remove them during preparation, please be aware that your food may contain parts of bone, shell or pips.<br></p>
+</div>
+<div class="recipeCard__nutrition">
+<h3>NUTRITION</h3>
+<p><em>An adult needs around 2000kcal per day</em></p>
+<p>Following nutritional information is per 100g:</p>
+<div class="docs-material companion-enabled" aria-label="Menu bar" role="banner" id="docs-chrome" tabindex="0">
+<div id="docs-additional-bars">
+<div class="name-box-enabled formula-bar-with-name-box-wrapper" id="formula-bar-name-box-wrapper">
+<div class="formula-bar formulabar-disabled" id="formula-bar">
+<div id="t-formula-bar-input-container">
+<div dir="ltr">
+<div id="t-formula-bar-input" spellcheck="false">
+<div aria-autocomplete="list" dir="ltr" role="combobox" class="cell-input disabled-input" tabindex="0">
+<p>Energy 493KJ<br>Energy 118Kcal<br>Fat 5.5g<br>Of which saturates 1.6g<br>Carbohydrate 5.0g<br>Of which sugars 3.9g<br>Protein 10.5g<br>Salt 0.97g</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>2024-09-02</s:tag>
+    <s:tag>2024-09-09</s:tag>
+    <s:tag>2024-09-16</s:tag>
+    <s:tag>2024-09-23</s:tag>
+    <s:tag>beef</s:tag>
+    <s:tag>celery</s:tag>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>section-mix-and-match</s:tag>
+    <s:tag>sulphites</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/7451789394029</id>
+      <title>Default Title</title>
+      <s:price currency="GBP">5.50</s:price>
+      <s:sku>FG-00309-DBL-BEEFRAGUSAUCE275G</s:sku>
+      <s:grams>275</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/7451787624557</id>
+    <published>2024-07-10T14:24:57+01:00</published>
+    <updated>2024-07-10T14:24:57+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/mushroom-sauce-275g"/>
+    <title>Mushroom sauce, 275g</title>
+    <s:type>Sub - Sauce</s:type>
+    <s:vendor>Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/files/pasta-evangelists-wild-mushroom-sauce-275g-33053326803053.jpg?v=1726783445"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Pasta Evangelists<br>
+        <strong>Type: </strong>Sub - Sauce<br>
+        <strong>Price: </strong>
+            5.50
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="recipeCard__description">
+<p>Italy’s Alps and Apennine mountains are flourishing grounds for its citizens’ favourite mushrooms. It’s these wonderful mushrooms which are the inspiration for our mushroom sauce Pair with our fresh rigatoni pasta for a deliciously authentic dish.</p>
+<p>Serves 1-2 </p>
+</div>
+<div class="recipeCard__method">
+<h3>METHOD</h3>
+<p>Add 2 tbsp of water used for cooking your pasta and heat sauce through until steaming. Stir through with fresh pasta, we recommend our rigatoni.</p>
+</div>
+<div class="recipeCard__ingredients">
+<h3>INGREDIENTS</h3>
+<p>Allergens in <strong>BOLD &amp; CAPITALISED:</strong></p>
+<div>Mushroom (33.8%), Water, Single Cream (<strong>MILK</strong>), Onion, Vegetable Oil (Sunflower Oil, Extra Virgin Olive Oil), Garlic, Tamari <strong>SOYA </strong>Sauce (Water, <strong>SOYBEANS</strong>, Salt, Spirit vinegar), Mushroom Stock (Mushroom Juice Concentrate, Yeast Extract, Water, Salt, Sugar, Porcini Powder, Maize Starch), Corn Starch, Dried Mushroom, Salt, Cider Vinegar, Sugar, Tarragon, Vegetable Stock (Salt, Yeast Extract, Maltodextrin (Potato, Maize), Onion Powder, Leek Powder, Sugar, Brown Sugar, Dehydrated Potato, Carrot Powder, Sunflower Oil, Lovage Root Powder, Turmeric, Flavouring, Parsley Extract), Black Pepper</div>
+<div><br></div>
+<p>Net weight: 275g</p>
+</div>
+<div class="recipeCards__allergens">
+<h3>ALLERGENS</h3>
+<p>For allergens, including cereals containing gluten, see ingredients in bold and capital.<br>In addition to the recipe- specific allergen information provided, Pasta Evangelists handles all 14 allergens prescribed in legislation. Whilst we have implemented and maintained safety practices and take all reasonable precautions to prevent cross-contamination, we cannot guarantee that our products will not contain traces of these allergens.</p>
+<p>Whilst we make every effort to remove them during preparation, please be aware that your food may contain parts of bone, shell or pips.<br></p>
+</div>
+<div class="recipeCard__nutrition">
+<h3>NUTRITION</h3>
+<p>Calories per serving: 248kcal</p>
+<p><em>An adult needs around 2000kcal per day</em></p>
+<p>Following nutritional information is per 100g:</p>
+<div class="docs-material companion-enabled" aria-label="Menu bar" role="banner" id="docs-chrome" tabindex="0">
+<div id="docs-additional-bars">
+<div class="name-box-enabled formula-bar-with-name-box-wrapper" id="formula-bar-name-box-wrapper">
+<div class="formula-bar formulabar-disabled" id="formula-bar">
+<div id="t-formula-bar-input-container">
+<div dir="ltr">
+<div id="t-formula-bar-input" spellcheck="false">
+<div aria-autocomplete="list" dir="ltr" role="combobox" class="cell-input disabled-input" tabindex="0">Energy 373KJ<br>Energy 90Kcal<br>Fat 6.9g<br>Of which saturates 3.0g<br>Carbohydrate 4.6g<br>Of which sugars 2.4g<br>Protein 1.9g<br>Salt 1.28g</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="formula-bar-hoverable" id="formula-bar-dragger"></div>
+<div id="waffle-editorsized-bar">
+<div id="waffle-db-delegation-banner-id"></div>
+<div id="waffle-dbsource-configbar-id"></div>
+<div id="waffle-filterbar-id"></div>
+</div>
+</div>
+<div id="docs-transient-bar-container"></div>
+<div id="docs-palettes"></div>
+</div>
+<div id="docs-texteventtargetbrailleoffsetcalculator"></div>
+</div>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>2024-09-02</s:tag>
+    <s:tag>2024-09-09</s:tag>
+    <s:tag>2024-09-16</s:tag>
+    <s:tag>2024-09-23</s:tag>
+    <s:tag>FIXED DISHES</s:tag>
+    <s:tag>milk</s:tag>
+    <s:tag>section-mix-and-match</s:tag>
+    <s:tag>soya</s:tag>
+    <s:tag>vegetarian</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/7451787624557</id>
+      <title>Default Title</title>
+      <s:price currency="GBP">5.50</s:price>
+      <s:sku>FG-00305-DBL-MUSHROOMSAUCE275G</s:sku>
+      <s:grams>275</s:grams>
+    </s:variant>
+  </entry>
+</feed>

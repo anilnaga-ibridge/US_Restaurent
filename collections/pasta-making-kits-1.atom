@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://pastaevangelists.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://pastaevangelists.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://pastaevangelists.com/collections/pasta-making-kits-1.atom"/>
+  <title>Pasta Evangelists</title>
+  <updated>2025-10-20T09:16:10+01:00</updated>
+  <author>
+    <name>Pasta Evangelists</name>
+  </author>
+  <entry>
+    <id>https://pastaevangelists.com/products/4837000183917</id>
+    <published>2025-10-20T09:16:10+01:00</published>
+    <updated>2025-10-20T09:16:10+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/ultimate-pasta-making-kit"/>
+    <title>Ultimate Pasta Making Kit</title>
+    <s:type>Pasta Making Kit</s:type>
+    <s:vendor>Gifts by Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/products/gifts-by-pasta-evangelists-ultimate-pasta-making-kit-twelve-piece-artisan-s-apron-29660982280301.jpg?v=1666948747"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Gifts by Pasta Evangelists<br>
+        <strong>Type: </strong>Pasta Making Kit<br>
+        <strong>Price: </strong>
+            65.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><i data-stringify-type="italic">The perfect gift and stocking filler for pasta aficionados.</i></p>
+<p><span><strong>Ultimate Pasta Making Kit</strong></span><br><span>Searching for the perfect gift for your favourite foodie (or just for yourself)? Look no further than our </span><strong>Ultimate Pasta Making Kit</strong><span>, which comes complete with all the tools and ingredients needed to craft an assortment of iconic pasta shapes.</span><br><span></span><br><span><strong>Our Ultimate Pasta Making Kit contains:</strong> </span></p>
+<ul>
+<li><span>Pasta Evangelists linen apron</span></li>
+<li><span>Round ravioli stamp</span></li>
+<li><span>Square ravioli stamp</span></li>
+<li><span>Gnocchi board</span></li>
+<li><span>Fluted pasta cutter</span></li>
+<li><span>Tapered rolling pin</span></li>
+<li><span>Tagliatelle rolling pin</span></li>
+<li><span>Italian 00 pasta flour (1kg)</span></li>
+<li><span>Semola flour (1kg)</span></li>
+<li><span>Italian sea salt</span></li>
+<li><span>Recipe cards</span></li>
+</ul>
+<p> </p>
+<p><strong>The equipment </strong></p>
+<p>Throw on the <strong>luxury linen apron </strong>and admire your selection of beechwood pasta tools, including a<strong> tapered Italian rolling pin</strong> – the traditional tool for rolling perfectly thin pasta sheets. Alternatively, use the <strong>ridged rolling pin</strong> to cut sheets of pasta into ribbons of tagliatelle. For filled pasta fans, there’s a pair of <strong>ravioli stamps</strong>, as well as a <strong>fluted pasta cutter</strong> for adding wavy edges to ravioli. Last but not least is the <strong>gnocchi board</strong>, which makes shaping uniformly-ridged dumplings an absolute doddle. Included with all of this are <strong>easy-to-follow instructions</strong> for six iconic shapes: <strong>gnocchi</strong>, <strong>malloreddus</strong>, <strong>ravioli</strong>, <strong>tagliatelle</strong>, <strong>trofie </strong>and <strong>orecchiette</strong>, all written by our <strong>Head Pasta Chef, Roberta D’Elia.</strong></p>
+<p> </p>
+<p><strong>The ingredients</strong></p>
+<p>As our Head Chef Roberta likes to remind us, making authentic pasta starts with the right ingredients. With that in mind, we’ve included a 1kg bag of <strong>00 pasta flour </strong>– which is used in kitchens across Italy to make fresh egg pastas like tagliatelle and ravioli. Each kit also comes with a 1kg bag of <strong>Italian semola flour</strong>, which is the flour of choice for thicker, rugged pasta shapes like orecchiette and trofie. Once you’re ready to cook your pasta, use the included <strong>Italian sea salt</strong> to season your cooking water to perfection.</p>
+<p> </p>
+<p><strong>Delivery </strong></p>
+<p>Each Ultimate pasta making kit will arrive in a branded box. </p>
+<p><span>Deliveries arrive in 5 days, and we charge £2.99 per order.<br><br></span></p>
+<p><strong>Allergens</strong></p>
+<p><strong>00 pasta flour ingredients: </strong>100 % <strong>WHEAT</strong> flour.</p>
+<p><strong>Semola ingredients:</strong> 100 % durum <strong>WHEAT</strong>.</p>
+<p> </p>
+<p>Our pasta making kits are packed on a site that handles all 14 allergens prescribed in legislation. Whilst we take all reasonable precautions to prevent cross-contamination, we can’t guarantee that any of our kits will be 100% free of these allergens.<br></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>christmas gift</s:tag>
+    <s:tag>PMK</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/4837000183917</id>
+      <title>Default Title</title>
+      <s:price currency="GBP">65.00</s:price>
+      <s:sku>KIT-ULTIMATEPASTAMAKINGKIT</s:sku>
+      <s:grams>20000000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/1477306056813</id>
+    <published>2022-12-08T13:46:17+00:00</published>
+    <updated>2022-12-08T13:46:17+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/intermediate-pasta-making-kit"/>
+    <title>Intermediate Pasta Making Kit</title>
+    <s:type>Pasta Making Kit</s:type>
+    <s:vendor>Gifts by Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/products/gifts-by-pasta-evangelists-intermediate-pasta-making-kit-29783575330925.jpg?v=1670857988"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Gifts by Pasta Evangelists<br>
+        <strong>Type: </strong>Pasta Making Kit<br>
+        <strong>Price: </strong>
+            50.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p> </p>
+<p><i data-stringify-type="italic">The perfect gift and stocking filler for pasta aficionados.</i></p>
+<p><b></b><b></b><span style="font-weight: 400;">The ideal gift for a budding pasta chef. This kit contains everything needed to make 5 iconic pasta shapes, plus a copy of the Pasta Evangelists cookbook.</span></p>
+<p><span style="font-weight: 400;">Looking for the perfect gift for a budding pasta chef?</span></p>
+<p><span style="font-weight: 400;">Say </span><i><span style="font-weight: 400;">ciao</span></i><span style="font-weight: 400;"> to our </span><b>Chef’s Choice Pasta Making Kit</b><span style="font-weight: 400;">. Carefully curated by our Head Chef, Roberta d’Elia, each kit comes complete with all the tools and ingredients needed to make 5 of Chef Roberta’s favourite pasta shapes, plus a copy of the</span><b> Pasta Evangelists cookbook.</b></p>
+<p><b>Our <span data-mce-fragment="1">Intermediate</span> Pasta Making Kit contains:</b></p>
+<ul>
+<li style="font-weight: 400;"><a href="https://pastaevangelists.com/collections/pasta-making-kits/products/perfect-pasta-at-home-pasta-evangelists-cookbook"><span style="font-weight: 400;">The Pasta Evangelists cookbook</span></a></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Round ravioli stamp</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Square ravioli stamp</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Gnocchi board</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Fluted pasta cutter</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Tapered rolling pin</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Italian 00 pasta flour (1kg)</span></li>
+<li>
+<span>Semola flour (1kg)</span><span style="font-weight: 400;"></span>
+</li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Italian sea salt</span></li>
+<li style="font-weight: 400;">
+<span style="font-weight: 400;">Recipe cards<br></span><span style="font-weight: 400;"></span>
+</li>
+</ul>
+<p><b>The equipment </b></p>
+<p><span style="font-weight: 400;">Flick through your beautifully photographed cookbook, pick a recipe, then choose your tools from the selection of beechwood pasta tools, including a </span><b>tapered Italian rolling pin</b><span style="font-weight: 400;"> – the traditional tool for rolling perfectly thin pasta sheets. For filled pasta fans, there’s a pair of </span><b>ravioli stamps</b><span style="font-weight: 400;">, as well as a </span><b>fluted pasta cutter</b><span style="font-weight: 400;"> for adding wavy edges to ravioli. Last but not least is the </span><b>gnocchi board</b><span style="font-weight: 400;">, which makes shaping uniformly-ridged dumplings an absolute doddle. Included with all of this are easy-to-follow instructions for five iconic shapes: </span><b>ravioli</b><span style="font-weight: 400;">, </span><b>gnocchi</b><span style="font-weight: 400;">, </span><b>malloreddus</b><span style="font-weight: 400;">, </span><b>trofie </b><span style="font-weight: 400;">and </span><b>orecchiette</b><span style="font-weight: 400;">, all written by our </span><b>Head Pasta Chef, Roberta D’Elia</b><span style="font-weight: 400;">. </span></p>
+<p><b>The ingredients</b></p>
+<p><span style="font-weight: 400;">As our Head Chef Roberta likes to remind us, making authentic pasta starts with the right ingredients. With that in mind, we’ve included a 1kg bag of </span><b>00 pasta flour</b><span style="font-weight: 400;"> – which is used in kitchens across Italy to make fresh egg pastas like ravioli and tagliatelle. Each kit also comes with a 1kg bag of </span><b>Italian </b><b><i>semola</i></b><b> flour</b><span style="font-weight: 400;">, which is the flour of choice for thicker, rugged pasta shapes like orecchiette and trofie. Once you’re ready to cook your pasta, use the included </span><b>Italian sea salt </b><span style="font-weight: 400;">to season your cooking water to perfection.</span></p>
+<p><b>Delivery</b></p>
+<p>Each Intermediate pasta making kit will arrive in a branded box. </p>
+<p><span style="font-weight: 400;"><span data-mce-fragment="1">Deliveries arrive in 5 days, and we charge £2.99 per order.<br><br></span></span></p>
+<p><b>Allergens</b></p>
+<p><b>00 pasta flour ingredients: </b><span style="font-weight: 400;">100% </span><b>WHEAT</b><span style="font-weight: 400;"> flour.</span></p>
+<p><b>Semola ingredients: </b><span style="font-weight: 400;">100% durum </span><b>WHEAT</b><span style="font-weight: 400;">.</span></p>
+<p><span style="font-weight: 400;">Our pasta making kits are packed on a site that handles all 14 allergens prescribed in legislation. Whilst we take all reasonable precautions to prevent cross-contamination, we can’t guarantee that any of our kits will be 100% free of these allergens.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>christmas gift</s:tag>
+    <s:tag>Pasta Making Kit</s:tag>
+    <s:tag>PMK</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/1477306056813</id>
+      <title>Default Title</title>
+      <s:price currency="GBP">50.00</s:price>
+      <s:sku>KIT-INTERMEDIATEPASTAMAKINGKIT</s:sku>
+      <s:grams>25000000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://pastaevangelists.com/products/4872299806829</id>
+    <published>2021-01-04T14:36:15+00:00</published>
+    <updated>2021-01-04T14:36:15+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://pastaevangelists.com/products/classi-pasta-making-kit"/>
+    <title>Classic Pasta Making Kit</title>
+    <s:type>Pasta Making Kit</s:type>
+    <s:vendor>Gifts by Pasta Evangelists</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1725/5449/products/gifts-by-pasta-evangelists-classic-pasta-making-kit-29660967239789.jpg?v=1686242777"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Gifts by Pasta Evangelists<br>
+        <strong>Type: </strong>Pasta Making Kit<br>
+        <strong>Price: </strong>
+            30.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><em><i data-stringify-type="italic">The perfect gift and stocking filler for pasta aficionados.</i></em></p>
+<p><em><strong></strong></em><span data-mce-fragment="1">Providing an ideal introduction to the world of pasta-making, our </span><strong>Classic Pasta Making Kit</strong><span data-mce-fragment="1"> makes for a great gift (but we don’t blame you if you decide to keep it for yourself).</span></p>
+<p><span data-mce-fragment="1">Each kit comes complete with all the tools and ingredients needed to craft two of Italy’s most loved pasta shapes, </span><strong>ravioli</strong><span data-mce-fragment="1"> and </span><strong>gnocchi</strong><span data-mce-fragment="1">.</span></p>
+<p><strong>Our Classic Pasta Making Kit contains:</strong><span data-mce-fragment="1"> </span></p>
+<ul>
+<li><span data-mce-fragment="1">Square ravioli stamp</span></li>
+<li><span data-mce-fragment="1">Gnocchi board</span></li>
+<li><span data-mce-fragment="1">Fluted pasta cutter</span></li>
+<li><span data-mce-fragment="1">Tapered rolling pin</span></li>
+<li><span data-mce-fragment="1">Italian 00 pasta flour (1kg)</span></li>
+<li><span data-mce-fragment="1">Italian sea salt</span></li>
+<li><span data-mce-fragment="1">Recipe cards</span></li>
+</ul>
+<p><strong>The equipment</strong><br data-mce-fragment="1"><br data-mce-fragment="1">Each kit features an array of beechwood pasta tools, including a <strong>tapered Italian rolling pin</strong> – the traditional tool for rolling perfectly thin pasta sheets. For making filled pasta, there’s a <strong>square ravioli stamp</strong>, as well as a <strong>fluted pasta cutter</strong> for adding wavy edges to ravioli. We can’t forget the <strong>gnocchi board</strong> either, which makes shaping uniformly-ridged dumplings an absolute doddle. Included with all of this are <strong>easy-to-follow instructions</strong> for making <strong>gnocchi</strong> and <strong>ravioli</strong>, written by our <strong>Head Pasta Chef, Roberta D’Elia. </strong> </p>
+<p><strong>The ingredients</strong></p>
+<p>As our Head Chef Roberta likes to remind us, making authentic pasta starts with the right ingredients. With that in mind, we’ve included a 1kg bag of <strong>00 pasta flour</strong> – which is used in kitchens across Italy to make fresh pastas like gnocchi and ravioli. Once you’re ready to cook your pasta, use the included <strong>Italian sea salt</strong> to season your cooking water to perfection. Vegan friendly.</p>
+<p><strong>Delivery</strong></p>
+<p>Each Classic pasta making kit will arrive in a branded box. </p>
+<p>Deliveries arrive in 5 days, and we charge £2.99 per order.</p>
+<p><strong>Allergens</strong></p>
+<p><strong>00 pasta flour ingredients:</strong> 100 % <strong>WHEAT</strong> flour.</p>
+<p>Our pasta making kits are packed on a site that handles all 14 allergens prescribed in legislation. Whilst we take all reasonable precautions to prevent cross-contamination, we can’t guarantee that any of our kits will be 100% free of these allergens.<br></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>gifting-on-rr</s:tag>
+    <s:tag>instant</s:tag>
+    <s:tag>learn-to-make-pasta</s:tag>
+    <s:tag>no-freeze</s:tag>
+    <s:tag>no-usebydate</s:tag>
+    <s:tag>non-chef</s:tag>
+    <s:tag>Pasta Making Kit</s:tag>
+    <s:tag>PMK</s:tag>
+    <s:variant>
+      <id>https://pastaevangelists.com/products/4872299806829</id>
+      <title>Default Title</title>
+      <s:price currency="GBP">30.00</s:price>
+      <s:sku>KIT-CLASSICPASTAMAKINGKIT</s:sku>
+      <s:grams>25000000</s:grams>
+    </s:variant>
+  </entry>
+</feed>

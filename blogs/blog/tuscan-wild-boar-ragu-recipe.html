@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tuscan Wild Boar Ragù Recipe | Pasta Evangelists</title>
+  <meta name="description" content="Our sumptuous Tuscan wild boar ragu is slowly simmered in a bath of red wine, juniper berries and tomato and served with moreish strands of pici.">
+  <link rel="canonical" href="tuscan-wild-boar-ragu-recipe.html">
+  <link rel="shortcut icon" type="image/png" href="../../cdn/shop/files/favicon_32x_46703441-c500-463e-9148-aa207a389054_32x756a.png?v=1738819363">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 16px; line-height: 1.7; color: #243826; background: #fff;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: #7A8D46; text-decoration: none; transition: color 0.3s; }
+    a:hover { color: #6a7a3a; }
+
+
+    /* ── Hero ── */
+    .hero {
+      background: linear-gradient(135deg, #243826 0%, #3a5a3e 50%, #4a6d4a 100%);
+      padding: 80px 40px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: ''; position: absolute; top: 0; right: 0; width: 40%; height: 100%;
+      background: linear-gradient(135deg, transparent 0%, rgba(122, 141, 70, 0.15) 100%);
+    }
+    .hero-content { max-width: 520px; position: relative; z-index: 1; }
+    .hero-content .breadcrumb { font-size: 0.75rem; color: rgba(242, 245, 236, 0.7); margin-bottom: 16px; letter-spacing: 1px; text-transform: uppercase; }
+    .hero-content .breadcrumb a { color: rgba(242, 245, 236, 0.7); }
+    .hero-content .breadcrumb a:hover { color: #F2F5EC; }
+    .hero-content .tag {
+      display: inline-block; font-size: 0.7rem; font-weight: 500; letter-spacing: 1.5px;
+      text-transform: uppercase; color: #F2F5EC; border: 1px solid rgba(242, 245, 236, 0.3);
+      padding: 4px 12px; border-radius: 2px; margin-bottom: 20px;
+    }
+    .hero-content h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem; line-height: 1.15; font-weight: 700;
+      color: #F2F5EC; margin-bottom: 16px;
+    }
+    .hero-content h1 em { font-style: italic; font-weight: 400; color: #DDE4D4; }
+    .hero-meta { font-size: 0.85rem; color: rgba(242, 245, 236, 0.7); margin-bottom: 20px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+    .hero-meta span { display: flex; align-items: center; gap: 4px; }
+    .hero-meta a { color: #F2F5EC; text-decoration: underline; text-underline-offset: 3px; }
+    .hero-share { display: flex; align-items: center; gap: 12px; margin-top: 24px; }
+    .hero-share span { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1.5px; color: rgba(242, 245, 236, 0.5); }
+    .hero-share a, .hero-share button {
+      width: 32px; height: 32px; border: 1px solid rgba(242, 245, 236, 0.2); border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      color: #F2F5EC; transition: all 0.3s; background: none; cursor: pointer; font-size: 0.7rem;
+    }
+    .hero-share a:hover, .hero-share button:hover { background: #7A8D46; color: #F2F5EC; border-color: #7A8D46; }
+    .hero-image { border-radius: 4px; overflow: hidden; position: relative; z-index: 1; aspect-ratio: 4/3; box-shadow: 0 20px 60px rgba(0,0,0,0.4); }
+    .hero-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 1s; }
+    .hero-image:hover img { transform: scale(1.03); }
+    .hero-image::after {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(36, 56, 38, 0.4) 0%, transparent 50%);
+    }
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; gap: 32px; padding: 48px 20px; }
+      .hero-content h1 { font-size: 2rem; }
+      .hero-content { max-width: 100%; }
+    }
+
+    /* ── Layout ── */
+    .blog-layout {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 60px;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 60px 40px 80px;
+    }
+    @media (max-width: 900px) {
+      .blog-layout { grid-template-columns: 1fr; gap: 40px; padding: 40px 20px 60px; }
+    }
+
+    /* ── Content ── */
+    .blog-content { font-size: 1.05rem; color: #243826; }
+    .blog-content p { margin-bottom: 20px; line-height: 1.85; }
+    .blog-content a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+    .blog-content h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem; color: #243826; margin-top: 48px; margin-bottom: 16px;
+      font-weight: 600;
+    }
+    .blog-content h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem; color: #243826; margin-top: 32px; margin-bottom: 12px;
+      font-weight: 600;
+    }
+    .blog-content ul, .blog-content ol { margin-bottom: 24px; padding-left: 24px; }
+    .blog-content li { margin-bottom: 8px; line-height: 1.8; }
+    .blog-content img { border-radius: 2px; margin: 24px 0; width: 100%; }
+
+    /* ── Recipe card ── */
+    .recipe-card {
+      background: #fff; border: 1px solid #DDE4D4;
+      border-radius: 4px; padding: 40px; margin: 40px 0;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+    }
+    .recipe-card h2 { margin-top: 0; }
+    .recipe-meta {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 16px;
+      padding: 20px 0; margin-bottom: 24px;
+      border-bottom: 1px solid #DDE4D4;
+    }
+    .recipe-meta-item dt { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1.5px; color: #7A8D46; font-weight: 500; }
+    .recipe-meta-item dd { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; color: #243826; font-weight: 500; }
+    .recipe-ingredients {
+      background: #F2F5EC; padding: 24px 32px; border-radius: 2px; margin-bottom: 32px; border-left: 2px solid #7A8D46;
+    }
+    .recipe-ingredients h3 { margin-top: 0; }
+    .recipe-ingredients ul { margin-bottom: 0; }
+    .recipe-steps ol { counter-reset: step; list-style: none; padding: 0; }
+    .recipe-steps ol li {
+      counter-increment: step; padding: 16px 0 16px 48px; position: relative;
+      margin-bottom: 0; border-bottom: 1px solid #DDE4D4;
+    }
+    .recipe-steps ol li:last-child { border-bottom: none; }
+    .recipe-steps ol li::before {
+      content: counter(step);
+      position: absolute; left: 0; top: 16px;
+      width: 30px; height: 30px;
+      background: #7A8D46; color: #F2F5EC;
+      font-family: 'Playfair Display', serif;
+      font-size: 0.85rem; font-weight: 600;
+      display: flex; align-items: center; justify-content: center;
+      border-radius: 50%;
+    }
+    .chef-tip {
+      background: #F2F5EC;
+      border-left: 3px solid #7A8D46;
+      padding: 20px 24px; border-radius: 2px; margin: 32px 0;
+    }
+    .chef-tip::before { content: 'Chef\u2019s Tip'; font-family: 'Playfair Display', serif; font-size: 0.85rem; color: #7A8D46; font-weight: 600; display: block; margin-bottom: 6px; letter-spacing: 0.5px; }
+    .wine-pairing {
+      background: #243826; color: #F2F5EC; padding: 32px; border-radius: 4px; margin: 40px 0;
+      position: relative; overflow: hidden;
+    }
+    .wine-pairing::before {
+      content: '\u26B7'; position: absolute; right: 20px; top: 20px; font-size: 3rem; opacity: 0.1;
+    }
+    .wine-pairing h2 { color: #F2F5EC; margin-top: 0; font-size: 1.5rem; }
+    .wine-pairing p { margin-bottom: 0; }
+    .wine-pairing a { color: #DDE4D4; text-decoration: underline; }
+    .wine-pairing a:hover { color: #fff; }
+
+    /* ── Author ── */
+    .author-card {
+      display: flex; gap: 20px;
+      padding: 28px; margin-top: 40px;
+      border: 1px solid #DDE4D4; border-radius: 4px;
+      background: #fff; box-shadow: 0 4px 16px rgba(0,0,0,0.03);
+    }
+    .author-card img { width: 64px; height: 64px; border-radius: 50%; flex-shrink: 0; object-fit: cover; }
+    .author-card h4 { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; color: #243826; font-weight: 600; }
+    .author-card p { font-size: 0.9rem; color: #5c5c5c; margin-bottom: 0; line-height: 1.6; }
+
+    /* ── Post nav ── */
+    .post-nav {
+      display: flex; justify-content: space-between;
+      padding: 24px 0; margin-top: 48px;
+      border-top: 1px solid #DDE4D4;
+      border-bottom: 1px solid #DDE4D4;
+    }
+    .post-nav a { font-weight: 500; color: #7A8D46; font-size: 0.85rem; letter-spacing: 0.3px; }
+    .post-nav a:hover { color: #6a7a3a; }
+
+    /* ── Comments ── */
+    .comments-section { margin-top: 48px; }
+    .comments-section h3 { font-family: 'Playfair Display', serif; font-size: 1.5rem; color: #243826; margin-bottom: 20px; }
+    .comment-form { display: flex; flex-direction: column; gap: 16px; }
+    .comment-form input, .comment-form textarea {
+      width: 100%; padding: 14px 16px; border: 1px solid #DDE4D4;
+      border-radius: 2px; font-family: inherit; font-size: 0.95rem;
+      background: #fff; transition: border-color 0.3s, box-shadow 0.3s;
+      color: #243826;
+    }
+    .comment-form input:focus, .comment-form textarea:focus { outline: none; border-color: #7A8D46; box-shadow: 0 0 0 2px rgba(122, 141, 70, 0.1); }
+    .comment-form textarea { min-height: 100px; resize: vertical; }
+    .comment-form .form-row { display: flex; gap: 16px; }
+    .comment-form .form-row > * { flex: 1; }
+    .comment-form button {
+      align-self: flex-start; background: #7A8D46; color: #F2F5EC;
+      border: none; padding: 12px 36px; border-radius: 2px;
+      font-weight: 500; cursor: pointer; font-size: 0.85rem;
+      text-transform: uppercase; letter-spacing: 1.2px;
+      transition: background 0.3s;
+    }
+    .comment-form button:hover { background: #6a7a3a; }
+    @media (max-width: 600px) { .comment-form .form-row { flex-direction: column; } }
+
+    /* ── Sidebar ── */
+    .sidebar { position: sticky; top: 96px; align-self: start; }
+    .sidebar-card {
+      background: linear-gradient(135deg, #243826, #3a5a3e); padding: 40px 28px; text-align: center;
+      border-radius: 4px; color: #F2F5EC;
+    }
+    .sidebar-card h3 { font-family: 'Playfair Display', serif; font-size: 1.4rem; color: #F2F5EC; margin-bottom: 8px; }
+    .sidebar-card h3 i { font-style: italic; color: #DDE4D4; }
+    .sidebar-card p { margin-bottom: 20px; font-size: 0.85rem; color: rgba(242, 245, 236, 0.7); }
+    .sidebar-card .btn {
+      display: inline-block; background: #7A8D46; color: #F2F5EC; border: none;
+      padding: 10px 28px; border-radius: 2px; font-weight: 500; font-size: 0.8rem;
+      text-transform: uppercase; letter-spacing: 1.2px; transition: all 0.3s;
+    }
+    .sidebar-card .btn:hover { background: #6a7a3a; color: #F2F5EC; text-decoration: none; }
+    .sidebar hr { border: none; border-top: 1px solid #DDE4D4; margin: 28px 0; }
+    .sidebar h4 { font-family: 'Playfair Display', serif; font-size: 1.15rem; color: #243826; margin-bottom: 20px; }
+    .sidebar-link { display: flex; gap: 14px; margin-bottom: 16px; align-items: flex-start; padding-bottom: 16px; border-bottom: 1px solid #DDE4D4; }
+    .sidebar-link:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+    .sidebar-link img { width: 90px; border-radius: 2px; flex-shrink: 0; aspect-ratio: 4/3; object-fit: cover; }
+    .sidebar-link h5 { font-size: 0.9rem; color: #243826; font-weight: 500; margin-bottom: 2px; line-height: 1.4; }
+    .sidebar-link p { font-size: 0.8rem; color: #7A8D46; }
+    .sidebar-link:hover h5 { color: #7A8D46; }
+
+    /* ── Social Section ── */
+    .social-section {
+      background: #243826; padding: 60px 40px; text-align: center;
+      position: relative;
+    }
+    .social-section::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0;
+      height: 1px; background: linear-gradient(90deg, transparent, #7A8D46, transparent);
+    }
+    .social-section h3 { font-family: 'Playfair Display', serif; color: #F2F5EC; font-size: 1.4rem; font-weight: 400; margin-bottom: 24px; letter-spacing: 0.5px; }
+    .social-section h3 span { font-style: italic; color: #DDE4D4; }
+    .social-links { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+    .social-links a {
+      color: #F2F5EC; display: flex; align-items: center; gap: 8px;
+      font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px;
+      padding: 8px 16px; border: 1px solid rgba(242, 245, 236, 0.15);
+      border-radius: 2px; transition: all 0.3s;
+    }
+    .social-links a:hover { background: #7A8D46; text-decoration: none; color: #F2F5EC; }
+
+    /* ── Footer (matching index.html style) ── */
+    .site-footer {
+      background: #1a2a1c; color: rgba(242, 245, 236, 0.7); padding: 60px 40px 32px;
+    }
+    .site-footer a { color: rgba(242, 245, 236, 0.7); }
+    .site-footer a:hover { color: #F2F5EC; }
+    .footer-grid { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 40px; }
+    .footer-grid h4 { font-family: 'Playfair Display', serif; color: #F2F5EC; margin-bottom: 16px; font-size: 1rem; font-weight: 600; }
+    .footer-grid ul { list-style: none; }
+    .footer-grid li { margin-bottom: 8px; }
+    .footer-grid a { font-size: 0.85rem; opacity: 0.7; transition: opacity 0.3s; }
+    .footer-grid a:hover { opacity: 1; }
+    .footer-bottom {
+      max-width: 1240px; margin: 40px auto 0; padding-top: 24px;
+      border-top: 1px solid rgba(242, 245, 236, 0.08);
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; font-size: 0.8rem;
+    }
+    .footer-bottom p { opacity: 0.5; }
+    .footer-social { display: flex; gap: 16px; }
+    .footer-social a { opacity: 0.6; transition: opacity 0.3s; }
+    .footer-social a:hover { opacity: 1; }
+    .footer-social i { font-size: 1.1rem; }
+  </style>
+</head>
+<body>
+
+<!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="breadcrumb">
+        <a href="../../index.html">Home</a> / <a href="../blog.html">Blog</a>
+      </div>
+      <div class="tag">Recipe</div>
+      <h1>Wild Boar Rag&ugrave; <br>with Pici: A Taste <br>of <em>Tuscany</em></h1>
+      <div class="hero-meta">
+        <span>by Jennifer Mitchell</span>
+        <span>&middot;</span>
+        <span>20 May 2020</span>
+        <span>&middot;</span>
+        <a href="tagged/recipes.html">Recipes</a>, <a href="tagged/visit-italy.html">Visit Italy</a>
+      </div>
+      <div class="hero-share">
+        <span>Share</span>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https://pastaevangelists.com/blogs/blog/tuscan-wild-boar-ragu-recipe" target="_blank" aria-label="Facebook">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+        <a href="http://twitter.com/share?url=https://pastaevangelists.com/blogs/blog/tuscan-wild-boar-ragu-recipe" target="_blank" aria-label="Twitter">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="https://pinterest.com/pin/create/button/?url=https://pastaevangelists.com/blogs/blog/tuscan-wild-boar-ragu-recipe" target="_blank" aria-label="Pinterest">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.024 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 01.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.631-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z"/></svg>
+        </a>
+        <button id="copyLink" aria-label="Copy link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="hero-image">
+      <picture>
+        <source media="(min-width: 768px)" srcset="https://cdn.shopify.com/s/files/1/1725/5449/files/c8413df1b7111d437552317e176af94d.webp?v=1712567314" />
+        <img src="https://cdn.shopify.com/s/files/1/1725/5449/files/c8413df1b7111d437552317e176af94d.webp?v=1712567314" alt="Tuscan wild boar ragu" loading="lazy" />
+      </picture>
+    </div>
+  </section>
+
+  <!-- Main layout -->
+  <div class="blog-layout">
+    <main>
+      <div class="blog-content">
+
+<p>Known as the unofficial mascot of Tuscany, wild boar, or &ldquo;cinghiale&rdquo; as it is known in the vernacular, has the dubious honour of being both a local emblem and a local delicacy. Eaten and revered in equal measure, the swine are cherished throughout the region, with the Tuscan capital of Florence boasting its own statue commemorating the beast. Known locally as &ldquo;Il Porcellino&rdquo;, it&rsquo;s said to be good luck to touch the nose of the bronze boar!</p>
+
+<p>The animals forage in local woodlands &ndash; mainly concentrated around the coastal area of Maremma &ndash; occasionally causing mischief in vineyards and even gardens, but Tuscans adore the rich, gamey flavour they lend to local dishes.</p>
+
+<p>Our sumptuous ragu sees the wild boar slowly simmered in a traditional bath of red wine, juniper berries and tomato &ndash; a dish known locally as &ldquo;cinghiale in umido&rdquo; &ndash; until rich and intensely meaty. We serve this luxuriant ragu with delightfully chewy and moreish strands of pici, in adherence with local tradition. Similar to spaghetti in shape, pici lend a unique textural element to this dish, their thick strands a perfect pairing for the robust ragu. Pici originate in Siena, which, alongside Florence, is renowned as one of Tuscany&rsquo;s jewels.</p>
+
+      </div>
+
+      <!-- Recipe card -->
+      <div class="recipe-card">
+        <h2>Pici al Cinghiale: Wild Boar Rag&ugrave; Recipe</h2>
+
+        <dl class="recipe-meta">
+          <div class="recipe-meta-item">
+            <dt>Serves</dt>
+            <dd>6</dd>
+          </div>
+          <div class="recipe-meta-item">
+            <dt>Prep Time</dt>
+            <dd>6hrs+</dd>
+          </div>
+          <div class="recipe-meta-item">
+            <dt>Cook Time</dt>
+            <dd>4hrs 30min</dd>
+          </div>
+          <div class="recipe-meta-item">
+            <dt>Calories</dt>
+            <dd>627 kcal</dd>
+          </div>
+        </dl>
+
+        <div class="recipe-ingredients">
+          <h3>Ingredients</h3>
+          <ul>
+            <li>1 kilo wild boar meat (preferably shoulder meat), cubed</li>
+            <li>750ml good quality red wine</li>
+            <li>500ml chicken stock</li>
+            <li>1 onion, finely chopped</li>
+            <li>1 stick celery, finely chopped</li>
+            <li>1 carrot, finely chopped</li>
+            <li>1 clove garlic, crushed</li>
+            <li>2 tbsp tomato puree</li>
+            <li>1 tbsp extra virgin olive oil</li>
+            <li>3 bay leaves</li>
+            <li>3 sprigs fresh thyme</li>
+            <li>10g juniper berries</li>
+            <li>Salt and pepper to taste</li>
+            <li>600g fresh Pici (see our guide to preparing <a href="how-to-make-vegan-pasta.html">pasta bianca dough</a>)</li>
+          </ul>
+        </div>
+
+        <div class="recipe-steps">
+          <h3>Method</h3>
+          <ol>
+            <li>Roughly dice the wild boar meat, and place in a large mixing bowl, before covering with red wine. Cover and allow to marinate for at least six hours (though overnight is best).</li>
+            <li>Once the meat is ready, add a glug of olive oil to a dutch oven over medium heat. Once the pan is hot, add the diced onion, carrot and celery, and sweat the mixture until soft and translucent. Add the garlic, and continue to fry until fragrant.</li>
+            <li>Separate the meat from the marinade, and add to the pot. Brown the meat, allowing it to fry for around five minutes.</li>
+            <li>Add the tomato puree, and combine, before deglazing the pan with around half of the wine used for marinating. Once the alcohol has cooked off, add your chicken stock to the pan, as well as your aromatics &ndash; the bay leaves, thyme and juniper berries.</li>
+            <li>Stir until well-mixed, before covering with a lid. Reduce the heat, and allow to simmer and thicken for around 4 hours. Stir occasionally to avoid any sticking.</li>
+            <li>In the meantime, prepare your pasta dough, following our incredibly simple <a href="how-to-make-vegan-pasta.html">pasta bianca recipe</a>.</li>
+            <li>Once the dough is rested, place it on a very lightly floured surface, and form into a rough rectangle &ndash; the key here is to result in a fairly evenly shaped block of pasta, in which to take your strands.</li>
+            <li>Using a knife, cut a long strand of pasta from your dough. With both hands, begin to roll your dough into a long worm-like shape. Don&rsquo;t worry if your strands are a little &lsquo;rustic&rsquo; in appearance, they&rsquo;ll still be delicious! Feel free to cut your pici into smaller pieces, making it easier to manage.</li>
+            <li>Place your finished pici strand on a floured tray, to ensure nothing sticks. Repeat this process until you&rsquo;ve used up your dough. Once prepared, set your pici to one side, covering with a barely damp towel.</li>
+          </ol>
+        </div>
+
+        <div class="chef-tip">Should you find your dough becomes a little dry, feel free to rub some olive oil over its surface, or alternatively cover with a slightly damp towel.</div>
+
+        <p>After four hours or so, check your ragu. The wild boar should have broken down to tender shreds, and the sauce should have reduced significantly. At this point, fish out the larger sprigs of thyme and bay leaf, and remove the pot from the heat.</p>
+
+        <ol start="10">
+          <li>Bring a large pot of generously salted water to a boil, before adding your pici strands. Cook for around five minutes, until al dente. Once cooked, remove the pici strands from the pot, ensuring to reserve a little of the starchy pasta water, to loosen the sauce.</li>
+          <li>Transfer the pasta to the pot with the ragu, and toss to coat, adding as much pasta water as necessary to ensure the pasta is glossy and well dressed with the ragu.</li>
+          <li>Serve the pasta, and finish with a healthy scattering of Italian cheese. <em>Buon appetito.</em></li>
+        </ol>
+      </div>
+
+      <!-- Wine pairing -->
+      <div class="wine-pairing">
+        <h2>Wild Boar Rag&ugrave; Wine Pairing Recommendation</h2>
+        <p>Wild boar ragu possesses rich, gamey flavors that are beautifully complemented by the bold, complex characteristics of <a href="../../pages/chianti-classico-food-pairing.html">Chianti Classico</a>. The wine&rsquo;s vibrant fruit flavours, such as cherry and plum, add depth and intensity to the ragu, while the herbal and earthy undertones of the wine enhance the savoury elements of the dish.</p>
+        <p style="margin-top:12px;">Both wild boar ragu and Chianti Classico hail from the Tuscany region of Italy. Pairing regional dishes with local wines often leads to complementary flavours and cultural cohesion. The shared terroir and culinary traditions create an authentic and immersive dining experience.</p>
+      </div>
+
+      <!-- Author -->
+      <div class="author-card">
+        <img src="https://cdn.shopify.com/s/files/1/1725/5449/files/Image_2_17470a2b-3587-4600-bb5a-af0a70d3d52c.webp?v=1712832171" alt="Finn Lagun" loading="lazy" />
+        <div>
+          <h4>by Finn Lagun</h4>
+          <p>Finn Lagun is Co-Founder at Pasta Evangelists. His favourite pasta dish is pici al rag&ugrave; di cinghiale, or wild boar rag&ugrave;, a Tuscan staple.</p>
+        </div>
+      </div>
+
+      <!-- Post nav -->
+      <nav class="post-nav">
+        <a href="negroni-recipe.html" rel="prev">&larr; Previous Post</a>
+        <a href="../blog.html">Back to blog</a>
+        <a href="tuscany-travel-blog.html" rel="next">Next Post &rarr;</a>
+      </nav>
+
+      <!-- Comments -->
+      <div class="comments-section">
+        <h3>Leave a Reply</h3>
+        <form class="comment-form">
+          <p style="font-size:0.85rem;color:#7A8D46;">Your email address will not be published. Required fields are marked <span style="color:#243826;">*</span></p>
+          <textarea placeholder="Comment *" required></textarea>
+          <div class="form-row">
+            <input type="text" placeholder="Name *" required />
+            <input type="email" placeholder="Email *" required />
+          </div>
+          <button type="submit">Post Comment</button>
+        </form>
+      </div>
+    </main>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-card">
+        <h3>Visit one of our <i>restaurants</i></h3>
+        <p>Enjoy a free glass of wine on us</p>
+        <a href="https://plan.pastaevangelists.com/restaurants" class="btn">See locations</a>
+      </div>
+
+      <hr />
+
+      <h4>Explore Pasta Evangelists</h4>
+      <a href="https://plan.pastaevangelists.com/events/themes" class="sidebar-link">
+        <img src="https://cdn.shopify.com/s/files/1/1725/5449/files/Image_18_300x.jpg?v=1738605160" alt="Pasta Classes" loading="lazy" />
+        <div>
+          <h5>Pasta Classes at our Pasta Academy</h5>
+          <p>Learn how to make pasta from scratch</p>
+        </div>
+      </a>
+      <a href="https://plan.pastaevangelists.com/menu" class="sidebar-link">
+        <img src="https://cdn.shopify.com/s/files/1/1725/5449/files/Image_17_300x.jpg?v=1738605497" alt="Order a recipe kit" loading="lazy" />
+        <div>
+          <h5>Order a recipe kit</h5>
+          <p>Cook at home, next day delivery</p>
+        </div>
+      </a>
+      <a href="../../collections/pasta-making-kits.html" class="sidebar-link">
+        <img src="https://cdn.shopify.com/s/files/1/1725/5449/files/Image_19_300x.jpg?v=1738605519" alt="Pasta Making Kits" loading="lazy" />
+        <div>
+          <h5>Pasta Making Kits</h5>
+          <p>Aspiring pasta makers will love our pasta making kits</p>
+        </div>
+      </a>
+
+      <hr />
+
+      <h4>Our most popular posts</h4>
+      <a href="4-ideas-for-an-italian-date-night.html" class="sidebar-link">
+        <img src="https://cdn.shopify.com/s/files/1/1725/5449/files/Image_20_300x.jpg?v=1738605374" alt="Italian Date Night" loading="lazy" />
+        <div>
+          <h5>4 Ideas for an Italian Date Night at Home</h5>
+          <p>07 July 2023</p>
+        </div>
+      </a>
+      <a href="10-tips-for-hosting-the-perfect-lunch-meeting.html" class="sidebar-link">
+        <img src="https://cdn.shopify.com/s/files/1/1725/5449/files/Image_15_300x.jpg?v=1738605696" alt="Lunch Meeting Tips" loading="lazy" />
+        <div>
+          <h5>10 Tips for Hosting the Perfect Lunch Meeting</h5>
+          <p>23 May 2023</p>
+        </div>
+      </a>
+      <a href="how-to-host-an-italian-bbq.html" class="sidebar-link">
+        <img src="https://cdn.shopify.com/s/files/1/1725/5449/files/Image_16_300x.jpg?v=1738605871" alt="Italian BBQ" loading="lazy" />
+        <div>
+          <h5>How to host an Italian inspired summer BBQ</h5>
+          <p>26 April 2023</p>
+        </div>
+      </a>
+    </aside>
+  </div>
+
+  <!-- Social -->
+  <section class="social-section">
+    <h3>Join <span>&ldquo;La Conversazione&rdquo;</span> with @pastaevangelists</h3>
+    <div class="social-links">
+      <a href="https://www.instagram.com/pastaevangelists/" target="_blank">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069z"/></svg>
+        Instagram
+      </a>
+      <a href="https://www.facebook.com/pastaevangelists/" target="_blank">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        Facebook
+      </a>
+      <a href="https://twitter.com/pastaevangelist" target="_blank">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231z"/></svg>
+        Twitter
+      </a>
+      <a href="https://www.pinterest.com/pastaevangelists" target="_blank">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.024 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 01.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.631-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z"/></svg>
+        Pinterest
+      </a>
+      <a href="https://www.youtube.com/channel/UCpvBXtywbSufwz9EyXqNBhQ" target="_blank">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        Youtube
+      </a>
+      <a href="https://www.tiktok.com/@pastaevangelists" target="_blank">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+        TikTok
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer (matching index.html style) -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h4>Pasta Evangelists</h4>
+        <ul>
+          <li><a href="../../pages/gifts.html">Gifts</a></li>
+          <li><a href="../../pages/events.html">Events</a></li>
+          <li><a href="../../pages/visit-us.html">Visit Us In Harrods</a></li>
+          <li><a href="../../pages/pasta-evangelists-student-grad-discount.html">Student Discounts</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Our Company</h4>
+        <ul>
+          <li><a href="../../pages/about-us.html">About Us</a></li>
+          <li><a href="https://harri.com/careers/PastaEvangelists-Careers">Careers</a></li>
+          <li><a href="../blog.html">Blog</a></li>
+          <li><a href="../../pages/franchisee.html">Franchising</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <ul>
+          <li><a href="../../pages/contact-us.html">FAQs</a></li>
+          <li><a href="../../pages/terms-and-conditions.html">Terms &amp; Conditions</a></li>
+          <li><a href="../../pages/privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="../../pages/pasta-evangelists-in-the-press.html">Press</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get In Touch</h4>
+        <ul>
+          <li><a href="https://plan.pastaevangelists.com/support">Contact us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Our app</h4>
+        <a href="https://4jb4m.app.link/apple" style="display:inline-block;margin-bottom:8px;">
+          <img src="https://cdn.shopify.com/s/files/1/1725/5449/files/apple-button.svg?v=1700489555" width="140" alt="App Store" />
+        </a>
+        <a href="https://4jb4m.app.link/android" style="display:inline-block;">
+          <img src="https://cdn.shopify.com/s/files/1/1725/5449/files/android-button.svg" width="140" alt="Google Play" />
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Pasta Evangelists Ltd. All rights reserved.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/pastaevangelists/" target="_blank" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+        <a href="https://www.facebook.com/pastaevangelists/" target="_blank" aria-label="Facebook"><i class="fa fa-facebook"></i></a>
+        <a href="https://twitter.com/pastaevangelist" target="_blank" aria-label="Twitter"><i class="fa fa-twitter"></i></a>
+        <a href="https://www.pinterest.com/pastaevangelists" target="_blank" aria-label="Pinterest"><i class="fa fa-pinterest"></i></a>
+        <a href="https://www.youtube.com/channel/UCpvBXtywbSufwz9EyXqNBhQ" target="_blank" aria-label="Youtube"><i class="fa fa-youtube-play"></i></a>
+        <a href="https://www.tiktok.com/@pastaevangelists" target="_blank" aria-label="TikTok">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('copyLink')?.addEventListener('click', function() {
+      navigator.clipboard.writeText(window.location.href).then(() => {
+        var orig = this.innerHTML;
+        this.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>';
+        setTimeout(function() { this.innerHTML = orig; }.bind(this), 2000);
+      });
+    });
+  </script>
+</body>
+</html>

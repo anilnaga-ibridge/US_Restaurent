@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Make Pasta: A Guide to Making Fresh Pasta From Scratch | Pasta Evangelists</title>
+  <meta name="description" content="Want to know how to make pasta without a machine? Check out our step-by-step guide and video tutorial and learn how to make fresh pasta from scratch.">
+  <link rel="canonical" href="how-to-make-homemade-pasta.html">
+  <link rel="shortcut icon" type="image/png" href="../../cdn/shop/files/favicon_32x_46703441-c500-463e-9148-aa207a389054_32x756a.png?v=1738819363">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 16px; line-height: 1.7; color: #243826; background: #fff;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: #7A8D46; text-decoration: none; transition: color 0.3s; }
+    a:hover { color: #6a7a3a; }
+
+    /* ── Hero ── */
+    .hero {
+      background: linear-gradient(135deg, #243826 0%, #3a5a3e 50%, #4a6d4a 100%);
+      padding: 80px 40px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: ''; position: absolute; top: 0; right: 0; width: 40%; height: 100%;
+      background: linear-gradient(135deg, transparent 0%, rgba(122, 141, 70, 0.15) 100%);
+    }
+    .hero-content { max-width: 520px; position: relative; z-index: 1; }
+    .hero-content .breadcrumb { font-size: 0.75rem; color: rgba(242, 245, 236, 0.7); margin-bottom: 16px; letter-spacing: 1px; text-transform: uppercase; }
+    .hero-content .breadcrumb a { color: rgba(242, 245, 236, 0.7); }
+    .hero-content .breadcrumb a:hover { color: #F2F5EC; }
+    .hero-content .tag {
+      display: inline-block; font-size: 0.7rem; font-weight: 500; letter-spacing: 1.5px;
+      text-transform: uppercase; color: #F2F5EC; border: 1px solid rgba(242, 245, 236, 0.3);
+      padding: 4px 12px; border-radius: 2px; margin-bottom: 20px;
+    }
+    .hero-content h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem; line-height: 1.15; font-weight: 700;
+      color: #F2F5EC; margin-bottom: 16px;
+    }
+    .hero-content h1 em { font-style: italic; font-weight: 400; color: #DDE4D4; }
+    .hero-meta { font-size: 0.85rem; color: rgba(242, 245, 236, 0.7); margin-bottom: 20px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+    .hero-meta span { display: flex; align-items: center; gap: 4px; }
+    .hero-meta a { color: #F2F5EC; text-decoration: underline; text-underline-offset: 3px; }
+    .hero-share { display: flex; align-items: center; gap: 12px; margin-top: 24px; }
+    .hero-share span { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1.5px; color: rgba(242, 245, 236, 0.5); }
+    .hero-share a, .hero-share button {
+      width: 32px; height: 32px; border: 1px solid rgba(242, 245, 236, 0.2); border-radius: 50%;
+      display: inline-flex; align-items: center; justify-content: center;
+      color: rgba(242, 245, 236, 0.6); transition: .3s; background: none; cursor: pointer;
+    }
+    .hero-share a:hover, .hero-share button:hover { background: rgba(242, 245, 236, 0.1); color: #F2F5EC; border-color: rgba(242, 245, 236, 0.4); }
+    .hero-share svg { width: 14px; height: 14px; }
+    .hero-image {
+      border-radius: 12px; overflow: hidden;
+      aspect-ratio: 16/10;
+      display: flex; align-items: center; justify-content: center;
+      position: relative; z-index: 1;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    }
+    .hero-image img { width: 100%; height: 100%; object-fit: cover; }
+    @media (max-width: 768px) {
+      .hero { grid-template-columns: 1fr; padding: 40px 20px; gap: 30px; }
+      .hero-content h1 { font-size: 2rem; }
+      .hero-content { max-width: 100%; }
+      .hero::before { display: none; }
+    }
+
+    /* ── Layout ── */
+    .blog-layout {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 48px;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 60px 24px 80px;
+    }
+    @media (max-width: 900px) {
+      .blog-layout { grid-template-columns: 1fr; gap: 40px; padding: 40px 16px 60px; }
+    }
+
+    /* ── Content ── */
+    .blog-content h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem; color: #243826; margin-top: 48px; margin-bottom: 16px;
+      font-weight: 600;
+    }
+    .blog-content h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.3rem; color: #243826; margin-top: 32px; margin-bottom: 12px;
+      font-weight: 600;
+    }
+    .blog-content h3 em { font-style: italic; color: #7A8D46; }
+    .blog-content p { margin-bottom: 16px; line-height: 1.8; color: #3a4a3a; }
+    .blog-content ul, .blog-content ol { margin-bottom: 16px; padding-left: 24px; }
+    .blog-content li { margin-bottom: 8px; line-height: 1.7; color: #3a4a3a; }
+    .blog-content img { border-radius: 8px; margin: 24px 0; width: 100%; box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
+    .blog-content .button {
+      display: inline-block; background: #7A8D46; color: #fff;
+      padding: 14px 32px; border-radius: 4px; font-weight: 600;
+      text-transform: uppercase; letter-spacing: 1px; font-size: 0.85rem;
+      transition: background .3s;
+    }
+    .blog-content .button:hover { background: #6a7a3a; color: #fff; text-decoration: none; }
+    .blog-content iframe { max-width: 100%; border-radius: 8px; margin: 24px 0; width: 100%; aspect-ratio: 16/9; }
+    .blog-content .chef-tip {
+      background: #F2F5EC; border-left: 4px solid #7A8D46;
+      padding: 20px 24px; border-radius: 4px; margin: 24px 0;
+      font-style: italic; color: #3a4a3a;
+    }
+    .blog-content .chef-tip strong { font-style: normal; color: #243826; }
+    .blog-content strong { color: #243826; }
+
+    /* ── Recipe card ── */
+    .recipe-card {
+      background: #F2F5EC; border-radius: 8px; padding: 32px;
+      margin: 32px 0; border: 1px solid #DDE4D4;
+    }
+    .recipe-card h3 { margin-top: 0; color: #243826; }
+    .recipe-card ul, .recipe-card ol { margin-bottom: 0; }
+    .recipe-card li { color: #3a4a3a; }
+
+    /* ── Author block ── */
+    .author-card {
+      display: flex; gap: 20px;
+      padding: 24px; margin-top: 40px;
+      background: #F2F5EC; border-radius: 8px;
+    }
+    .author-card img { width: 56px; height: 56px; border-radius: 50%; flex-shrink: 0; margin: 0; box-shadow: none; }
+    .author-card h4 { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: #243826; margin-bottom: 4px; }
+    .author-card p { font-size: 0.9rem; color: #5a6a5a; margin-bottom: 0; }
+
+    /* ── Post nav ── */
+    .post-nav {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 24px 0; margin-top: 48px;
+      border-top: 1px solid #DDE4D4;
+    }
+    .post-nav a { font-weight: 500; color: #7A8D46; font-size: 0.9rem; }
+    .post-nav a:hover { color: #6a7a3a; }
+
+    /* ── Comments ── */
+    .comments-section { margin-top: 48px; }
+    .comments-section h3 { font-family: 'Playfair Display', serif; font-size: 1.4rem; color: #243826; margin-bottom: 20px; }
+    .comment-form { display: flex; flex-direction: column; gap: 12px; }
+    .comment-form input, .comment-form textarea {
+      width: 100%; padding: 14px; border: 1px solid #DDE4D4; border-radius: 4px;
+      font-family: inherit; font-size: 0.95rem; background: #fff;
+      transition: border-color .3s;
+    }
+    .comment-form input:focus, .comment-form textarea:focus { outline: none; border-color: #7A8D46; }
+    .comment-form textarea { min-height: 120px; resize: vertical; }
+    .comment-form .form-row { display: flex; gap: 12px; }
+    .comment-form .form-row > * { flex: 1; }
+    .comment-form button {
+      align-self: flex-start; background: #7A8D46; color: #fff;
+      padding: 12px 32px; border-radius: 4px; font-weight: 600; cursor: pointer;
+      border: none; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.5px;
+      transition: background .3s;
+    }
+    .comment-form button:hover { background: #6a7a3a; }
+    @media (max-width: 600px) {
+      .comment-form .form-row { flex-direction: column; }
+    }
+
+    /* ── Sidebar ── */
+    .sidebar { position: sticky; top: 100px; align-self: start; }
+    .sidebar-card {
+      background: #F2F5EC; padding: 40px 24px; text-align: center;
+      border-radius: 8px; border: 1px solid #DDE4D4;
+    }
+    .sidebar-card h3 { font-family: 'Playfair Display', serif; font-size: 1.5rem; color: #243826; margin-bottom: 8px; }
+    .sidebar-card h3 em { font-style: italic; color: #7A8D46; }
+    .sidebar-card p { color: #5a6a5a; margin-bottom: 20px; font-size: 0.95rem; }
+    .sidebar-card .btn-green {
+      display: inline-block; background: #7A8D46; color: #fff;
+      padding: 12px 28px; border-radius: 4px; font-weight: 600; font-size: 0.9rem;
+      transition: background .3s;
+    }
+    .sidebar-card .btn-green:hover { background: #6a7a3a; text-decoration: none; }
+    .sidebar hr { border: none; border-top: 1px solid #DDE4D4; margin: 28px 0; }
+    .sidebar h4 { font-family: 'Playfair Display', serif; font-size: 1.2rem; color: #243826; margin-bottom: 16px; }
+    .sidebar-link { display: flex; gap: 12px; margin-bottom: 16px; align-items: flex-start; }
+    .sidebar-link:last-child { margin-bottom: 0; }
+    .sidebar-link img { width: 100px; border-radius: 4px; flex-shrink: 0; aspect-ratio: 4/3; object-fit: cover; }
+    .sidebar-link h5 { font-size: 0.95rem; color: #243826; font-weight: 600; margin-bottom: 2px; }
+    .sidebar-link p { font-size: 0.85rem; color: #5a6a5a; }
+    .sidebar-link:hover h5 { color: #7A8D46; }
+
+    /* ── Social footer ── */
+    .social-section { background: #F2F5EC; padding: 48px 24px; text-align: center; }
+    .social-section h3 { font-family: 'Playfair Display', serif; color: #243826; margin-bottom: 20px; font-size: 1.5rem; font-weight: 600; }
+    .social-links { display: flex; justify-content: center; gap: 28px; flex-wrap: wrap; }
+    .social-links a { color: #243826; display: flex; align-items: center; gap: 6px; font-weight: 500; font-size: 0.9rem; }
+    .social-links a:hover { color: #7A8D46; text-decoration: none; }
+
+    /* ── Footer ── */
+    .site-footer { background: #243826; color: #DDE4D4; padding: 56px 24px 24px; }
+    .site-footer a { color: #DDE4D4; }
+    .site-footer a:hover { color: #F2F5EC; }
+    .footer-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 40px; }
+    .footer-grid h4 { font-family: 'Playfair Display', serif; color: #F2F5EC; margin-bottom: 12px; font-size: 1rem; }
+    .footer-grid ul { list-style: none; }
+    .footer-grid li { margin-bottom: 8px; }
+    .footer-grid a { font-size: 0.85rem; opacity: 0.8; }
+    .footer-grid a:hover { opacity: 1; }
+    .footer-bottom { max-width: 1200px; margin: 40px auto 0; padding-top: 24px; border-top: 1px solid rgba(221, 228, 212, 0.2); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; font-size: 0.8rem; opacity: 0.7; }
+    .footer-bottom .social-links a { opacity: 1; }
+  </style>
+<link rel="stylesheet" href="/nav.css">
+</head>
+<body>
+<div id="pe-app">
+
+<header class="navbar">
+  <div class="navbar-container">
+    <div class="nav-left">
+      <a id="experiment_nav_logo_anchor_desktop" href="/" class="logo logo-animated">
+        <div class="experiment_nav_logo__container">
+          <div id="experiment_nav_logo" class="experiment_nav_logo first-time hide-logos-container">
+            <div class="extended-logo" style="visibility: visible;"></div>
+            <div class="compact-logo"></div>
+          </div>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="/pages/restaurants-menu.html">Restaurant menus</a>
+        <a href="/delivery.html">Delivery</a>
+        <a href="/catering-search-address.html">Catering</a>
+        <a href="/pages/about-us.html">About Us</a>
+        <a href="/blogs/blog">Blogs</a>
+        <a href="/pages/contact-us">Contact Us</a>
+      </nav>
+    </div>
+    <div class="nav-right">
+      <button class="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <a href="https://plan.pastaevangelists.com/social-login" class="profile-btn" aria-label="Account">
+        <svg width="20" height="20" viewBox="0 0 32 32" fill="none">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M16 30C23.7288 30 30 23.7288 30 16C30 8.27117 23.7288 2 16 2C8.27117 2 2 8.27117 2 16C2 23.7288 8.27117 30 16 30ZM21.001 12.4988C21.001 15.2594 18.7606 17.4998 16 17.4998C13.2393 17.4998 10.999 15.2594 10.999 12.4988C10.999 9.73819 13.2393 7.50251 16 7.50251C18.7606 7.50251 21.001 9.73819 21.001 12.4988ZM7.21014 24.888C8.632 21.4316 12.0331 18.9997 16 18.9997C19.9668 18.9997 23.3679 21.4316 24.7898 24.888C22.5317 27.1212 19.4269 28.5001 16 28.5001C12.573 28.5001 9.4682 27.1213 7.21014 24.888Z" fill="currentColor" />
+        </svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu">
+  <button class="mobile-menu__close" aria-label="Close menu">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M6 18L18 6M6 6l12 12" />
+    </svg>
+  </button>
+  <nav class="mobile-menu__links">
+    <a href="/pages/restaurants-menu.html">Restaurant menus</a>
+    <a href="/delivery.html">Delivery</a>
+    <a href="/catering-search-address.html">Catering</a>
+    <a href="/pages/about-us.html">About Us</a>
+    <a href="/blogs/blog">Blogs</a>
+    <a href="/pages/contact-us">Contact Us</a>
+  </nav>
+  <div class="mobile-menu__actions">
+    <a href="https://plan.pastaevangelists.com/social-login" class="mobile-menu__login">Log in</a>
+    <a href="https://plan.pastaevangelists.com/social-login" class="mobile-menu__signup">Sign up</a>
+  </div>
+</div>
+
+  <!-- ─── Hero ─── -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="breadcrumb">
+        <a href="/">Home</a> / <a href="/blogs/blog">Blog</a>
+      </div>
+      <div class="tag">Tutorial</div>
+      <h1>How to Make Fresh Pasta: The Ultimate Guide</h1>
+      <div class="hero-meta">
+        <span>by Roberta D'Elia</span>
+        <span>&middot;</span>
+        <span>04 August, 2022</span>
+        <span>&middot;</span>
+        <a href="/blogs/blog/tagged/recipes">Recipes</a>
+      </div>
+      <div class="hero-share">
+        <span>Share</span>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https://pastaevangelists.com/blogs/blog/how-to-make-homemade-pasta" target="_blank" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+        <a href="http://twitter.com/share?url=https://pastaevangelists.com/blogs/blog/how-to-make-homemade-pasta" target="_blank" aria-label="Twitter">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="https://pinterest.com/pin/create/button/?url=https://pastaevangelists.com/blogs/blog/how-to-make-homemade-pasta" target="_blank" aria-label="Pinterest">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.024 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 01.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.631-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z"/></svg>
+        </a>
+        <button id="copyLink" aria-label="Copy link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="hero-image">
+      <picture>
+        <source media="(min-width: 768px)" srcset="https://cdn.shopify.com/s/files/1/1725/5449/files/c8413df1b7111d437552317e176af94d.webp?v=1712567314" />
+        <img src="https://cdn.shopify.com/s/files/1/1725/5449/files/c8413df1b7111d437552317e176af94d.webp?v=1712567314" alt="Making fresh pasta" loading="lazy" />
+      </picture>
+    </div>
+  </section>
+
+  <!-- ─── Main layout ─── -->
+  <div class="blog-layout">
+    <!-- Main content -->
+    <main>
+      <div class="blog-content">
+
+<p>Want to make fresh pasta from scratch? You're in the right place. This article outlines everything you need to make authentic fresh pasta at home &mdash; and it's a lot easier than it sounds (we promise).</p>
+
+<p>Ingredients-wise, making fresh pasta is actually incredibly straightforward &mdash; all you need is flour and eggs. The same goes for equipment, you don't need a pasta machine for our fresh pasta dough recipe, just a few common kitchen utensils and a clean work surface.</p>
+
+<p>We've enlisted the help of our Head Chef Roberta to guide you to becoming a <em>pastaio</em> (fresh pasta maker). Having first learned the art of homemade fresh pasta from her <em>nonna</em>, Maria-Assunta, Chef Roberta now spends her days sharing these secrets with aspiring pasta-makers at our <a href="https://plan.pastaevangelists.com/events/themes">Pasta Academy</a>. For our money, there's no one better to learn from.</p>
+
+<p>Alternatively, you could let our chefs do the hard work for you by ordering one of our ready-to-eat takeaways or ready-to-make pasta recipe kits using the links below.</p>
+
+<p><a class="button" href="https://plan.pastaevangelists.com/pasta-now-search-address">ORDER PASTA NOW</a></p>
+
+<p>But, if you do want to impress your friends and family with your pasta-making skills, or perhaps you want to throw your own fresh pasta fuelled Italian dinner party, we've got you covered. <em>Andiamo</em> &mdash; let's get started!</p>
+
+<div class="recipe-card">
+<h3>Tools</h3>
+<p>Making pasta from scratch only requires a few tools: a rolling pin, a fork, a clean work surface and a pasta cutter or knife for shaping your pasta. If you don't have a pasta cutter, don't worry &mdash; most pasta shapes can be made with a knife and a little patience. That said, if you fancy yourself as a true <em>pastaio</em>, it's worth taking a look at our range of <a href="../../collections/pasta-making-kits.html">pasta making kits</a>. While you can of course use a pasta machine to speed up the process, we prefer a more 'hands-on' approach &mdash; just like Chef Roberta was taught by her <em>nonna</em>.</p>
+</div>
+
+<h2>Which flour is best for making pasta?</h2>
+<p>Flour is the single most important ingredient for making fresh pasta, so <a href="what-flour-should-i-use-for-making-pasta.html">choosing the right flour</a> can make all the difference.</p>
+<p>The three most commonly used types of flour for pasta-making are all-purpose flour, "00" flour and <em>semola</em> (sometimes called semolina flour in the UK). All-purpose flour does what it says on the tin, so it's perfectly fine to use for making pasta. However, most authentic pasta recipes will recommend either <em>semola</em> or "00" flour. "00" flour is best for fresh pasta recipes that include egg, while <em>semola</em> excels in <em>pasta bianca</em> &mdash; fresh pasta made without any egg.</p>
+<p>While a wide variety of flours can be used in pasta making, we do recommend against using self-raising flour as it contains baking powder &mdash; which can lead to undesired results when cooking your pasta.</p>
+
+<h2>Should you use eggs or water in your fresh pasta dough?</h2>
+<p>There are three main types of pasta in Italy. Below we discuss the benefits of each.</p>
+
+<h3><em>Pasta all'uovo</em> (traditional egg pasta)</h3>
+<p>This is the pasta type we will be making below, using both the egg white and yolk. We recommend starting with a traditional egg pasta as it's the easiest to work with. This dough is perfect for making filled pasta like <a href="/pages/ravioli">ravioli</a> or <a href="/pages/tortellini-recipes">tortellini</a>, as well as longer shapes like <a href="/pages/pappardelle">pappardelle</a> or <a href="/pages/tagliatelle">tagliatelle</a>.</p>
+
+<h3><em>Pasta bianca</em> (white pasta &mdash; pasta without egg)</h3>
+<p>Water replaces the egg in this style of pasta, so this dough is suitable for vegans. Eliminating the eggs in the dough means there is less protein, which changes the texture and binding properties of the pasta. You can use <a href="how-to-make-vegan-pasta.html">white pasta dough</a> to make a variety of shapes, including <a href="how-to-make-orecchiette-pasta-recipe.html">orecchiette</a> and <a href="how-to-make-fresh-strozzapreti.html">strozzapreti</a>. Avoid using white pasta dough for filled pasta shapes though &mdash; it lacks the resistance of its egg-rich alternative and may fall apart.</p>
+
+<h3><em>Pasta al tuorlo d'uovo</em> (egg yolk pasta)</h3>
+<p>Using only the egg yolks creates a rich, golden dough. As the yolk is 48% water, 17% protein, and about 33% fat (compared to an egg white which is 90% water), the dough is stronger and produces silkier pasta. Again, avoid using this type of dough for filled pasta shapes as it may fall apart during cooking.</p>
+
+<h2>Our fresh pasta recipe</h2>
+<p>Watch as Chef Roberta shows you how to make pasta without a machine. The full fresh pasta dough recipe is below.</p>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/da_CvQB_KO0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+<div class="recipe-card">
+<p>Serves: 4 people &nbsp;|&nbsp; Prep time: 60 minutes &nbsp;|&nbsp; Cooking time: 10 minutes &nbsp;|&nbsp; Calories: 468 kcal per serving</p>
+
+<h3>Ingredients</h3>
+<ul>
+<li>400g '00' flour (plus more for work surface)</li>
+<li>4 large eggs</li>
+</ul>
+
+<div class="chef-tip"><strong>Chef's tip:</strong> When you make fresh pasta, the ratio is always 1 egg and 100 grams of flour per person &mdash; so it's easy to scale this recipe up or down.</div>
+
+<h3>Tools</h3>
+<ul>
+<li>Rolling pin</li>
+<li>Fork</li>
+<li>Wooden board (or a marble work surface)</li>
+<li>Pasta cutter or knife</li>
+</ul>
+</div>
+
+<h3>Step 1: Making the dough</h3>
+<ul>
+<li>On a clean marble or wooden work surface, pile the flour into a mound.</li>
+<li>Make a well in the centre of the mound large enough for all of your eggs</li>
+</ul>
+
+<img alt="Making a well in the flour" src="https://cdn.shopify.com/s/files/1/1725/5449/files/tagliatelle_flour_well_bbabbb7a-25cd-4bf6-b896-b54d86cc6262_grande.png?v=1572454649" loading="lazy" />
+
+<ul>
+<li>Crack the eggs into the well.</li>
+</ul>
+
+<img alt="Adding eggs to the well" src="https://cdn.shopify.com/s/files/1/1725/5449/files/tagliatelle_eggs_20a79023-0a76-4b12-976e-fcc2f6d5e461_grande.png?v=1572454669" loading="lazy" />
+
+<ul>
+<li>Beat the egg mixture with the fork, slowly pulling the flour from the sides of the well until the egg has all been absorbed by the flour. As the mixture thickens, start using your hands to continue incorporating the flour.</li>
+</ul>
+
+<img alt="Beating eggs and flour together" src="https://cdn.shopify.com/s/files/1/1725/5449/files/tagliatelle_beating_egg_and_flour_grande.png?v=1572454794" loading="lazy" />
+
+<ul>
+<li>If your dough looks dry, add a drop or two of warm water and continue mixing with your hands until you have a ball of dough.</li>
+</ul>
+
+<h3>Step 2: Kneading the dough</h3>
+<ul>
+<li>Clean the work surface of any excess flour or dough bits that weren't incorporated, then lightly flour your clean work surface.</li>
+<li>Knead the dough by pressing the heel of one hand into the ball, keeping your fingers high.</li>
+</ul>
+
+<img alt="Kneading the dough" src="https://cdn.shopify.com/s/files/1/1725/5449/files/tagliatelle_kneading_grande.png?v=1572454845" loading="lazy" />
+
+<ul>
+<li>Press down on the dough while pushing it firmly away from you. The dough should stretch and roll under your hand to create a shell-like shape.</li>
+<li>Turn the dough over, then press into the dough with your knuckles, one hand at a time. Repeat this process around 10 times.</li>
+<li>Form your dough back into a ball and repeat the stretching and knuckling process, using more flour if needed to prevent any stickiness.</li>
+<li>Repeat the process for about 10 minutes until the dough is smooth and silky.</li>
+<li>Roll the dough into a smooth ball.</li>
+</ul>
+
+<img alt="Dough rolled into a smooth ball" src="https://cdn.shopify.com/s/files/1/1725/5449/files/tagliatelle_dough_grande.png?v=1572454906" loading="lazy" />
+
+<h3>Step 3: Letting the dough rest</h3>
+<ul>
+<li>Place the dough in a small bowl and cover with a cloth or plastic wrap.</li>
+<li>Let the dough rest for at least 1 hour at room temperature or up to 1 day in the refrigerator.</li>
+<li>If the dough has been refrigerated, let it stand at room temperature for at least 1 hour before rolling and shaping.</li>
+</ul>
+
+<h3>Step 4: Rolling the pasta</h3>
+<ul>
+<li>Lightly flour your surface.</li>
+<li>Shape the dough into a rough circle.</li>
+<li>With a rolling pin, begin rolling the dough as you would with a pastry crust, starting in the centre and rolling away from you to the outer edge.</li>
+</ul>
+
+<img alt="Rolling out the pasta dough" src="https://cdn.shopify.com/s/files/1/1725/5449/files/tagliatelle_rolling_grande.png?v=1572454951" loading="lazy" />
+
+<ul>
+<li>Turn the dough a quarter-turn, and repeat, working your way around, until the sheet of dough is 1/8 inch thin or less. Scatter a small amount of flour on the dough whenever it starts to stick to the surface or the rolling pin. You now have your sheet of fresh pasta dough.</li>
+</ul>
+
+<h3>Step 5: Choosing the right shape for your pasta</h3>
+<p>With hundreds of pasta shapes to choose from, you could quite easily try a new one every day of the year. Need a little bit of help narrowing down your options? Here's our guides to making three popular pasta shapes &mdash; all of which are well suited to a traditional egg pasta dough.</p>
+<ul>
+<li><a href="guide-to-making-pappardelle-pasta.html">How to make fresh pappardelle</a></li>
+<li><a href="how-to-make-tagliatelle-pasta.html">How to make fresh tagliatelle</a></li>
+<li><a href="how-to-make-homemade-ravioli.html">How to make fresh ravioli</a></li>
+</ul>
+
+<h3>Step 6: Cooking the pasta</h3>
+<p>Now that you have fresh pasta, get a <a href="how-to-pair-your-pasta-with-the-perfect-sauce.html">suitable sauce</a> ready and your meal is just five minutes away. A quick tip &mdash; if you've been a little overzealous and made too much dough, check out our guide to <a href="how-to-store-fresh-pasta-the-ultimate-guide.html">storing fresh pasta</a>.</p>
+
+<div class="chef-tip"><strong>Chef's tip:</strong> Save a mug of your pasta cooking water to add to your sauce. The starch and salt in the pasta water adds flavour and helps thicken the sauce.</div>
+
+<ul>
+<li>Bring a large pot of water to a boil. Once boiling, salt generously.</li>
+<li>Add pasta and cook for 3-4 minutes, or until <em>al dente</em>. Remember to always taste a piece first to ensure your pasta is <a href="how-long-to-cook-fresh-pasta.html">cooked to perfection</a>.</li>
+<li>Drain the pasta and add it to your pan of sauce, along with a splash of pasta water. Toss everything together until the pasta is well-coated.</li>
+<li>Shave some <a href="everything-you-need-to-know-about-parmesan.html">Parmigiano Reggiano</a> on top and enjoy. <em>Buon appetito!</em></li>
+</ul>
+
+      </div>
+
+      <!-- Author -->
+      <div class="author-card">
+        <img src="https://cdn.shopify.com/s/files/1/1725/5449/files/Image_3_a58d956e-8b0f-44f7-89de-bc8da048d37d.webp?v=1712832171" alt="Roberta D'Elia" loading="lazy" />
+        <div>
+          <h4>by Roberta D'Elia</h4>
+          <p>Roberta is the Head Chef &amp; Pastaia at Pasta Evangelists. Her favourite pasta dish is orecchiette alle cime di rapa, a staple of her native Puglia.</p>
+        </div>
+      </div>
+
+      <!-- Post nav -->
+      <nav class="post-nav">
+        <a href="our-guide-to-charcuterie.html" rel="prev">&larr; Previous Post</a>
+        <a href="/blogs/blog">Back to blog</a>
+        <a href="italian-beer.html" rel="next">Next Post &rarr;</a>
+      </nav>
+
+      <!-- Comments -->
+      <div class="comments-section">
+        <h3>Leave a Reply</h3>
+        <form class="comment-form">
+          <p style="font-size:0.85rem;color:#5a6a5a;">Your email address will not be published. Required fields are marked <span style="color:#7A8D46;">*</span></p>
+          <textarea placeholder="Comment *" required></textarea>
+          <div class="form-row">
+            <input type="text" placeholder="Name *" required />
+            <input type="email" placeholder="Email *" required />
+          </div>
+          <button type="submit">Post Comment</button>
+        </form>
+      </div>
+    </main>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-card">
+        <h3>Visit one of our <em>restaurants</em></h3>
+        <p>Enjoy a free glass of wine on us</p>
+        <a href="https://plan.pastaevangelists.com/restaurants" class="btn-green">See locations</a>
+      </div>
+
+      <hr />
+
+      <h4>Explore Pasta Evangelists</h4>
+      <a href="https://plan.pastaevangelists.com/events/themes" class="sidebar-link">
+        <img src="https://cdn.shopify.com/s/files/1/1725/5449/files/Image_18_300x.jpg?v=1738605160" alt="Pasta Classes" loading="lazy" />
+        <div>
+          <h5>Pasta Classes at our Pasta Academy</h5>
+          <p>Learn how to make pasta from scratch</p>
+        </div>
+      </a>
+      <a href="https://plan.pastaevangelists.com/menu" class="sidebar-link">
+        <img src="https://cdn.shopify.com/s/files/1/1725/5449/files/Image_17_300x.jpg?v=1738605497" alt="Order a recipe kit" loading="lazy" />
+        <div>
+          <h5>Order a recipe kit</h5>
+          <p>Cook at home, next day delivery</p>
+        </div>
+      </a>
+      <a href="../../collections/pasta-making-kits.html" class="sidebar-link">
+        <img src="https://cdn.shopify.com/s/files/1/1725/5449/files/Image_19_300x.jpg?v=1738605519" alt="Pasta Making Kits" loading="lazy" />
+        <div>
+          <h5>Pasta Making Kits</h5>
+          <p>Aspiring pasta makers will love our pasta making kits</p>
+        </div>
+      </a>
+
+      <hr />
+
+      <h4>Our most popular posts</h4>
+      <a href="4-ideas-for-an-italian-date-night.html" class="sidebar-link">
+        <img src="https://cdn.shopify.com/s/files/1/1725/5449/files/Image_20_300x.jpg?v=1738605374" alt="Italian Date Night" loading="lazy" />
+        <div>
+          <h5>4 Ideas for an Italian Date Night at Home</h5>
+          <p>07 July 2023</p>
+        </div>
+      </a>
+      <a href="10-tips-for-hosting-the-perfect-lunch-meeting.html" class="sidebar-link">
+        <img src="https://cdn.shopify.com/s/files/1/1725/5449/files/Image_15_300x.jpg?v=1738605696" alt="Lunch Meeting Tips" loading="lazy" />
+        <div>
+          <h5>10 Tips for Hosting the Perfect Lunch Meeting</h5>
+          <p>23 May 2023</p>
+        </div>
+      </a>
+      <a href="how-to-host-an-italian-bbq.html" class="sidebar-link">
+        <img src="https://cdn.shopify.com/s/files/1/1725/5449/files/Image_16_300x.jpg?v=1738605871" alt="Italian BBQ" loading="lazy" />
+        <div>
+          <h5>How to host an Italian inspired summer BBQ</h5>
+          <p>26 April 2023</p>
+        </div>
+      </a>
+    </aside>
+  </div>
+
+  <!-- ─── Social ─── -->
+  <section class="social-section">
+    <h3>Join "La Conversazione" with @pastaevangelists</h3>
+    <div class="social-links">
+      <a href="https://www.instagram.com/pastaevangelists/" target="_blank">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        Instagram
+      </a>
+      <a href="https://www.facebook.com/pastaevangelists/" target="_blank">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        Facebook
+      </a>
+      <a href="https://twitter.com/pastaevangelist" target="_blank">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        Twitter
+      </a>
+      <a href="https://pinterest.com/pastaevangelists" target="_blank">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.024 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 01.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.631-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z"/></svg>
+        Pinterest
+      </a>
+      <a href="https://www.youtube.com/channel/UCpvBXtywbSufwz9EyXqNBhQ" target="_blank">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        Youtube
+      </a>
+      <a href="https://www.tiktok.com/@pastaevangelists" target="_blank">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+        TikTok
+      </a>
+    </div>
+  </section>
+
+  <!-- ─── Footer ─── -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h4>Pasta Evangelists</h4>
+        <ul>
+          <li><a href="/pages/gifts">Gifts</a></li>
+          <li><a href="/pages/events">Events</a></li>
+          <li><a href="/pages/visit-us">Visit Us In Harrods</a></li>
+          <li><a href="/pages/pasta-evangelists-student-grad-discount">Student Discounts</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Our Company</h4>
+        <ul>
+          <li><a href="/pages/about-us">About Us</a></li>
+          <li><a href="https://harri.com/careers/PastaEvangelists-Careers">Careers</a></li>
+          <li><a href="/blogs/blog">Blog</a></li>
+          <li><a href="/pages/franchisee">Franchising</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <ul>
+          <li><a href="/pages/contact-us">FAQs</a></li>
+          <li><a href="/pages/terms-and-conditions">Terms &amp; Conditions</a></li>
+          <li><a href="/pages/privacy-policy">Privacy Policy</a></li>
+          <li><a href="/pages/pasta-evangelists-in-the-press">Press</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get In Touch</h4>
+        <ul>
+          <li><a href="https://plan.pastaevangelists.com/support">Contact us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Our app</h4>
+        <a href="https://4jb4m.app.link/apple" style="display:inline-block;margin-bottom:8px;">
+          <img src="https://cdn.shopify.com/s/files/1/1725/5449/files/apple-button.svg?v=1700489555" width="140" alt="App Store" />
+        </a>
+        <a href="https://4jb4m.app.link/android" style="display:inline-block;">
+          <img src="https://cdn.shopify.com/s/files/1/1725/5449/files/android-button.svg" width="140" alt="Google Play" />
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Pasta Evangelists Ltd. All rights reserved.</p>
+      <div class="social-links">
+        <a href="https://www.instagram.com/pastaevangelists/" target="_blank" aria-label="Instagram">Instagram</a>
+        <a href="https://www.facebook.com/pastaevangelists/" target="_blank" aria-label="Facebook">Facebook</a>
+        <a href="https://twitter.com/pastaevangelist" target="_blank" aria-label="Twitter">Twitter</a>
+        <a href="https://www.youtube.com/channel/UCpvBXtywbSufwz9EyXqNBhQ" target="_blank" aria-label="Youtube">Youtube</a>
+        <a href="https://www.tiktok.com/@pastaevangelists" target="_blank" aria-label="TikTok">TikTok</a>
+      </div>
+    </div>
+  </footer>
+
+</div><!-- /pe-app -->
+
+  <script src="/nav.js"></script>
+  <script>
+    document.getElementById('copyLink')?.addEventListener('click', function() {
+      navigator.clipboard.writeText(window.location.href).then(() => {
+        var orig = this.innerHTML;
+        this.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>';
+        setTimeout(function() { this.innerHTML = orig; }.bind(this), 2000);
+      });
+    });
+  </script>
+</body>
+</html>

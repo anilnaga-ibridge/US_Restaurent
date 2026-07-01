@@ -1,0 +1,1 @@
+(e=>{"function"==typeof define&&define.amd?define(e):e()})(function(){document.addEventListener("DOMContentLoaded",function(){window.innerWidth<767&&setTimeout(function(){document.querySelector(".col-md-2.col-12.order-1").style.opacity="1",document.querySelector(".col-md-2.col-12.order-1").style.height="104px"},500)})});
