@@ -450,14 +450,14 @@ wishlist_off
 
 <style>
   :root {
-    --blog-bg: #FAF8F5; /* Soft warm ivory background */
-    --blog-primary: #9B4527; /* Rich terracotta red/clay */
-    --blog-secondary: #5E463B; /* Warm dark cocoa brown */
-    --blog-border: #E6D9CB; /* Light neutral cream border */
-    --blog-card-bg: #FFFFFF; /* White background for premium cards */
-    --blog-btn-green: #3F5A2B;
-    --pe-dark-green: #1E3224; /* Premium evergreen accent */
-    --pe-gold: #D5A16E; /* Premium gold accent */
+    --blog-bg: #f2f5eb;
+    --blog-primary: #7A8D46;
+    --blog-secondary: #10271A;
+    --blog-border: rgba(122, 141, 70, 0.2);
+    --blog-card-bg: #FFFFFF;
+    --blog-btn-green: #7A8D46;
+    --pe-dark-green: #10271A;
+    --pe-gold: #7A8D46;
   }
 
   /* Fade-in Animation for Cards on Load */
@@ -483,8 +483,8 @@ wishlist_off
   .blog-hero h1 {
     font-family: 'Cormorant Garamond', serif;
     font-size: 76px;
-    color: #FFFFFF;
-    text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    color: var(--blog-secondary);
+    text-shadow: none;
     margin: 0 0 10px;
     line-height: 1.05;
     font-weight: 500;
@@ -497,8 +497,8 @@ wishlist_off
   .blog-hero .blog-subtitle {
     font-family: 'Cormorant Garamond', serif;
     font-size: 24px;
-    color: #FFFFFF;
-    text-shadow: 0 1px 6px rgba(0,0,0,0.3);
+    color: var(--blog-secondary);
+    text-shadow: none;
     max-width: 600px;
     margin: 15px auto 0;
     line-height: 1.4;
@@ -526,7 +526,7 @@ wishlist_off
     gap: 20px;
     position: sticky;
     top: 70px; /* Sits below main navigation */
-    background: rgba(250, 248, 245, 0.8);
+    background: rgba(242, 245, 235, 0.85);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
     z-index: 90;
@@ -997,8 +997,8 @@ wishlist_off
 <div class="blog-page">
 
   <section class="blog-hero">
-    <h1>The Pasta <i>Bible</i></h1>
-    <div class="blog-subtitle">A culinary journey through Italy's rich pasta heritage, authentic recipes, and kitchen secrets.</div>
+    <h1>The Asian Green Wok <i>Bible</i></h1>
+    <div class="blog-subtitle">A culinary journey through East Asian food heritage, authentic wok recipes, and kitchen secrets.</div>
   </section>
 
   <section class="blog-filters">
@@ -1006,11 +1006,11 @@ wishlist_off
       <span>Filter by:</span>
       <a href="blog.html" class="active">All</a>
       <a href="#">Culture</a>
-      <a href="#">Kitchen Therapy</a>
+      <a href="#">Wok Cooking</a>
       <a href="#">News</a>
-      <a href="#">Pasta School</a>
+      <a href="#">Wok School</a>
       <a href="#">Recipes</a>
-      <a href="#">Visit Italy</a>
+      <a href="#">Explore Asia</a>
     </div>
     <button class="explore-btn" onclick="document.getElementById('searchModalBlog').classList.add('open')">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
@@ -1022,7 +1022,7 @@ wishlist_off
 
     <a class="blog-card" href="blog/what-to-do-in-london-valentines-day.html">
       <div class="img-wrapper">
-        <img src="../cdn/shopifycloud/storefront/assets/no-image-2048-a2addb12_416x311.gif" alt="Valentine's Day in London" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=500&h=375&fit=crop" alt="Valentine's Day in London" loading="lazy">
       </div>
       <div class="blog-card-content">
         <span class="blog-category">Culture</span>
@@ -1034,7 +1034,7 @@ wishlist_off
 
     <a class="blog-card" href="blog/beetroot-pesto-recipe.html">
       <div class="img-wrapper">
-        <img src="../cdn/shopifycloud/storefront/assets/no-image-2048-a2addb12_416x311.gif" alt="Beetroot Pesto" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&h=375&fit=crop" alt="Beetroot Pesto" loading="lazy">
       </div>
       <div class="blog-card-content">
         <span class="blog-category">Recipes</span>
@@ -1046,7 +1046,7 @@ wishlist_off
 
     <a class="blog-card" href="blog/venice-carnival.html">
       <div class="img-wrapper">
-        <img src="../cdn/shopifycloud/storefront/assets/no-image-2048-a2addb12_416x311.gif" alt="Venice Carnival" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?w=500&h=375&fit=crop" alt="Venice Carnival" loading="lazy">
       </div>
       <div class="blog-card-content">
         <span class="blog-category">Culture</span>
@@ -1057,10 +1057,10 @@ wishlist_off
     </a>
 
     <div class="promo-card">
-      <img src="../cdn/shop/files/unnamed_1_8dd0ad8f-0b37-4c8a-9638-0780d866b6ca_500xd0b7.png?v=1680083404" alt="Pasta Evangelists" loading="lazy">
-      <h3>Italy, delivered to your door</h3>
-      <p>Savour our authentic, Italian dishes from the comfort of your own home. Choose from cook-at-home recipe kits or pick a ready-to-eat takeaway.</p>
-      <a class="btn" href="https://plan.pastaevangelists.com/pasta-now-search-address">Browse Menu</a>
+      <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&q=80" alt="Asian Green Wok" loading="lazy">
+      <h3>Flavour, delivered to your door</h3>
+      <p>Savour our authentic, wok-fried Asian dishes from the comfort of your own home. Choose from hot takeaways or fast local delivery.</p>
+      <a class="btn" href="/catering-search-address.html">Browse Menu</a>
     </div>
 
     <a class="blog-card" href="blog/best-team-building-events-in-london.html">
@@ -1089,7 +1089,7 @@ wishlist_off
 
     <a class="blog-card" href="blog/best-takeaways-in-wembley.html">
       <div class="img-wrapper">
-        <img src="../cdn/shopifycloud/storefront/assets/no-image-2048-a2addb12_416x311.gif" alt="Best Takeaways Wembley" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=500&h=375&fit=crop" alt="Best Takeaways Wembley" loading="lazy">
       </div>
       <div class="blog-card-content">
         <span class="blog-category">News</span>
@@ -1101,7 +1101,7 @@ wishlist_off
 
     <a class="blog-card" href="blog/best-takeaways-in-walthamstow.html">
       <div class="img-wrapper">
-        <img src="../cdn/shopifycloud/storefront/assets/no-image-2048-a2addb12_416x311.gif" alt="Best Takeaways Walthamstow" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=500&h=375&fit=crop" alt="Best Takeaways Walthamstow" loading="lazy">
       </div>
       <div class="blog-card-content">
         <span class="blog-category">News</span>
@@ -1113,7 +1113,7 @@ wishlist_off
 
     <a class="blog-card" href="blog/best-takeaways-in-camden.html">
       <div class="img-wrapper">
-        <img src="../cdn/shopifycloud/storefront/assets/no-image-2048-a2addb12_416x311.gif" alt="Best Takeaways Camden" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=500&h=375&fit=crop" alt="Best Takeaways Camden" loading="lazy">
       </div>
       <div class="blog-card-content">
         <span class="blog-category">News</span>
@@ -1125,19 +1125,19 @@ wishlist_off
 
     <a class="blog-card" href="blog/how-we-are-celebrating-chinese-new-year.html">
       <div class="img-wrapper">
-        <img src="../cdn/shopifycloud/storefront/assets/no-image-2048-a2addb12_416x311.gif" alt="Chinese New Year Celebration" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1562601579-579bc89ff715?w=500&h=375&fit=crop" alt="Chinese New Year Celebration" loading="lazy">
       </div>
       <div class="blog-card-content">
         <span class="blog-category">Culture</span>
-        <h2>The Year of the Dragon: How Pasta Evangelists is Celebrating Chinese New Year</h2>
-        <p>We’re ringing in Chinese New Year with a brand-new tradition. Learn all about our fiery new Pasta Dragon here.</p>
+        <h2>The Year of the Dragon: How Asian Green Wok is Celebrating Chinese New Year</h2>
+        <p>We’re ringing in Chinese New Year with a brand-new tradition. Learn all about our fiery new Dragon specials here.</p>
         <span class="read-more">Read Article <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
       </div>
     </a>
 
     <a class="blog-card" href="blog/best-takeaways-in-manchester.html">
       <div class="img-wrapper">
-        <img src="../cdn/shopifycloud/storefront/assets/no-image-2048-a2addb12_416x311.gif" alt="Best Takeaways Manchester" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1525755662778-989d0524087e?w=500&h=375&fit=crop" alt="Best Takeaways Manchester" loading="lazy">
       </div>
       <div class="blog-card-content">
         <span class="blog-category">News</span>
@@ -1149,7 +1149,7 @@ wishlist_off
 
     <a class="blog-card" href="blog/best-takeaways-in-islington.html">
       <div class="img-wrapper">
-        <img src="../cdn/shopifycloud/storefront/assets/no-image-2048-a2addb12_416x311.gif" alt="Best Takeaways Islington" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?w=500&h=375&fit=crop" alt="Best Takeaways Islington" loading="lazy">
       </div>
       <div class="blog-card-content">
         <span class="blog-category">News</span>

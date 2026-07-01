@@ -579,7 +579,7 @@ body,
 .main-content,
 .global-wrapper,
 .site-content {
-  background-color: #F4F6F0 !important; /* Light sage/cream background */
+  background-color: #f2f5eb !important; /* Brand sage/cream background */
   color: #152E20 !important; /* Dark forest green text */
 }
 

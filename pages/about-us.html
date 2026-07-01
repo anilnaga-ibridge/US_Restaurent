@@ -627,7 +627,7 @@ wishlist_off
   <div class="agw-container">
     <div class="agw-story-row agw-story-row-reverse">
       <div class="agw-story-image fade-right">
-        <img src="/cdn/shop/files/About-intro_copy1937.jpg?v=1738630341" alt="Asian Green Wok kitchen" loading="lazy" />
+        <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?w=800&q=80" alt="Asian Green Wok kitchen" loading="lazy" />
       </div>
       <div class="agw-story-text fade-left">
         <span class="agw-section-tag">Our Beginning</span>
@@ -644,7 +644,7 @@ wishlist_off
   <div class="agw-container">
     <div class="agw-story-row">
       <div class="agw-story-image fade-left">
-        <img src="/cdn/shop/files/About-ourpasta_copy1910.jpg?v=1738630247" alt="Fresh ingredients" loading="lazy" />
+        <img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?w=800&q=80" alt="Fresh ingredients" loading="lazy" />
       </div>
       <div class="agw-story-text fade-right">
         <span class="agw-section-tag">Our Philosophy</span>
@@ -697,7 +697,7 @@ wishlist_off
       </div>
       <div class="agw-chef-card fade-up">
         <div class="agw-chef-img">
-          <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=600&h=700&fit=crop" alt="Chef Kenji Nakamura" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1581081859579-5772a50ee7c1?w=600&h=700&fit=crop" alt="Chef Kenji Nakamura" loading="lazy" />
         </div>
         <div class="agw-chef-info">
           <h3 class="agw-chef-name">Kenji Nakamura</h3>
@@ -742,7 +742,7 @@ wishlist_off
       </div>
       <div class="agw-recipe-card fade-up">
         <div class="agw-recipe-img">
-          <img src="https://images.unsplash.com/photo-1559757175-5700dde675bc?w=600&h=400&fit=crop" alt="Mapo Tofu" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?w=600&h=400&fit=crop" alt="Mapo Tofu" loading="lazy" />
           <div class="agw-recipe-overlay"></div>
         </div>
         <div class="agw-recipe-info">
@@ -757,7 +757,7 @@ wishlist_off
       </div>
       <div class="agw-recipe-card fade-up">
         <div class="agw-recipe-img">
-          <img src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=600&h=400&fit=crop" alt="Crispy Aromatic Duck" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600&h=400&fit=crop" alt="Crispy Aromatic Duck" loading="lazy" />
           <div class="agw-recipe-overlay">
             <span class="agw-recipe-badge">Chef's Pick</span>
           </div>
@@ -808,7 +808,7 @@ wishlist_off
       </div>
       <div class="agw-discover-card fade-up">
         <div class="agw-discover-img">
-          <img src="https://images.unsplash.com/photo-1551218808-0e1e96365b1a?w=800&h=900&fit=crop" alt="Cooking Classes" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800&h=900&fit=crop" alt="Cooking Classes" loading="lazy" />
           <div class="agw-discover-overlay">
             <h3>Cooking Classes</h3>
             <p>Learn the art of wok cooking from our master chefs.</p>
@@ -833,13 +833,13 @@ wishlist_off
 <!-- ===== STYLES ===== -->
 <style>
 :root {
-  --agw-primary: #2E4A28;
-  --agw-secondary: #556B2F;
-  --agw-bg: #F5F5EF;
-  --agw-accent: #D4A373;
-  --agw-dark: #1a2e1a;
+  --agw-primary: #7A8D46;
+  --agw-secondary: #10271A;
+  --agw-bg: #F4F6F0;
+  --agw-accent: #7A8D46;
+  --agw-dark: #10271A;
   --agw-white: #ffffff;
-  --agw-text: #2c2c2c;
+  --agw-text: #243826;
   --agw-font-heading: 'Playfair Display', Georgia, serif;
   --agw-font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
 }
@@ -929,26 +929,30 @@ wishlist_off
   font-family: var(--agw-font-body);
   font-size: 15px;
   font-weight: 600;
-  text-decoration: none;
+  text-decoration: none !important;
   transition: all 0.3s ease;
   cursor: pointer;
   border: none;
 }
 
+.agw-about-page a.agw-btn {
+  color: var(--agw-white) !important;
+}
+
 .agw-btn-hero {
-  background: #2E4A28;
-  color: var(--agw-white);
+  background: var(--agw-primary) !important;
+  color: var(--agw-white) !important;
 }
 
 .agw-btn-hero:hover {
   transform: translateY(-4px);
   box-shadow: 0 20px 40px rgba(0,0,0,0.15);
-  color: var(--agw-white);
+  color: var(--agw-white) !important;
 }
 
 .agw-btn-recipe {
-  background: var(--agw-primary);
-  color: var(--agw-white);
+  background: var(--agw-primary) !important;
+  color: var(--agw-white) !important;
   height: 44px;
   padding: 0 28px;
   font-size: 13px;
@@ -956,22 +960,26 @@ wishlist_off
 }
 
 .agw-btn-recipe:hover {
-  background: var(--agw-dark);
+  background: var(--agw-secondary) !important;
   transform: translateY(-2px);
-  color: var(--agw-white);
+  color: var(--agw-white) !important;
 }
 
 .agw-btn-discover {
-  background: var(--agw-white);
-  color: var(--agw-dark);
+  background: var(--agw-white) !important;
+  color: var(--agw-secondary) !important;
   height: 44px;
   padding: 0 28px;
   font-size: 13px;
 }
 
+.agw-about-page a.agw-btn-discover {
+  color: var(--agw-secondary) !important;
+}
+
 .agw-btn-discover:hover {
-  background: var(--agw-primary);
-  color: var(--agw-white);
+  background: var(--agw-primary) !important;
+  color: var(--agw-white) !important;
   transform: translateY(-2px);
 }
 
@@ -1353,6 +1361,7 @@ wishlist_off
   font-size: 28px;
   font-weight: 600;
   margin-bottom: 8px;
+  color: var(--agw-white) !important;
 }
 
 .agw-discover-overlay p {
@@ -1360,6 +1369,7 @@ wishlist_off
   opacity: 0.9;
   margin-bottom: 20px;
   line-height: 1.5;
+  color: var(--agw-white) !important;
 }
 
 .fade-up {
@@ -1447,7 +1457,7 @@ wishlist_off
     });
   }, { threshold: 0.15 });
 
-  document.addEventListener('DOMContentLoaded', function() {
+  function initAnimations() {
     document.querySelectorAll('.fade-up, .fade-left, .fade-right').forEach(function(el) {
       observer.observe(el);
     });
@@ -1458,7 +1468,13 @@ wishlist_off
         heroBg.style.transform = 'translateY(' + (scrollY * 0.3) + 'px) scale(1.05)';
       }, { passive: true });
     }
-  });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initAnimations);
+  } else {
+    initAnimations();
+  }
 })();
 </script>
         </div>
