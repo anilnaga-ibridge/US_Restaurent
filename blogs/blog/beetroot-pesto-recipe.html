@@ -345,7 +345,340 @@ Enjoy our vegan “Giulietta Capuleti” beetroot pesto as part of our limited-e
 
 
 
-<link rel="stylesheet" href="/nav.css">
+<!-- ====== ASIAN GREEN WOK — Premium Blog UI/UX ====== -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+/* ─── Root / Page Background ─── */
+:root {
+  --sage: #f2f5eb;
+  --sage-dark: #e4ead6;
+  --beetroot: #9b2335;
+  --beetroot-light: #c94060;
+  --green-dark: #2d5016;
+  --green-mid: #4a7c28;
+  --charcoal: #1e1e1e;
+  --muted: #6b7560;
+  --white: #ffffff;
+  --card-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  --card-shadow-hover: 0 8px 40px rgba(0,0,0,0.14);
+  --radius: 14px;
+  --transition: all 0.3s cubic-bezier(0.4,0,0.2,1);
+}
+
+html, body {
+  background-color: var(--sage) !important;
+  font-family: 'Inter', sans-serif !important;
+}
+
+/* ─── Hero Section ─── */
+#blog-post-header,
+section#blog-post-header,
+.bg-sandstone {
+  background: linear-gradient(135deg, #2d5016 0%, #1a3009 100%) !important;
+  color: var(--white) !important;
+  position: relative;
+  overflow: hidden;
+}
+
+#blog-post-header::before {
+  content: '';
+  position: absolute;
+  top: -60px; right: -60px;
+  width: 320px; height: 320px;
+  background: radial-gradient(circle, rgba(155,35,53,0.25) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+#blog-post-header .container,
+#blog-post-header > div {
+  position: relative;
+  z-index: 1;
+}
+
+/* Breadcrumb */
+#blog-post-header a.text-terracota-dark,
+#blog-post-header .text-terracota-dark {
+  color: #b5d48a !important;
+  transition: var(--transition);
+}
+#blog-post-header a.text-terracota-dark:hover { color: #fff !important; }
+#blog-post-header .text-brown-grey { color: rgba(255,255,255,0.55) !important; }
+
+/* H1 headline */
+#blog-post-header h1 {
+  font-family: 'Playfair Display', serif !important;
+  font-size: clamp(2rem, 4vw, 3rem) !important;
+  font-weight: 700 !important;
+  color: #ffffff !important;
+  line-height: 1.15 !important;
+  letter-spacing: -0.5px;
+  margin-bottom: 0.75rem !important;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.25);
+}
+
+/* Author / date bar */
+#blog-post-header .text-brown-grey.text-sm {
+  color: rgba(255,255,255,0.65) !important;
+  font-size: 0.85rem !important;
+  letter-spacing: 0.03em;
+}
+
+/* Hero image */
+#image figure img,
+#image .shopify-image img {
+  border-radius: 0;
+  transition: transform 0.6s ease;
+}
+#image:hover figure img { transform: scale(1.02); }
+
+/* ─── Article Content Area ─── */
+section.relative.block.bg-sandstone,
+section.bg-sandstone {
+  background-color: var(--sage) !important;
+  padding-top: 3rem !important;
+  padding-bottom: 3rem !important;
+}
+
+/* Main content column */
+.blog-content {
+  font-family: 'Inter', sans-serif !important;
+  font-size: 1.05rem !important;
+  line-height: 1.85 !important;
+  color: #2a2a2a !important;
+  max-width: 720px;
+}
+
+.blog-content p {
+  margin-bottom: 1.4rem !important;
+  color: #333 !important;
+}
+
+.blog-content h2 {
+  font-family: 'Playfair Display', serif !important;
+  font-size: 1.75rem !important;
+  font-weight: 700 !important;
+  color: var(--green-dark) !important;
+  margin-top: 2.5rem !important;
+  margin-bottom: 1rem !important;
+  padding-bottom: 0.4rem;
+  border-bottom: 3px solid var(--beetroot) !important;
+  display: inline-block;
+}
+
+.blog-content h3 {
+  font-family: 'Playfair Display', serif !important;
+  font-size: 1.25rem !important;
+  font-weight: 600 !important;
+  color: var(--beetroot) !important;
+  margin-top: 2rem !important;
+  margin-bottom: 0.75rem !important;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  font-size: 0.95rem !important;
+}
+
+/* Ingredients list — custom styled */
+.blog-content ul {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 0 1.5rem 0 !important;
+  background: var(--white);
+  border-radius: var(--radius);
+  border: 1px solid var(--sage-dark);
+  overflow: hidden;
+  box-shadow: var(--card-shadow);
+}
+
+.blog-content ul li {
+  padding: 0.65rem 1.1rem !important;
+  border-bottom: 1px solid var(--sage-dark) !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.6rem;
+  font-size: 0.95rem !important;
+  color: #333 !important;
+  transition: background 0.2s;
+}
+.blog-content ul li:last-child { border-bottom: none !important; }
+.blog-content ul li:hover { background: var(--sage) !important; }
+.blog-content ul li::before {
+  content: '✦';
+  color: var(--beetroot);
+  font-size: 0.6rem;
+  flex-shrink: 0;
+}
+
+/* Recipe meta card (Serves/Prep/Cook) */
+.blog-content > p:has(strong) {
+  background: linear-gradient(135deg, #2d5016, #4a7c28) !important;
+  color: #fff !important;
+  border-radius: var(--radius) !important;
+  padding: 1.2rem 1.5rem !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 1rem !important;
+  margin-bottom: 2rem !important;
+  box-shadow: var(--card-shadow);
+  font-size: 0.9rem !important;
+  line-height: 1.6 !important;
+}
+.blog-content > p:has(strong) strong {
+  color: #b5d48a !important;
+  display: block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 2px;
+}
+
+/* Links */
+.blog-content a {
+  color: var(--beetroot) !important;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: color 0.2s;
+}
+.blog-content a:hover { color: var(--beetroot-light) !important; }
+
+/* Blockquote / tip paragraphs */
+.blog-content > p:last-of-type em {
+  display: block;
+  background: var(--sage-dark);
+  border-left: 4px solid var(--green-mid);
+  border-radius: 0 8px 8px 0;
+  padding: 1rem 1.2rem;
+  font-style: normal !important;
+  color: var(--muted) !important;
+  font-size: 0.9rem !important;
+  margin-top: 0.5rem;
+}
+
+/* ─── Sidebar ─── */
+#post-sidebar {
+  background: transparent !important;
+}
+
+/* Visit restaurants card */
+#post-sidebar > div:first-child {
+  border-radius: var(--radius) !important;
+  overflow: hidden;
+  border: none !important;
+  background: linear-gradient(160deg, var(--green-dark), var(--green-mid)) !important;
+  box-shadow: var(--card-shadow) !important;
+  padding: 2rem !important;
+  margin-bottom: 1.5rem;
+}
+
+#post-sidebar h2 {
+  font-family: 'Playfair Display', serif !important;
+  color: #ffffff !important;
+  font-size: 1.5rem !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+  margin-bottom: 0.4rem !important;
+}
+#post-sidebar p.text-burnt-sienna {
+  color: #b5d48a !important;
+  font-size: 0.9rem !important;
+  margin-bottom: 1rem !important;
+}
+
+/* "See locations" / "Order now" buttons */
+#post-sidebar .btn-primary-green,
+.btn-primary-green {
+  display: inline-block !important;
+  background: var(--beetroot) !important;
+  color: #fff !important;
+  padding: 0.6rem 1.4rem !important;
+  border-radius: 50px !important;
+  font-size: 0.85rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.04em !important;
+  text-decoration: none !important;
+  transition: var(--transition) !important;
+  border: none !important;
+  cursor: pointer !important;
+  box-shadow: 0 4px 12px rgba(155,35,53,0.3) !important;
+}
+#post-sidebar .btn-primary-green:hover,
+.btn-primary-green:hover {
+  background: var(--beetroot-light) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 20px rgba(155,35,53,0.4) !important;
+}
+
+/* Explore section */
+#post-sidebar h3 {
+  font-family: 'Playfair Display', serif !important;
+  font-size: 1.2rem !important;
+  font-weight: 700 !important;
+  color: var(--green-dark) !important;
+  margin-bottom: 1rem !important;
+}
+
+/* Explore links */
+#post-sidebar a.flex {
+  border-radius: 10px !important;
+  padding: 0.5rem !important;
+  transition: var(--transition) !important;
+  border: 1px solid transparent !important;
+}
+#post-sidebar a.flex:hover {
+  background: var(--white) !important;
+  border-color: var(--sage-dark) !important;
+  box-shadow: var(--card-shadow) !important;
+  transform: translateX(3px) !important;
+}
+#post-sidebar a.flex img {
+  border-radius: 8px !important;
+  object-fit: cover;
+}
+#post-sidebar a.flex h4 {
+  color: var(--green-dark) !important;
+  font-weight: 600 !important;
+  font-size: 0.9rem !important;
+  transition: color 0.2s !important;
+}
+#post-sidebar a.flex:hover h4 { color: var(--beetroot) !important; }
+#post-sidebar a.flex p {
+  color: var(--muted) !important;
+  font-size: 0.8rem !important;
+}
+
+/* Most popular posts */
+#post-sidebar a[href*=".html"].flex {
+  margin-bottom: 0.5rem !important;
+}
+
+/* Dividers */
+#post-sidebar hr { border-color: var(--sage-dark) !important; opacity: 0.8 !important; }
+
+/* ─── Author box ─── */
+#authors {
+  background: linear-gradient(135deg, #2d5016, #1a3009) !important;
+  border: none !important;
+  border-radius: var(--radius) !important;
+  color: #fff !important;
+  margin-top: 2.5rem !important;
+  box-shadow: var(--card-shadow) !important;
+}
+#authors .text-terracota-dark { color: #b5d48a !important; }
+#authors p { color: rgba(255,255,255,0.8) !important; }
+
+/* ─── Smooth scroll & selection ─── */
+html { scroll-behavior: smooth; }
+::selection { background: rgba(155,35,53,0.18); color: var(--charcoal); }
+
+/* ─── Responsive tweaks ─── */
+@media (max-width: 768px) {
+  .blog-content h2 { font-size: 1.4rem !important; }
+  #blog-post-header h1 { font-size: 1.7rem !important; }
+  .blog-content > p:has(strong) { flex-direction: column !important; gap: 0.5rem !important; }
+}
+</style>
+<!-- ====== END Premium UI/UX ====== -->
 </head><body class="template-article not-homepage-template suffix-recipe wrapper-full_width ajax-shop-true nt_action_no search-disable 
 
 header_full_width
