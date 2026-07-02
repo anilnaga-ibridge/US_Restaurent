@@ -333,25 +333,62 @@
         }
       }
     };
-    xhr.open('GET', scriptPath + 'footer.html', true);
+    xhr.open('GET', '/footer.html', true);
     xhr.send();
+  }
+
+  function initScrollAnimations() {
+    var animElements = document.querySelectorAll('.fade-up, .fade-left, .fade-right');
+    if (animElements.length === 0) return;
+
+    if (typeof IntersectionObserver === 'undefined') {
+      animElements.forEach(function(el) {
+        el.classList.add('visible');
+      });
+      return;
+    }
+
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.15 });
+
+    animElements.forEach(function(el) {
+      observer.observe(el);
+    });
+
+    var heroBg = document.querySelector('.agw-hero-bg');
+    if (heroBg) {
+      if (window.heroScrollListener) {
+        window.removeEventListener('scroll', window.heroScrollListener);
+      }
+      window.heroScrollListener = function() {
+        var scrollY = window.pageYOffset;
+        heroBg.style.transform = 'translateY(' + (scrollY * 0.3) + 'px) scale(1.05)';
+      };
+      window.addEventListener('scroll', window.heroScrollListener, { passive: true });
+    }
   }
 
   // Initial load
   initNav();
   initFooter();
+  initScrollAnimations();
 
   // Re-initialize navbar after PJAX content swaps (pjax library replaces body content)
   // This ensures hamburger, scroll, active links and logo animation stay working
-  document.addEventListener('pjax:end', function() { initNav(); initFooter(); });
-  document.addEventListener('pjax:success', function() { initNav(); initFooter(); });
-  document.addEventListener('pjax:complete', function() { initNav(); initFooter(); });
+  document.addEventListener('pjax:end', function() { initNav(); initFooter(); initScrollAnimations(); });
+  document.addEventListener('pjax:success', function() { initNav(); initFooter(); initScrollAnimations(); });
+  document.addEventListener('pjax:complete', function() { initNav(); initFooter(); initScrollAnimations(); });
 
   // Also listen to jQuery pjax events if jQuery is available
   if (typeof window !== 'undefined') {
     document.addEventListener('DOMContentLoaded', function() {
       if (typeof jQuery !== 'undefined') {
-        jQuery(document).on('pjax:end pjax:complete', function() { initNav(); initFooter(); });
+        jQuery(document).on('pjax:end pjax:complete', function() { initNav(); initFooter(); initScrollAnimations(); });
       }
     });
   }
