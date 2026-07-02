@@ -93,7 +93,6 @@
   width: 137px;
   height: 152px;
   background-color: transparent;
-  background-image: url(/cdn/shop/image_new/ASIAN%20GREEN%20WOK-Logo.jpg) !important;
   background-origin: border-box;
   background-position: 50%;
   background-repeat: no-repeat;
@@ -102,6 +101,14 @@
   border-right: 1px solid #DDE4D4;
   transition: opacity 0.5s ease;
   mix-blend-mode: multiply;
+  overflow: hidden;
+}
+
+.extended-logo .logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
 }
 
 .compact-logo {
@@ -111,7 +118,6 @@
   width: 44px;
   height: 48px;
   background-color: transparent;
-  background-image: url(/cdn/shop/image_new/ASIAN%20GREEN%20WOK-Logo.jpg) !important;
   background-origin: border-box;
   background-position: 50%;
   background-repeat: no-repeat;
@@ -119,6 +125,14 @@
   opacity: 0;
   transition: opacity 0.5s ease;
   mix-blend-mode: multiply;
+  overflow: hidden;
+}
+
+.compact-logo .logo-img-compact {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
 }
 
 .logo:hover .extended-logo,

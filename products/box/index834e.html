@@ -1,18 +1,867 @@
-<HTML>
-<!-- Created by HTTrack Website Copier/3.49-2 [XR&CO'2014] -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page has moved</title>
+  <link rel="shortcut icon" type="image/png" href="../../cdn/shop/files/favicon_32x_46703441-c500-463e-9148-aa207a389054_32x.png?v=1738819363">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../nav.css">
 
-<!-- Mirrored from pastaevangelists.com/products/box/?vc=BLOG25 by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 25 Jun 2026 16:22:56 GMT -->
-<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
-<HEAD>
-<META HTTP-EQUIV="Content-Type" CONTENT="text/html;charset=UTF-8"><META HTTP-EQUIV="Refresh" CONTENT="0; URL=https://plan.pastaevangelists.com/pasta-now-search-address?vc=BLOG25"><TITLE>Page has moved</TITLE>
-<link rel="stylesheet" href="/nav.css">
-</HEAD>
-<BODY>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap");
 
+/* ========================================
+   NAVBAR
+   ======================================== */
+
+.navbar {
+  height: 80px !important;
+  background: #F2F5EC !important;
+  border-bottom: 1px solid #DDE4D4 !important;
+  display: flex !important;
+  align-items: center !important;
+  padding: 0 40px !important;
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 1000 !important;
+  transition: height .3s ease, box-shadow .3s ease;
+}
+
+.navbar--scrolled {
+  height: 72px !important;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.06) !important;
+}
+
+.navbar-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+/* ========================================
+   LEFT SECTION
+   ======================================== */
+
+.nav-left {
+  display: flex;
+  align-items: center;
+}
+
+/* ========================================
+   LOGO
+   ======================================== */
+
+.logo {
+  width: auto;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-right: 60px;
+  transition: height .3s ease;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.logo.logo-animated {
+  display: block;
+  overflow: visible;
+  position: relative;
+  height: 80px;
+  width: 137px;
+  margin: 0;
+  padding: 0;
+  padding-right: 60px;
+  box-sizing: content-box;
+}
+
+.experiment_nav_logo__container {
+  position: relative;
+  width: 137px;
+  height: 80px;
+  overflow: visible;
+  display: block;
+}
+
+#experiment_nav_logo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 137px;
+  height: 80px;
+  display: block;
+  transition: transform .5s ease 0s;
+}
+
+.extended-logo {
+  position: absolute;
+  top: -10px;
+  left: -20px;
+  width: 137px;
+  height: 152px;
+  background-color: transparent;
+  background-origin: border-box;
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: contain !important;
+  border-bottom: 1px solid #DDE4D4;
+  border-right: 1px solid #DDE4D4;
+  transition: opacity 0.5s ease;
+  mix-blend-mode: multiply;
+  overflow: hidden;
+}
+
+.extended-logo .logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.compact-logo {
+  position: absolute;
+  top: 162px;
+  left: 46.5px;
+  width: 44px;
+  height: 48px;
+  background-color: transparent;
+  background-origin: border-box;
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: contain !important;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  mix-blend-mode: multiply;
+  overflow: hidden;
+}
+
+.compact-logo .logo-img-compact {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.logo:hover .extended-logo,
+.logo:hover .compact-logo {
+  transform: scale(1.05);
+}
+
+/* Animations and transitions */
+.hide-logos-container {
+  animation: hideLogosContainer 0s ease-in-out normal forwards;
+}
+
+.hide-logos-container:not(.first-time),
+.hide-logos-container:not(.first-time) .compact-logo,
+.hide-logos-container:not(.first-time) .extended-logo {
+  animation-duration: .5s;
+}
+
+.hide-logos-container .extended-logo {
+  animation: showExtendedLogo 0s ease-in-out normal forwards;
+}
+
+.hide-logos-container .compact-logo {
+  animation: hideCompactLogo 0s ease-in-out normal forwards;
+}
+
+.show-logos-container {
+  animation: showLogosContainer 0s ease-in-out normal forwards;
+}
+
+.show-logos-container:not(.first-time),
+.show-logos-container:not(.first-time) .compact-logo,
+.show-logos-container:not(.first-time) .extended-logo {
+  animation-duration: .5s;
+}
+
+.show-logos-container .extended-logo {
+  animation: hideExtendedLogo 0s ease-in-out normal forwards;
+}
+
+.show-logos-container .compact-logo {
+  animation: showCompactLogo 0s ease-in-out normal forwards;
+}
+
+@keyframes hideCompactLogo {
+  0% { opacity: 1; }
+  30% { display: block; opacity: 0; }
+  to { display: none; opacity: 0; }
+}
+
+@keyframes showCompactLogo {
+  0% { opacity: 0; }
+  70% { opacity: 0; }
+  90% { display: block; opacity: 1; }
+  to { display: block; opacity: 1; }
+}
+
+@keyframes hideExtendedLogo {
+  0% { opacity: 1; }
+  50% { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes showExtendedLogo {
+  0% { opacity: 0; }
+  50% { opacity: 0; }
+  to { opacity: 1; visibility: visible; }
+}
+
+@keyframes showLogosContainer {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-120px); }
+  to { transform: translateY(-150px); }
+}
+
+@keyframes hideLogosContainer {
+  0% { transform: translateY(-150px); }
+  50% { transform: translateY(-120px); }
+  to { transform: translateY(0); }
+}
+
+/* Mobile responsive overrides for animated logo */
+@media screen and (max-width: 1199px) {
+  .logo.logo-animated {
+    width: 88px;
+  }
+  .experiment_nav_logo__container {
+    width: 88px;
+    height: 70px;
+    overflow: visible;
+    display: block;
+  }
+  #experiment_nav_logo {
+    width: 88px;
+    height: 70px;
+  }
+  .extended-logo {
+    border-left: 1px solid #DDE4D4;
+    height: 96px;
+    width: 88px;
+    top: -10px;
+    left: 0;
+    margin-left: 0;
+  }
+  .compact-logo {
+    top: 101px;
+    left: 22px;
+  }
+  .hide-logos-container {
+    animation: hideLogosContainerMobile 0s ease-in-out normal forwards;
+  }
+  .show-logos-container {
+    animation: showLogosContainerMobile 0s ease-in-out normal forwards;
+  }
+  @keyframes showLogosContainerMobile {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-50px); }
+    to { transform: translateY(-90px); }
+  }
+  @keyframes hideLogosContainerMobile {
+    0% { transform: translateY(-90px); }
+    50% { transform: translateY(-50px); }
+    to { transform: translateY(0); }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .logo.logo-animated {
+    height: 70px;
+    padding-right: 20px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .extended-logo {
+    margin-left: 0;
+  }
+}
+
+/* ========================================
+   NAVIGATION LINKS
+   ======================================== */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: #243826;
+  line-height: 1;
+  position: relative;
+  text-decoration: none;
+  transition: all .3s ease;
+  white-space: nowrap;
+}
+
+.nav-links a:hover {
+  color: #1E3224;
+  transform: translateY(-2px);
+}
+
+.nav-links a.active::after {
+  content: '';
+  position: absolute;
+  bottom: -28px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #1E3224;
+}
+
+/* ========================================
+   RIGHT SECTION
+   ======================================== */
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  flex-shrink: 0;
+}
+
+/* ========================================
+   PROFILE BUTTON
+   ======================================== */
+
+.profile-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #243826;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: .3s;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.profile-btn:hover {
+  background: #7A8D46;
+  color: white;
+}
+
+.profile-btn svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+/* ========================================
+   HAMBURGER
+   ======================================== */
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  flex-shrink: 0;
+}
+
+.hamburger span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: #243826;
+  transition: all .3s ease;
+  border-radius: 1px;
+}
+
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* ========================================
+   MOBILE MENU
+   ======================================== */
+
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 300px;
+  height: 100vh;
+  height: 100dvh;
+  background: #F2F5EC;
+  z-index: 2000;
+  padding: 24px 32px 32px;
+  flex-direction: column;
+  transition: right .35s cubic-bezier(.645,.045,.355,1);
+  box-shadow: -5px 0 20px rgba(0,0,0,0.06);
+}
+
+.mobile-menu.open {
+  right: 0;
+}
+
+.mobile-menu-visible::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.3);
+  z-index: 1999;
+}
+
+.mobile-menu__close {
+  background: none;
+  border: none;
+  color: #243826;
+  align-self: flex-end;
+  cursor: pointer;
+  padding: 4px;
+  line-height: 1;
+  transition: color .2s;
+}
+
+.mobile-menu__close:hover {
+  color: #7A8D46;
+}
+
+.mobile-menu__links {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  list-style: none;
+  margin: 40px 0 0;
+  padding: 0;
+}
+
+.mobile-menu__links a {
+  font-family: 'Inter', sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  color: #243826;
+  text-decoration: none;
+  transition: color .2s;
+}
+
+.mobile-menu__links a:hover {
+  color: #7A8D46;
+}
+
+.mobile-menu__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: auto;
+  padding-bottom: 0;
+}
+
+.mobile-menu__login,
+.mobile-menu__signup {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: all .2s;
+}
+
+.mobile-menu__login {
+  background: #7A8D46;
+  color: white;
+}
+
+.mobile-menu__login:hover {
+  background: #6a7a3a;
+}
+
+.mobile-menu__signup {
+  background: transparent;
+  color: #243826;
+  border: 1px solid #DDE4D4;
+}
+
+.mobile-menu__signup:hover {
+  border-color: #7A8D46;
+  color: #7A8D46;
+}
+
+/* ========================================
+   RESPONSIVE
+   ======================================== */
+
+@media (max-width: 1024px) {
+  .nav-links {
+    gap: 30px;
+  }
+
+  .logo {
+    padding-right: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    height: 70px;
+    padding: 0 20px;
+  }
+
+  .navbar--scrolled {
+    height: 70px;
+  }
+
+  .logo {
+    height: 70px;
+  }
+
+  .navbar--scrolled .logo {
+    height: 70px;
+  }
+
+  .logo img {
+    width: 55px;
+    height: 55px;
+  }
+
+  .logo {
+    padding-right: 20px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .mobile-menu {
+    display: flex;
+  }
+}
+
+/* FontAwesome CORS CDN Override */
+@font-face {
+  font-family: FontAwesome;
+  font-style: normal;
+  font-weight: 400;
+  src: url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/fonts/fontawesome-webfont.eot?v=4.7.0");
+  src: url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/fonts/fontawesome-webfont.eot?#iefix&v=4.7.0") format("embedded-opentype"),
+       url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/fonts/fontawesome-webfont.woff2?v=4.7.0") format("woff2"),
+       url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/fonts/fontawesome-webfont.woff?v=4.7.0") format("woff"),
+       url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/fonts/fontawesome-webfont.ttf?v=4.7.0") format("truetype"),
+       url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/fonts/fontawesome-webfont.svg?v=4.7.0#fontawesomeregular") format("svg");
+}
+
+/* Simple Line Icons CORS CDN Override */
+@font-face {
+  font-family: simple-line-icons;
+  font-style: normal;
+  font-weight: 400;
+  src: url("https://cdnjs.cloudflare.com/ajax/libs/simple-line-icons/2.4.1/fonts/Simple-Line-Icons.eot?v=2.4.0");
+  src: url("https://cdnjs.cloudflare.com/ajax/libs/simple-line-icons/2.4.1/fonts/Simple-Line-Icons.eot?v=2.4.0#iefix") format("embedded-opentype"),
+       url("https://cdnjs.cloudflare.com/ajax/libs/simple-line-icons/2.4.1/fonts/Simple-Line-Icons.woff2?v=2.4.0") format("woff2"),
+       url("https://cdnjs.cloudflare.com/ajax/libs/simple-line-icons/2.4.1/fonts/Simple-Line-Icons.ttf?v=2.4.0") format("truetype"),
+       url("https://cdnjs.cloudflare.com/ajax/libs/simple-line-icons/2.4.1/fonts/Simple-Line-Icons.woff?v=2.4.0") format("woff"),
+       url("https://cdnjs.cloudflare.com/ajax/libs/simple-line-icons/2.4.1/fonts/Simple-Line-Icons.svg?v=2.4.0#simple-line-icons") format("svg");
+}
+
+/* ========================================
+   GLOBAL BRAND THEME OVERRIDES (ASIAN GREEN WOK)
+   ======================================== */
+
+/* Body background, app container and base text */
+body, 
+.pe-content,
+#pe-app,
+.page-container,
+.main-content,
+.global-wrapper,
+.site-content {
+  background-color: #f2f5eb !important; /* Brand sage/cream background */
+  color: #152E20 !important; /* Dark forest green text */
+}
+
+/* Headings and titles */
+h1, h2, h3, h4, h5, h6, 
+.section-title, 
+.product-title,
+.post-title,
+.post-title a,
+.entry-title {
+  color: #10271A !important;
+}
+
+/* Primary buttons and actions */
+.btn,
+.button,
+.btn_primary,
+.btn-primary,
+.shopify-payment-button__button,
+.single_add_to_cart_button,
+.mobile-menu__login,
+.mobile-menu__signup:hover {
+  background-color: #7A8D46 !important;
+  color: #FFFFFF !important;
+  border-color: #7A8D46 !important;
+}
+
+.btn:hover,
+.button:hover,
+.btn_primary:hover,
+.btn-primary:hover,
+.single_add_to_cart_button:hover,
+.shopify-payment-button__button:hover {
+  background-color: #637337 !important; /* Slightly darker olive for hover state */
+  border-color: #637337 !important;
+  color: #FFFFFF !important;
+}
+
+/* Secondary buttons and outlines */
+.btn_secondary,
+.btn-secondary,
+.mobile-menu__signup {
+  background-color: transparent !important;
+  color: #7A8D46 !important;
+  border: 1px solid #7A8D46 !important;
+}
+
+.btn_secondary:hover,
+.btn-secondary:hover {
+  background-color: #7A8D46 !important;
+  color: #FFFFFF !important;
+}
+
+/* Links and active states */
+a:not(.btn):not(.button) {
+  color: #7A8D46;
+}
+a:not(.btn):not(.button):hover {
+  color: #637337;
+}
+
+/* Theme accent highlights, prices, badges */
+.price,
+.price ins,
+.amount,
+.onsale,
+.pr_onsale,
+.badge,
+.post-category,
+span.nt_name_current,
+.active-filter {
+  color: #7A8D46 !important;
+}
+
+.onsale,
+.pr_onsale,
+.badge {
+  background-color: #7A8D46 !important;
+  color: #FFFFFF !important;
+}
+
+/* Footer overrides */
+footer,
+.footer,
+.site-footer,
+#nt_footer {
+  background-color: #f2f5eb !important; /* Light sage footer */
+  color: #152E20 !important; /* Dark forest green text */
+}
+
+footer a,
+.footer a,
+.site-footer a {
+  color: #243826 !important; /* Dark forest green links */
+}
+
+footer a:hover,
+.footer a:hover,
+.site-footer a:hover {
+  color: #7A8D46 !important; /* Olive green links on hover */
+}
+
+/* Specific overrides for remaining terracotta (#9B4527 / rgb(155,69,39)) items */
+.categories a.active,
+.blog-filters .categories a.active,
+nav.pagination .active,
+.pagination span.active,
+.pagination a.active {
+  background-color: #7A8D46 !important;
+  color: #FFFFFF !important;
+  border-color: #7A8D46 !important;
+}
+
+span.blog-category,
+.blog-category,
+.post-category {
+  color: #7A8D46 !important;
+  background-color: rgba(122, 141, 70, 0.08) !important;
+}
+
+span.read-more,
+.read-more,
+.read-more a,
+.post-read-more {
+  color: #7A8D46 !important;
+}
+
+span.read-more svg,
+span.read-more path,
+.read-more svg,
+.read-more path {
+  fill: #7A8D46 !important;
+  stroke: #7A8D46 !important;
+}
+
+#searchModalBlog button,
+.search-form button,
+button[type="submit"] {
+  background-color: #7A8D46 !important;
+  color: #FFFFFF !important;
+}
+
+/* Fix v-cloak footer visibility for static pages */
+#footer-app[v-cloak],
+.site-footer[v-cloak],
+footer[v-cloak] {
+  display: block !important;
+}
+
+/* Footer logo brand adjustments */
+.footer__logo {
+  mix-blend-mode: multiply !important;
+  max-width: 180px !important;
+  height: auto !important;
+  display: block !important;
+}
+
+/* Footer layout alignment overrides (forces horizontal layout on desktop) */
+.footer .footer__main,
+#footer-app.footer .footer__main {
+  display: flex !important;
+  flex-direction: column !important;
+  width: 100% !important;
+}
+
+@media (min-width: 992px) {
+  .footer .footer__main,
+  #footer-app.footer .footer__main {
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+    flex-wrap: nowrap !important;
+  }
+  
+  .footer__col {
+    margin-bottom: 0 !important;
+    flex: 1 1 auto !important;
+    padding: 0 10px !important;
+  }
+  
+  .footer__col.new-logo {
+    flex: 0 0 180px !important;
+    padding-left: 0 !important;
+  }
+}
+
+
+
+    .pe-content{min-height:100vh}
+  </style>
+</head>
+<body id="pe-app">
+  <header class="navbar" data-unified-navbar="true">
+  <div class="navbar-container">
+    <div class="nav-left">
+      <a id="experiment_nav_logo_anchor_desktop" href="../../index.html" class="logo logo-animated">
+        <div class="experiment_nav_logo__container">
+          <div id="experiment_nav_logo" class="experiment_nav_logo first-time hide-logos-container">
+            <div class="extended-logo">
+              <img src="../../cdn/shop/image_new/ASIAN GREEN WOK-Logo.jpg" alt="Asian Green Wok Logo" class="logo-img" />
+            </div>
+            <div class="compact-logo">
+              <img src="../../cdn/shop/image_new/ASIAN GREEN WOK-Logo.jpg" alt="Asian Green Wok Logo" class="logo-img-compact" />
+            </div>
+          </div>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="../../pages/restaurants-menu.html">Restaurant menus</a>
+        <a href="../../delivery.html">Delivery</a>
+        <a href="../../catering-search-address.html">Catering</a>
+        <a href="../../pages/about-us.html">About Us</a>
+        <a href="../../blogs/blog">Blogs</a>
+        <a href="../../pages/contact-us">Contact Us</a>
+      </nav>
+    </div>
+    <div class="nav-right">
+      <button class="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <a href="https://plan.pastaevangelists.com/social-login" class="profile-btn" aria-label="Account">
+        <svg width="20" height="20" viewBox="0 0 32 32" fill="none">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M16 30C23.7288 30 30 23.7288 30 16C30 8.27117 23.7288 2 16 2C8.27117 2 2 8.27117 2 16C2 23.7288 8.27117 30 16 30ZM21.001 12.4988C21.001 15.2594 18.7606 17.4998 16 17.4998C13.2393 17.4998 10.999 15.2594 10.999 12.4988C10.999 9.73819 13.2393 7.50251 16 7.50251C18.7606 7.50251 21.001 9.73819 21.001 12.4988ZM7.21014 24.888C8.632 21.4316 12.0331 18.9997 16 18.9997C19.9668 18.9997 23.3679 21.4316 24.7898 24.888C22.5317 27.1212 19.4269 28.5001 16 28.5001C12.573 28.5001 9.4682 27.1213 7.21014 24.888Z" fill="currentColor" />
+        </svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu">
+  <button class="mobile-menu__close" aria-label="Close menu">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M6 18L18 6M6 6l12 12" />
+    </svg>
+  </button>
+  <nav class="mobile-menu__links">
+    <a href="../../pages/restaurants-menu.html">Restaurant menus</a>
+    <a href="../../delivery.html">Delivery</a>
+    <a href="../../catering-search-address.html">Catering</a>
+    <a href="../../pages/about-us.html">About Us</a>
+    <a href="../../blogs/blog">Blogs</a>
+    <a href="../../pages/contact-us">Contact Us</a>
+  </nav>
+  <div class="mobile-menu__actions">
+    <a href="https://plan.pastaevangelists.com/social-login" class="mobile-menu__login">Log in</a>
+    <a href="https://plan.pastaevangelists.com/social-login" class="mobile-menu__signup">Sign up</a>
+  </div>
 </div>
+  <div class="pe-content">
 <A HREF="https://plan.pastaevangelists.com/pasta-now-search-address?vc=BLOG25"><h3>Click here...</h3></A>
-</BODY>
-<!-- Created by HTTrack Website Copier/3.49-2 [XR&CO'2014] -->
-
-<!-- Mirrored from pastaevangelists.com/products/box/?vc=BLOG25 by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 25 Jun 2026 16:22:56 GMT -->
-</HTML>
+</div>
+  <script src="../../nav.js"></script>
+</body>
+</html>
